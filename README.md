@@ -1,11 +1,15 @@
 # Glow Marketing Performance Analysis
  
 ## Project Overview
- 
-This project analyzes marketing performance for **Glow Beauty** using Power BI. The goal was to evaluate marketing efficiency, measure customer acquisition effectiveness, identify high-performing channels, and understand customer behavior across campaigns.
- 
-The project includes data preparation, channel standardization, KPI development, data modeling, time intelligence analysis, and interactive dashboard design.
- 
+
+The project includes:
+
+- Data preparation and cleaning
+- Channel standardization and mapping
+- KPI development using DAX
+- Data modeling
+- Time intelligence analysis
+- Interactive dashboard design
 ---
  
 ## Data Preparation & Cleaning
@@ -29,7 +33,7 @@ A dedicated **Channel Mapping Table** was created to group detailed acquisition 
 | Email Campaign | E-mail |
 | TikTok Ads | TikTok |
  
-This improved reporting consistency and enabled channel-level performance analysis.
+#### This improved reporting consistency and enabled channel-level performance analysis.
  
 ---
  
@@ -50,8 +54,7 @@ These flags were later used in KPIs, filtering, and customer segmentation analys
 ## Data Modeling
  
 A star-schema style model was implemented inside Power BI.
- 
-Relationships were established between:
+### Relationships were established between:
  
 - Customer Data
 - Campaign Data
@@ -207,5 +210,5 @@ Explores customer demographics, engagement, loyalty, and purchasing behavior.
 ## Author
  
 **Aya El-Shorbagy**
-Data Analytics & Business Intelligence Enthusiast
+`Data Analytics & Business Intelligence Enthusiast`
 
