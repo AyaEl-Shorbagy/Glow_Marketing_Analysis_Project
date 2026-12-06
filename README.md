@@ -74,6 +74,11 @@ TOOLS USED
 
 --------------------------------------------------
 
+
+## Download Dashboard
+
+[📥 Download Power BI Dashboard](./marketing%20analysis.pbix)
+
 AUTHOR
 AyaEl-Shorbagy
 
