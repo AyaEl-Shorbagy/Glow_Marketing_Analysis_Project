@@ -1,0 +1,901 @@
+﻿campaign_id;campaign_name;channel_type;campaign_type;target_audience;region;start_date;end_date;impressions;reach;frequency;clicks;conversions;new_customers;returning_customers;spend_egp;revenue_egp;Campaign_category;Channel_;DataFlag
+CMP0875;TikTok_ProductLaunch_MicellarWater_Jul24;Paid;Product Launch;18-24;Upper Egypt;13-يوليو-24;12-أغسطس-24;65374;45098;1.45;589;4;3;1;2535.29;2859.73;MicellarWater;TikTok;OK
+CMP0260;TikTok_ProductLaunch_Mascara_Mar25;Paid;Product Launch;25-34;Upper Egypt;31-مارس-25;28-أبريل-25;50306;13809;3.64;348;3;2;1;2746.52;2255.1;Mascara;TikTok;OK
+CMP0833;Google_Traffic_LiquidFoundation_May24;Paid;Traffic;18-24;All Egypt;03-مايو-24;10-مايو-24;13744;3509;3.92;693;10;9;1;4318.5;10969.2;LiquidFoundation;Google Ads;OK
+CMP0611;Google_Awareness_FacePrimer_Dec24;Paid;Awareness;35-44;Upper Egypt;19-ديسمبر-24;02-يناير-25;16136;3758;4.29;840;6;5;1;5953.45;5725.96;FacePrimer;Google Ads;OK
+CMP0497;Google_Awareness_FacePrimer_Mar25;Paid;Awareness;25-34;Delta;26-مارس-25;05-أبريل-25;57557;33681;1.71;3275;33;32;1;30201.49;50279.4;FacePrimer;Google Ads;OK
+CMP0136;TikTok_ProductLaunch_BlushPalette_Feb24;Paid;Product Launch;35-44;Delta;18-فبراير-24;19-مارس-24;104646;32313;3.24;781;7;6;1;3751.99;4945.72;BlushPalette;TikTok;OK
+CMP0371;Facebook_Promotion_LipGloss_Aug24;Paid;Promotion;35-44;All Egypt;09-أغسطس-24;30-أغسطس-24;47889;17744;2.7;635;3;2;1;3141.08;3025.04;LipGloss;Facebook;OK
+CMP0035;YouTube_Traffic_Mascara_Nov24;Paid;Traffic;18-24;Delta;01-نوفمبر-24;15-نوفمبر-24;112730;36038;3.13;848;3;2;1;6274.49;2012.01;Mascara;YouTube;OK
+CMP0100;TikTok_Traffic_BlushPalette_Mar25;Paid;Traffic;18-24;Greater Cairo;01-مارس-25;31-مارس-25;61759;18214;3.39;804;6;5;1;2950.92;4885.3;BlushPalette;TikTok;OK
+CMP0083;Google_Traffic_CleansingGel_Apr25;Paid;Traffic;All;All Egypt;27-أبريل-25;04-مايو-25;9576;7060;1.36;750;9;8;1;3843.1;7613.99;CleansingGel;Google Ads;OK
+CMP0520;Google_Traffic_EyelinerPen_Jun24;Paid;Traffic;All;Delta;14-يونيو-24;12-يوليو-24;5731;2435;2.35;349;6;5;1;1788.51;4227.61;EyelinerPen;Google Ads;OK
+CMP0335;Instagram_Promotion_MatteLipstick_Oct24;Paid;Promotion;18-24;Unknown;27-أكتوبر-24;24-نوفمبر-24;7925;3339;2.37;131;4;3;1;600;3254.66;MatteLipstick;Instagram;OK
+CMP0294;Instagram_ProductLaunch_CleansingGel_May25;Paid;Product Launch;18-24;Greater Cairo;24-مايو-25;03-يونيو-25;16308;6957;2.34;135;2;1;1;1836.05;1788.09;CleansingGel;Instagram;OK
+CMP0543;Google_Awareness_LipGloss_Sep24;Paid;Awareness;18-24;Greater Cairo;12-سبتمبر-24;22-سبتمبر-24;40550;15888;2.55;2022;22;21;1;17137.52;17945.29;LipGloss;Google Ads;OK
+CMP0502;Facebook_Traffic_SkincareSerum_Jun25;Paid;Traffic;25-34;Upper Egypt;08-يونيو-25;22-يونيو-25;52934;25317;2.09;1092;8;7;1;4189.98;7048.69;SkincareSerum;Facebook;OK
+CMP0236;Instagram_Awareness_SettingSpray_Feb25;Paid;Awareness;45+;Delta;03-فبراير-25;17-فبراير-25;306253;184602;1.66;4405;20;19;1;24934.26;16588.69;SettingSpray;Instagram;OK
+CMP0857;Instagram_ProductLaunch_SunscreenSPF50_Aug24;Paid;Product Launch;25-34;All Egypt;21-أغسطس-24;04-سبتمبر-24;68903;30169;2.28;1023;3;2;1;4423.25;1975.37;SunscreenSPF50;Instagram;OK
+CMP0670;TikTok_Traffic_SettingSpray_Jun25;Paid;Traffic;35-44;Alexandria;14-يونيو-25;28-يونيو-25;74955;25770;2.91;838;3;2;1;3988.56;2125;SettingSpray;TikTok;OK
+CMP0306;Facebook_Traffic_NightCream_May25;Paid;Traffic;All;Delta;04-مايو-25;18-مايو-25;30370;23891;1.27;744;6;5;1;2335.92;5490.5;NightCream;Facebook;OK
+CMP0739;Facebook_Awareness_SkincareSerum_Jun25;Paid;Awareness;18-24;Delta;04-يونيو-25;02-يوليو-25;76790;30701;2.5;975;4;3;1;5616.29;3844.8;SkincareSerum;Facebook;OK
+CMP0883;Instagram_Awareness_MatteLipstick_Jan25;Paid;Awareness;18-24;Alexandria;06-يناير-25;16-يناير-25;84368;30353;2.78;1753;8;7;1;6921.35;6376.62;MatteLipstick;Instagram;OK
+CMP0493;Facebook_Awareness_LipGloss_Mar25;Paid;Awareness;25-34;Delta;16-مارس-25;26-مارس-25;92283;30868;2.99;1438;10;9;1;7244.89;10565.71;LipGloss;Facebook;OK
+CMP0023;YouTube_ProductLaunch_MatteLipstick_Aug24;Paid;Product Launch;18-24;All Egypt;19-أغسطس-24;16-سبتمبر-24;229812;86306;2.66;1349;6;5;1;10389.41;4039.91;MatteLipstick;YouTube;OK
+CMP0588;TikTok_Traffic_SkincareSerum_Jul24;Paid;Traffic;25-34;Delta;24-يوليو-24;31-يوليو-24;95881;33918;2.83;1094;5;4;1;2876.88;3132.11;SkincareSerum;TikTok;OK
+CMP0787;Google_Awareness_BlushPalette_Jun25;Paid;Awareness;All;Upper Egypt;12-يونيو-25;10-يوليو-25;51314;7884;6.51;3705;19;18;1;18856.78;23730.15;BlushPalette;Google Ads;OK
+CMP0314;YouTube_Traffic_EyelinerPen_Jan25;Paid;Traffic;35-44;Delta;04-يناير-25;11-يناير-25;282261;116592;2.42;2017;8;7;1;11766.15;7053.75;EyelinerPen;YouTube;OK
+CMP0444;Google_Awareness_LiquidFoundation_Jun24;Paid;Awareness;45+;Greater Cairo;04-يونيو-24;04-يوليو-24;37669;9984;3.77;2151;14;13;1;11479.5;15339.87;LiquidFoundation;Google Ads;OK
+CMP0375;YouTube_Awareness_SunscreenSPF50_Nov24;Paid;Awareness;25-34;All Egypt;22-نوفمبر-24;29-نوفمبر-24;484796;213935;2.27;3329;11;10;1;29132.86;8147.25;SunscreenSPF50;YouTube;OK
+CMP0387;Facebook_Traffic_Concealer_Jan24;Paid;Traffic;25-34;Delta;31-يناير-24;14-فبراير-24;77331;25575;3.02;1026;9;8;1;4473.41;8387.02;Concealer;Facebook;OK
+CMP0655;Facebook_Awareness_SettingSpray_Mar25;Paid;Awareness;25-34;Greater Cairo;08-مارس-25;18-مارس-25;47751;16980;2.81;901;5;4;1;3869.87;5801.52;SettingSpray;Facebook;OK
+CMP0766;YouTube_Retargeting_Concealer_Jan25;Paid;Retargeting;18-24;Greater Cairo;08-يناير-25;05-فبراير-25;13075;3909;3.35;102;1;0;1;600;686.97;Concealer;YouTube;OK
+CMP0474;Facebook_Awareness_LiquidFoundation_Feb24;Paid;Awareness;All;All Egypt;01-فبراير-24;29-فبراير-24;272880;96217;2.84;4203;23;22;1;16657.77;17586.11;LiquidFoundation;Facebook;OK
+CMP0451;Google_Awareness_SettingSpray_Mar24;Paid;Awareness;35-44;Greater Cairo;27-مارس-24;10-أبريل-24;13082;7170;1.82;989;12;11;1;4130.16;14309.18;SettingSpray;Google Ads;OK
+CMP0333;TikTok_Awareness_EyelinerPen_Jan24;Paid;Awareness;35-44;All Egypt;01-يناير-24;11-يناير-24;221306;76829;2.88;2581;7;6;1;6200.7;4635.72;EyelinerPen;TikTok;OK
+CMP0494;Instagram_Traffic_EyeshadowPalette_Feb25;Paid;Traffic;35-44;All Egypt;02-فبراير-25;16-فبراير-25;34830;11581;3.01;798;6;5;1;2355.63;5016.04;EyeshadowPalette;Instagram;OK
+CMP0562;TikTok_Awareness_CleansingGel_May24;Paid;Awareness;25-34;Alexandria;05-مايو-24;15-مايو-24;459635;95548;4.81;4253;14;13;1;17265.48;12120.79;CleansingGel;TikTok;OK
+CMP0430;Google_Traffic_MicellarWater_Apr25;Paid;Traffic;45+;Delta;04-أبريل-25;25-أبريل-25;4135;3595;1.15;277;6;5;1;2082.19;4762.93;MicellarWater;Google Ads;OK
+CMP0602;Instagram_Retargeting_LiquidFoundation_Aug24;Paid;Retargeting;25-34;Greater Cairo;23-أغسطس-24;30-أغسطس-24;8938;3903;2.29;147;1;0;1;600;1083.35;LiquidFoundation;Instagram;OK
+CMP0554;Facebook_Traffic_EyelinerPen_Jul24;Paid;Traffic;25-34;Alexandria;27-يوليو-24;06-أغسطس-24;32408;16775;1.93;522;4;3;1;1847.05;3867.84;EyelinerPen;Facebook;OK
+CMP0837;Facebook_Awareness_SkincareSerum_Oct24;Paid;Awareness;35-44;Unknown;20-أكتوبر-24;03-نوفمبر-24;292270;254147;1.15;4195;15;14;1;26751.17;12677.55;SkincareSerum;Facebook;OK
+CMP0102;TikTok_Awareness_FacePrimer_Mar24;Paid;Awareness;35-44;Upper Egypt;05-مارس-24;26-مارس-24;226312;30305;7.47;2595;6;5;1;13723.29;4212.05;FacePrimer;TikTok;OK
+CMP0128;Facebook_Awareness_EyelinerPen_Jan25;Paid;Awareness;25-34;Greater Cairo;14-يناير-25;04-فبراير-25;158059;50004;3.16;1839;8;7;1;11233.32;8296.88;EyelinerPen;Facebook;OK
+CMP0050;Facebook_ProductLaunch_SettingSpray_Feb24;Paid;Product Launch;25-34;Unknown;04-فبراير-24;14-فبراير-24;48792;12736;3.83;604;6;5;1;2565.6;5606.54;SettingSpray;Facebook;OK
+CMP0604;Instagram_Retargeting_EyelinerPen_Feb25;Paid;Retargeting;18-24;All Egypt;03-فبراير-25;24-فبراير-25;8342;4095;2.04;91;2;1;1;696.96;2062.49;EyelinerPen;Instagram;OK
+CMP0752;YouTube_ProductLaunch_Mascara_Aug24;Paid;Product Launch;All;Alexandria;06-أغسطس-24;27-أغسطس-24;174044;50726;3.43;1182;6;5;1;7583.85;4040.89;Mascara;YouTube;OK
+CMP0767;YouTube_Promotion_NightCream_Jun24;Paid;Promotion;25-34;Alexandria;23-يونيو-24;21-يوليو-24;94087;53896;1.75;469;3;2;1;4274.58;2272.91;NightCream;YouTube;OK
+CMP0667;YouTube_Traffic_BlushPalette_Jun24;Paid;Traffic;18-24;Greater Cairo;17-يونيو-24;24-يونيو-24;329554;65359;5.04;1879;3;2;1;13172.39;2639.82;BlushPalette;YouTube;OK
+CMP0153;TikTok_Awareness_SettingSpray_Jul24;Paid;Awareness;35-44;Upper Egypt;25-يوليو-24;24-أغسطس-24;94259;42746;2.21;1047;3;2;1;3968.13;2064.2;SettingSpray;TikTok;OK
+CMP0323;Facebook_ProductLaunch_Mascara_Apr24;Paid;Product Launch;25-34;Delta;29-أبريل-24;13-مايو-24;36973;10861;3.4;603;8;7;1;1910.64;6141.71;Mascara;Facebook;OK
+CMP0370;TikTok_ProductLaunch_LipGloss_May25;Paid;Product Launch;18-24;Greater Cairo;11-مايو-25;01-يونيو-25;49870;33388;1.49;361;3;2;1;2467.22;1944.69;LipGloss;TikTok;OK
+CMP0287;Google_Awareness_SunscreenSPF50_Sep24;Paid;Awareness;18-24;Upper Egypt;06-سبتمبر-24;20-سبتمبر-24;22242;9704;2.29;1472;14;13;1;9061.83;14056.32;SunscreenSPF50;Google Ads;OK
+CMP0696;YouTube_Retargeting_EyelinerPen_Aug24;Paid;Retargeting;25-34;Delta;18-أغسطس-24;15-سبتمبر-24;24994;7553;3.31;228;2;1;1;898.95;1610.82;EyelinerPen;YouTube;OK
+CMP0296;YouTube_Retargeting_Mascara_May24;Paid;Retargeting;18-24;Greater Cairo;22-مايو-24;01-يونيو-24;18586;13621;1.36;126;2;1;1;673.24;2480.7;Mascara;YouTube;OK
+CMP0893;Google_Awareness_SkincareSerum_Nov24;Paid;Awareness;25-34;Delta;28-نوفمبر-24;08-ديسمبر-24;19183;7087;2.71;1009;13;12;1;11568.39;10363.74;SkincareSerum;Google Ads;OK
+CMP0142;TikTok_Traffic_LiquidFoundation_Jan24;Paid;Traffic;35-44;Greater Cairo;02-يناير-24;12-يناير-24;181012;69044;2.62;2177;10;9;1;5503.07;7607.37;LiquidFoundation;TikTok;OK
+CMP0469;Instagram_Traffic_BlushPalette_Jun25;Paid;Traffic;18-24;Greater Cairo;16-يونيو-25;31-يوليو-25;67795;38013;1.78;1036;5;4;1;5046.75;2993.51;BlushPalette;Instagram;OK
+CMP0213;Facebook_ProductLaunch_BlushPalette_Mar24;Paid;Product Launch;25-34;Greater Cairo;02-مارس-24;12-مارس-24;26871;7484;3.59;314;4;3;1;1702.66;4227.57;BlushPalette;Facebook;OK
+CMP0394;Google_Awareness_Mascara_Oct24;Paid;Awareness;25-34;All Egypt;19-أكتوبر-24;02-نوفمبر-24;18204;9240;1.97;1069;7;6;1;7483.61;6338.51;Mascara;Google Ads;OK
+CMP0578;YouTube_Retargeting_MatteLipstick_Apr24;Paid;Retargeting;18-24;Alexandria;20-أبريل-24;18-مايو-24;25285;8904;2.84;148;1;0;1;1042.19;946.87;MatteLipstick;YouTube;OK
+CMP0377;TikTok_Traffic_SunscreenSPF50_Oct24;Paid;Traffic;25-34;Greater Cairo;21-أكتوبر-24;28-أكتوبر-24;139358;67487;2.06;1264;8;7;1;5535.29;6282.61;SunscreenSPF50;TikTok;OK
+CMP0695;YouTube_Promotion_Concealer_Dec24;Paid;Promotion;25-34;Greater Cairo;24-ديسمبر-24;03-يناير-25;46979;21125;2.22;337;3;2;1;2315.78;2253.16;Concealer;YouTube;OK
+CMP0145;Instagram_Awareness_Concealer_Feb25;Paid;Awareness;25-34;Upper Egypt;26-فبراير-25;26-مارس-25;112851;60558;1.86;1525;8;7;1;11353.16;8777.71;Concealer;Instagram;OK
+CMP0041;YouTube_ProductLaunch_FacePrimer_Feb24;Paid;Product Launch;All;Greater Cairo;07-فبراير-24;21-فبراير-24;127072;46841;2.71;673;5;4;1;6783.49;3918.78;FacePrimer;YouTube;OK
+CMP0349;Instagram_Traffic_MicellarWater_May25;Paid;Traffic;All;All Egypt;14-مايو-25;21-مايو-25;137091;75607;1.81;3025;27;26;1;13555.38;29209.55;MicellarWater;Instagram;OK
+CMP0132;Facebook_Retargeting_SettingSpray_Aug24;Paid;Retargeting;45+;Greater Cairo;07-أغسطس-24;28-أغسطس-24;10289;2464;4.18;204;1;0;1;600;856.39;SettingSpray;Facebook;OK
+CMP0748;Google_Awareness_Mascara_Jul24;Paid;Awareness;25-34;All Egypt;12-يوليو-24;11-أغسطس-24;42259;16705;2.53;2185;12;11;1;14581.47;8606.74;Mascara;Google Ads;OK
+CMP0454;YouTube_Traffic_BlushPalette_Jun25;Paid;Traffic;25-34;Greater Cairo;23-يونيو-25;07-أغسطس-25;122907;67349;1.82;702;2;1;1;5947.95;1423.5;BlushPalette;YouTube;OK
+CMP0415;YouTube_Retargeting_SunscreenSPF50_Apr25;Paid;Retargeting;35-44;Alexandria;26-أبريل-25;10-يونيو-25;26468;10477;2.53;211;2;1;1;1567.59;1790.79;SunscreenSPF50;YouTube;OK
+CMP0053;TikTok_Awareness_Concealer_Mar25;Paid;Awareness;35-44;Upper Egypt;04-مارس-25;18-مارس-25;346919;157639;2.2;3517;11;10;1;22179.2;9108.85;Concealer;TikTok;OK
+CMP0443;Instagram_Traffic_BlushPalette_Apr24;Paid;Traffic;25-34;All Egypt;03-أبريل-24;01-مايو-24;64717;20843;3.1;847;9;8;1;4918.88;11966.24;BlushPalette;Instagram;OK
+CMP0115;Instagram_Traffic_FacePrimer_May24;Paid;Traffic;All;Delta;22-مايو-24;01-يونيو-24;25204;9244;2.73;413;4;3;1;2168.07;3891.36;FacePrimer;Instagram;OK
+CMP0761;Google_ProductLaunch_SettingSpray_Feb25;Paid;Product Launch;25-34;All Egypt;28-فبراير-25;10-مارس-25;3440;850;4.05;195;9;8;1;1820.18;9282.31;SettingSpray;Google Ads;OK
+CMP0733;YouTube_Retargeting_BlushPalette_Dec24;Paid;Retargeting;All;Upper Egypt;14-ديسمبر-24;24-ديسمبر-24;12508;3337;3.75;120;1;0;1;600;740.23;BlushPalette;YouTube;OK
+CMP0402;YouTube_Retargeting_NightCream_Jan24;Paid;Retargeting;25-34;Greater Cairo;06-يناير-24;20-يناير-24;17176;10435;1.65;161;2;1;1;600;1410.09;NightCream;YouTube;OK
+CMP0029;Instagram_Awareness_BlushPalette_Apr24;Paid;Awareness;All;Delta;13-أبريل-24;20-أبريل-24;182744;68716;2.66;2488;9;8;1;13251.56;7336.61;BlushPalette;Instagram;OK
+CMP0066;TikTok_Promotion_MicellarWater_Apr25;Paid;Promotion;25-34;Greater Cairo;10-أبريل-25;01-مايو-25;30807;22378;1.38;259;3;2;1;1681.51;3115.57;MicellarWater;TikTok;OK
+CMP0404;TikTok_Awareness_Mascara_May24;Paid;Awareness;25-34;Delta;29-مايو-24;28-يونيو-24;336966;204104;1.65;2766;6;5;1;14654.84;5062.45;Mascara;TikTok;OK
+CMP0635;Google_Traffic_BlushPalette_Jul24;Paid;Traffic;25-34;Greater Cairo;03-يوليو-24;24-يوليو-24;10653;2351;4.53;669;7;6;1;3261.05;6385.58;BlushPalette;Google Ads;OK
+CMP0189;TikTok_Awareness_EyelinerPen_May24;Paid;Awareness;45+;Greater Cairo;28-مايو-24;18-يونيو-24;366517;163596;2.24;4114;9;8;1;13336.94;6985.77;EyelinerPen;TikTok;OK
+CMP0295;TikTok_ProductLaunch_MicellarWater_Jun24;Paid;Product Launch;18-24;Greater Cairo;11-يونيو-24;25-يونيو-24;39039;33947;1.15;290;2;1;1;1520.28;1773.76;MicellarWater;TikTok;OK
+CMP0479;Instagram_Promotion_EyelinerPen_Jun25;Paid;Promotion;25-34;Greater Cairo;07-يونيو-25;28-يونيو-25;29603;12636;2.34;298;5;4;1;2462.18;3836.08;EyelinerPen;Instagram;OK
+CMP0472;Instagram_Awareness_MatteLipstick_Apr24;Paid;Awareness;25-34;Alexandria;17-أبريل-24;27-أبريل-24;113303;46945;2.41;1691;8;7;1;6544.76;7101.24;MatteLipstick;Instagram;OK
+CMP0367;Instagram_Traffic_Concealer_Feb24;Paid;Traffic;All;Greater Cairo;24-فبراير-24;05-مارس-24;73981;40533;1.83;1021;6;5;1;3994.14;6635.98;Concealer;Instagram;OK
+CMP0073;Facebook_Awareness_FacePrimer_May24;Paid;Awareness;25-34;Greater Cairo;22-مايو-24;01-يونيو-24;191090;89726;2.13;3579;14;13;1;10889.79;13232.54;FacePrimer;Facebook;OK
+CMP0138;Facebook_Traffic_Mascara_Oct24;Paid;Traffic;25-34;Greater Cairo;29-أكتوبر-24;08-نوفمبر-24;34737;9747;3.56;523;5;4;1;1848.65;3830.71;Mascara;Facebook;OK
+CMP0185;Google_Traffic_SkincareSerum_Jul24;Paid;Traffic;25-34;Greater Cairo;05-يوليو-24;19-يوليو-24;5180;859;6.03;318;3;2;1;1414.98;2608.2;SkincareSerum;Google Ads;OK
+CMP0297;TikTok_Awareness_EyelinerPen_Apr24;Paid;Awareness;25-34;All Egypt;10-أبريل-24;08-مايو-24;178739;108290;1.65;1822;7;6;1;6924.53;6055.99;EyelinerPen;TikTok;OK
+CMP0448;Instagram_Awareness_BlushPalette_Apr25;Paid;Awareness;18-24;All Egypt;01-أبريل-25;15-أبريل-25;77320;35982;2.15;1060;3;2;1;6741.09;2784.64;BlushPalette;Instagram;OK
+CMP0099;Instagram_Traffic_SettingSpray_May25;Paid;Traffic;18-24;Greater Cairo;27-مايو-25;06-يونيو-25;83243;21587;3.86;1342;7;6;1;6381.16;5733.22;SettingSpray;Instagram;OK
+CMP0353;Google_Awareness_FacePrimer_Mar24;Paid;Awareness;18-24;Greater Cairo;06-مارس-24;20-مارس-24;25136;12338;2.04;1691;16;15;1;8013.14;15433.46;FacePrimer;Google Ads;OK
+CMP0851;TikTok_Promotion_SunscreenSPF50_May25;Paid;Promotion;25-34;Delta;18-مايو-25;25-مايو-25;47374;16291;2.91;380;5;4;1;2246.03;3041.42;SunscreenSPF50;TikTok;OK
+CMP0003;TikTok_Awareness_MicellarWater_Feb25;Paid;Awareness;35-44;All Egypt;28-فبراير-25;10-مارس-25;119253;63574;1.88;1827;6;5;1;7385.65;6649.37;MicellarWater;TikTok;OK
+CMP0350;Facebook_Awareness_EyelinerPen_Apr24;Paid;Awareness;35-44;Greater Cairo;01-أبريل-24;22-أبريل-24;241623;129801;1.86;2881;12;11;1;17308.23;11523.26;EyelinerPen;Facebook;OK
+CMP0700;Facebook_ProductLaunch_MicellarWater_Sep24;Paid;Product Launch;18-24;Delta;03-سبتمبر-24;17-سبتمبر-24;34084;11900;2.86;329;5;4;1;2235.99;3317.08;MicellarWater;Facebook;OK
+CMP0036;TikTok_ProductLaunch_SkincareSerum_Dec24;Paid;Product Launch;18-24;Alexandria;21-ديسمبر-24;04-يناير-25;66525;35073;1.9;473;4;3;1;4190.87;3081.02;SkincareSerum;TikTok;OK
+CMP0105;TikTok_Traffic_NightCream_Feb24;Paid;Traffic;45+;Greater Cairo;29-فبراير-24;07-مارس-24;147911;49522;2.99;1440;7;6;1;4484.42;5406.43;NightCream;TikTok;OK
+CMP0500;Facebook_Traffic_NightCream_Feb25;Paid;Traffic;45+;Greater Cairo;27-فبراير-25;20-مارس-25;30226;15730;1.92;493;6;5;1;3178.44;5249.89;NightCream;Facebook;OK
+CMP0528;YouTube_Awareness_MicellarWater_Nov24;Paid;Awareness;25-34;Greater Cairo;05-نوفمبر-24;19-نوفمبر-24;351435;167158;2.1;2423;4;3;1;17162.72;3085.38;MicellarWater;YouTube;OK
+CMP0884;Google_Awareness_MatteLipstick_Aug24;Paid;Awareness;25-34;All Egypt;12-أغسطس-24;22-أغسطس-24;25296;11112;2.28;1207;9;8;1;7939.88;8969.76;MatteLipstick;Google Ads;OK
+CMP0358;TikTok_ProductLaunch_MicellarWater_Dec24;Paid;Product Launch;All;Upper Egypt;26-ديسمبر-24;09-فبراير-25;22476;4665;4.82;349;3;2;1;957.98;1693.26;MicellarWater;TikTok;OK
+CMP0252;YouTube_ProductLaunch_EyeshadowPalette_Feb24;Paid;Product Launch;18-24;Upper Egypt;11-فبراير-24;03-مارس-24;56897;34251;1.66;366;2;1;1;2988.4;1545.9;EyeshadowPalette;YouTube;OK
+CMP0456;YouTube_Awareness_SkincareSerum_May24;Paid;Awareness;18-24;Greater Cairo;30-مايو-24;14-يوليو-24;614608;232304;2.65;4222;8;7;1;30394.76;5377.15;SkincareSerum;YouTube;OK
+CMP0756;TikTok_Traffic_EyeshadowPalette_Feb24;Paid;Traffic;25-34;Alexandria;24-فبراير-24;02-مارس-24;130555;79397;1.64;1582;7;6;1;3761.85;3970.83;EyeshadowPalette;TikTok;OK
+CMP0166;Instagram_Traffic_CleansingGel_Mar25;Paid;Traffic;45+;Delta;05-مارس-25;15-مارس-25;21772;6492;3.35;312;4;3;1;1511.46;4027.19;CleansingGel;Instagram;OK
+CMP0244;YouTube_ProductLaunch_BlushPalette_Jun24;Paid;Product Launch;35-44;Upper Egypt;09-يونيو-24;09-يوليو-24;147798;66570;2.22;1051;5;4;1;5154.79;5081.91;BlushPalette;YouTube;OK
+CMP0092;Facebook_Traffic_MatteLipstick_May24;Paid;Traffic;25-34;Greater Cairo;16-مايو-24;30-مايو-24;61382;27896;2.2;1165;10;9;1;4175.23;10287.29;MatteLipstick;Facebook;OK
+CMP0341;Instagram_Traffic_EyelinerPen_Apr24;Paid;Traffic;35-44;Alexandria;21-أبريل-24;12-مايو-24;39134;13719;2.85;603;4;3;1;2971.77;3611.91;EyelinerPen;Instagram;OK
+CMP0751;Google_Awareness_EyelinerPen_Aug24;Paid;Awareness;18-24;Alexandria;11-أغسطس-24;25-أغسطس-24;11461;5142;2.23;656;4;3;1;3360.93;3230.76;EyelinerPen;Google Ads;OK
+CMP0141;Google_Traffic_FacePrimer_Aug24;Paid;Traffic;18-24;All Egypt;21-أغسطس-24;04-سبتمبر-24;5720;2229;2.57;310;4;3;1;2111.94;3689.18;FacePrimer;Google Ads;OK
+CMP0676;Facebook_ProductLaunch_SkincareSerum_Aug24;Paid;Product Launch;All;Upper Egypt;18-أغسطس-24;28-أغسطس-24;210064;158170;1.33;2084;7;6;1;10546.53;5202.67;SkincareSerum;Facebook;OK
+CMP0551;YouTube_Retargeting_EyelinerPen_May25;Paid;Retargeting;25-34;Unknown;22-مايو-25;21-يونيو-25;13492;7644;1.77;157;2;1;1;838.21;1564.77;EyelinerPen;YouTube;OK
+CMP0429;Instagram_Awareness_SkincareSerum_May24;Paid;Awareness;25-34;Delta;02-مايو-24;16-يونيو-24;95609;34238;2.79;1179;3;2;1;6905.73;2738.71;SkincareSerum;Instagram;OK
+CMP0587;TikTok_Awareness_MatteLipstick_Jun24;Paid;Awareness;25-34;Greater Cairo;14-يونيو-24;24-يونيو-24;594560;187994;3.16;6770;11;10;1;20608.27;8253.99;MatteLipstick;TikTok;OK
+CMP0527;TikTok_Traffic_BlushPalette_Apr24;Paid;Traffic;35-44;Delta;02-أبريل-24;23-أبريل-24;76444;45278;1.69;1065;6;5;1;3551.63;6043.85;BlushPalette;TikTok;OK
+CMP0301;Instagram_Awareness_Mascara_Sep24;Paid;Awareness;25-34;All Egypt;19-سبتمبر-24;10-أكتوبر-24;299670;54085;5.54;3462;11;10;1;23822.55;9187.48;Mascara;Instagram;OK
+CMP0517;Google_Awareness_LiquidFoundation_Jan24;Paid;Awareness;18-24;Alexandria;31-يناير-24;21-فبراير-24;23623;8302;2.85;1660;10;9;1;7003.98;8805.52;LiquidFoundation;Google Ads;OK
+CMP0712;Facebook_Awareness_LipGloss_Jan25;Paid;Awareness;25-34;All Egypt;10-يناير-25;24-يناير-25;186215;35675;5.22;2441;9;8;1;11778.85;7317.02;LipGloss;Facebook;OK
+CMP0279;YouTube_Promotion_CleansingGel_May24;Paid;Promotion;18-24;Greater Cairo;07-مايو-24;17-مايو-24;73552;18087;4.07;467;3;2;1;2983.26;2557.97;CleansingGel;YouTube;OK
+CMP0015;Instagram_Traffic_Mascara_Mar25;Paid;Traffic;45+;Alexandria;24-مارس-25;31-مارس-25;99420;86453;1.15;1041;11;10;1;15210.38;9710.94;Mascara;Instagram;OK
+CMP0779;TikTok_Awareness_BlushPalette_Mar25;Paid;Awareness;All;Greater Cairo;22-مارس-25;21-أبريل-25;123691;56055;2.21;1265;5;4;1;6624.52;4436.2;BlushPalette;TikTok;OK
+CMP0487;Facebook_Traffic_MatteLipstick_Aug24;Paid;Traffic;25-34;Greater Cairo;02-أغسطس-24;30-أغسطس-24;56221;20752;2.71;1030;8;8;0;3584.77;6834.01;MatteLipstick;Facebook;OK
+CMP0867;TikTok_Traffic_SettingSpray_Feb25;Paid;Traffic;18-24;Upper Egypt;14-فبراير-25;14-مارس-25;27126;4640;5.85;329;1;1;0;1376.6;703.63;SettingSpray;TikTok;OK
+CMP0364;Instagram_ProductLaunch_SettingSpray_Aug24;Paid;Product Launch;All;Upper Egypt;15-أغسطس-24;22-أغسطس-24;24105;19623;1.23;268;1;1;0;1707.57;1018.19;SettingSpray;Instagram;OK
+CMP0791;TikTok_Traffic_CleansingGel_May25;Paid;Traffic;35-44;All Egypt;16-مايو-25;30-مايو-25;18901;10965;1.72;177;1;1;0;1093.19;686.18;CleansingGel;TikTok;OK
+CMP0272;YouTube_Traffic_EyeshadowPalette_Feb25;Paid;Traffic;All;Delta;15-فبراير-25;08-مارس-25;62139;34155;1.82;487;2;2;0;3536.02;1738.68;EyeshadowPalette;YouTube;OK
+CMP0033;YouTube_Traffic_MicellarWater_Dec24;Paid;Traffic;45+;Greater Cairo;13-ديسمبر-24;23-ديسمبر-24;83280;21838;3.81;510;1;1;0;3869.9;858.36;MicellarWater;YouTube;OK
+CMP0231;Facebook_Traffic_EyeshadowPalette_Apr24;Paid;Traffic;25-34;Greater Cairo;13-أبريل-24;11-مايو-24;19522;3957;4.93;409;3;3;0;1139.81;2618.87;EyeshadowPalette;Facebook;OK
+CMP0319;TikTok_Traffic_CleansingGel_Jun25;Paid;Traffic;18-24;Upper Egypt;26-يونيو-25;03-يوليو-25;39294;18834;2.09;376;2;2;0;1436.9;1760.57;CleansingGel;TikTok;OK
+CMP0431;YouTube_Promotion_MicellarWater_Jul24;Paid;Promotion;25-34;Greater Cairo;04-يوليو-24;25-يوليو-24;45152;11433;3.95;266;2;2;0;1666.36;1216.94;MicellarWater;YouTube;OK
+CMP0259;YouTube_Traffic_SunscreenSPF50_Mar24;Paid;Traffic;All;Delta;07-مارس-24;04-أبريل-24;92321;50286;1.84;600;2;2;0;6211.57;1659.22;SunscreenSPF50;YouTube;OK
+CMP0589;YouTube_Traffic_EyelinerPen_Feb24;Paid;Traffic;18-24;Greater Cairo;05-فبراير-24;19-فبراير-24;76562;24966;3.07;552;1;1;0;2824.19;727.89;EyelinerPen;YouTube;OK
+CMP0881;TikTok_Traffic_EyeshadowPalette_Dec24;Paid;Traffic;All;Greater Cairo;29-ديسمبر-24;19-يناير-25;51080;20883;2.45;855;3;3;0;2163.44;1874.7;EyeshadowPalette;TikTok;OK
+CMP0685;YouTube_Traffic_EyeshadowPalette_Jun25;Paid;Traffic;18-24;Greater Cairo;03-يونيو-25;17-يونيو-25;61367;53363;1.15;397;1;1;0;3131.38;783.88;EyeshadowPalette;YouTube;OK
+CMP0164;TikTok_Traffic_Mascara_Dec24;Paid;Traffic;35-44;Upper Egypt;20-ديسمبر-24;03-يناير-25;57974;29687;1.95;793;4;4;0;2014.34;3183.8;Mascara;TikTok;OK
+CMP0197;YouTube_Traffic_SunscreenSPF50_May24;Paid;Traffic;25-34;Greater Cairo;16-مايو-24;30-مايو-24;77238;41216;1.87;594;2;2;0;3576.13;1520.35;SunscreenSPF50;YouTube;OK
+CMP0704;Facebook_Traffic_NightCream_Sep24;Paid;Traffic;45+;Greater Cairo;09-سبتمبر-24;30-سبتمبر-24;9556;3973;2.41;155;1;1;0;621.14;950.68;NightCream;Facebook;OK
+CMP0625;TikTok_Traffic_BlushPalette_Feb25;Paid;Traffic;All;All Egypt;18-فبراير-25;25-فبراير-25;74615;22883;3.26;841;4;4;0;3077.5;2863.89;BlushPalette;TikTok;OK
+CMP0182;Instagram_Traffic_MicellarWater_Feb25;Paid;Traffic;18-24;Delta;15-فبراير-25;01-مارس-25;27752;12740;2.18;321;2;2;0;2085.68;1701.35;MicellarWater;Instagram;OK
+CMP0531;Instagram_Traffic_LipGloss_Apr25;Paid;Traffic;35-44;Greater Cairo;05-أبريل-25;26-أبريل-25;44202;14515;3.05;520;4;4;0;3006.18;3123.21;LipGloss;Instagram;OK
+CMP0523;Google_Awareness_EyeshadowPalette_Oct24;Paid;Awareness;25-34;Alexandria;26-أكتوبر-24;09-نوفمبر-24;13424;3976;3.38;895;8;8;0;5156.09;7103.79;EyeshadowPalette;Google Ads;OK
+CMP0239;Instagram_Awareness_LipGloss_Sep24;Paid;Awareness;18-24;Greater Cairo;07-سبتمبر-24;21-سبتمبر-24;67120;28039;2.39;1010;4;4;0;6270.91;4392.85;LipGloss;Instagram;OK
+CMP0801;Instagram_Awareness_LiquidFoundation_Jun24;Paid;Awareness;35-44;All Egypt;11-يونيو-24;02-يوليو-24;96732;29699;3.26;1117;3;3;0;5535.8;2836.35;LiquidFoundation;Instagram;OK
+CMP0028;TikTok_Awareness_Concealer_Jul24;Paid;Awareness;35-44;Alexandria;08-يوليو-24;05-أغسطس-24;334712;99264;3.37;3864;8;8;0;11893.69;6394.47;Concealer;TikTok;OK
+CMP0725;Google_Awareness_FacePrimer_Oct24;Paid;Awareness;25-34;All Egypt;26-أكتوبر-24;23-نوفمبر-24;12213;2695;4.53;767;4;4;0;4878.62;3318.3;FacePrimer;Google Ads;OK
+CMP0246;TikTok_Awareness_LiquidFoundation_Jun25;Paid;Awareness;All;All Egypt;09-يونيو-25;07-يوليو-25;97443;56966;1.71;1563;2;2;0;5120.52;1387.7;LiquidFoundation;TikTok;OK
+CMP0026;Facebook_Awareness_SkincareSerum_Sep24;Paid;Awareness;18-24;All Egypt;15-سبتمبر-24;13-أكتوبر-24;41794;6564;6.37;493;2;2;0;2988.28;1880.38;SkincareSerum;Facebook;OK
+CMP0114;Google_Awareness_Mascara_Oct24;Paid;Awareness;All;All Egypt;03-أكتوبر-24;13-أكتوبر-24;16622;9011;1.84;897;7;7;0;6216.13;7433.21;Mascara;Google Ads;OK
+CMP0538;Instagram_Awareness_CleansingGel_Apr25;Paid;Awareness;35-44;Greater Cairo;13-أبريل-25;04-مايو-25;35981;13614;2.64;419;2;2;0;3109.17;2175.09;CleansingGel;Instagram;OK
+CMP0598;YouTube_Awareness_SettingSpray_Jul24;Paid;Awareness;All;All Egypt;11-يوليو-24;25-يوليو-24;153388;72947;2.1;672;1;1;0;5335.23;734.22;SettingSpray;YouTube;OK
+CMP0754;Google_Awareness_Concealer_Mar25;Paid;Awareness;18-24;Delta;26-مارس-25;09-أبريل-25;18528;4735;3.91;741;7;7;0;9529.94;6815.62;Concealer;Google Ads;OK
+CMP0656;Google_Awareness_CleansingGel_Jun25;Paid;Awareness;35-44;Greater Cairo;15-يونيو-25;29-يونيو-25;19813;14108;1.4;1065;8;8;0;8805.1;7336.1;CleansingGel;Google Ads;OK
+CMP0152;Facebook_Awareness_Concealer_Jan24;Paid;Awareness;18-24;Alexandria;06-يناير-24;27-يناير-24;56491;18095;3.12;566;2;2;0;3051.79;1590.12;Concealer;Facebook;OK
+CMP0455;Facebook_Awareness_EyelinerPen_Oct24;Paid;Awareness;25-34;Alexandria;12-أكتوبر-24;26-نوفمبر-24;30118;10173;2.96;387;2;2;0;1877.13;2557.61;EyelinerPen;Facebook;OK
+CMP0199;Facebook_Awareness_BlushPalette_Mar24;Paid;Awareness;35-44;Greater Cairo;06-مارس-24;03-أبريل-24;18739;12745;1.47;281;1;1;0;1018.87;839.77;BlushPalette;Facebook;OK
+CMP0831;TikTok_Awareness_LipGloss_Sep24;Paid;Awareness;45+;Alexandria;13-سبتمبر-24;27-سبتمبر-24;126221;109718;1.15;1159;3;3;0;5958.79;2162.73;LipGloss;TikTok;OK
+CMP0425;Google_Awareness_NightCream_Jun25;Paid;Awareness;All;All Egypt;25-يونيو-25;09-يوليو-25;7072;2456;2.88;264;1;1;0;2852.37;851.16;NightCream;Google Ads;OK
+CMP0135;Google_Awareness_NightCream_Jan25;Paid;Awareness;45+;Greater Cairo;12-يناير-25;22-يناير-25;33520;22127;1.51;2084;17;17;0;12181.36;15147.75;NightCream;Google Ads;OK
+CMP0698;YouTube_Awareness_SettingSpray_Sep24;Paid;Awareness;25-34;Greater Cairo;06-سبتمبر-24;13-سبتمبر-24;86150;50230;1.72;397;1;1;0;5058.35;1009.44;SettingSpray;YouTube;OK
+CMP0293;Instagram_Awareness_NightCream_Dec24;Paid;Awareness;All;Greater Cairo;09-ديسمبر-24;23-ديسمبر-24;204602;76865;2.66;2280;7;7;0;13014.59;5525.32;NightCream;Instagram;OK
+CMP0726;Instagram_Awareness_LipGloss_Apr24;Paid;Awareness;35-44;Alexandria;27-أبريل-24;25-مايو-24;83293;44978;1.85;1064;4;4;0;5789.64;3805.25;LipGloss;Instagram;OK
+CMP0194;Instagram_Awareness_LipGloss_Jun25;Paid;Awareness;25-34;Alexandria;22-يونيو-25;20-يوليو-25;63885;53974;1.18;1483;4;4;0;6650.42;3037.01;LipGloss;Instagram;OK
+CMP0167;Facebook_Awareness_MicellarWater_Jun25;Paid;Awareness;25-34;All Egypt;27-يونيو-25;27-يوليو-25;122482;89325;1.37;1542;5;5;0;7653.38;4755.46;MicellarWater;Facebook;OK
+CMP0262;TikTok_Awareness_EyelinerPen_Sep24;Paid;Awareness;All;Alexandria;13-سبتمبر-24;13-أكتوبر-24;200500;93045;2.15;1767;4;4;0;8636.26;3205.64;EyelinerPen;TikTok;OK
+CMP0549;Instagram_Awareness_CleansingGel_Mar25;Paid;Awareness;25-34;Delta;04-مارس-25;18-أبريل-25;52571;45714;1.15;705;3;3;0;6156.1;4268.75;CleansingGel;Instagram;OK
+CMP0125;Facebook_Awareness_MatteLipstick_Feb24;Paid;Awareness;35-44;All Egypt;29-فبراير-24;30-مارس-24;294901;256436;1.15;3964;12;12;0;15981.92;8979.46;MatteLipstick;Facebook;OK
+CMP0326;YouTube_Awareness_Concealer_Sep24;Paid;Awareness;All;Delta;25-سبتمبر-24;09-أكتوبر-24;197672;52167;3.79;1539;3;3;0;9945.47;2239.19;Concealer;YouTube;OK
+CMP0057;Facebook_Awareness_NightCream_Oct24;Paid;Awareness;35-44;Greater Cairo;17-أكتوبر-24;14-نوفمبر-24;40969;12393;3.31;563;3;3;0;2640.75;2884.91;NightCream;Facebook;OK
+CMP0280;Instagram_Awareness_LipGloss_Jun24;Paid;Awareness;18-24;Alexandria;11-يونيو-24;11-يوليو-24;188706;93770;2.01;2470;5;5;0;10253.69;4497.26;LipGloss;Instagram;OK
+CMP0708;TikTok_Awareness_BlushPalette_Dec24;Paid;Awareness;All;All Egypt;07-ديسمبر-24;21-ديسمبر-24;197094;70265;2.81;2510;6;6;0;10800.04;3923.47;BlushPalette;TikTok;OK
+CMP0609;Google_Awareness_SunscreenSPF50_Feb24;Paid;Awareness;25-34;Greater Cairo;03-فبراير-24;24-فبراير-24;12415;3496;3.55;689;5;5;0;3821.73;4748.27;SunscreenSPF50;Google Ads;OK
+CMP0824;Facebook_Awareness_NightCream_Jun25;Paid;Awareness;25-34;All Egypt;18-يونيو-25;28-يونيو-25;55480;15956;3.48;804;3;3;0;3687.78;2109.73;NightCream;Facebook;OK
+CMP0861;YouTube_Awareness_MatteLipstick_Mar25;Paid;Awareness;25-34;Greater Cairo;01-مارس-25;31-مارس-25;44621;27891;1.6;297;1;1;0;2991.8;1031.97;MatteLipstick;YouTube;OK
+CMP0735;Facebook_Awareness_NightCream_Apr24;Paid;Awareness;25-34;Unknown;08-أبريل-24;22-أبريل-24;76902;20159;3.81;942;5;5;0;5359.78;5159.63;NightCream;Facebook;OK
+CMP0865;Facebook_Awareness_FacePrimer_Jul24;Paid;Awareness;18-24;Greater Cairo;02-يوليو-24;12-يوليو-24;129956;46781;2.78;1212;3;3;0;7745.29;2390.33;FacePrimer;Facebook;OK
+CMP0571;Instagram_Awareness_EyelinerPen_Jun25;Paid;Awareness;45+;All Egypt;09-يونيو-25;23-يونيو-25;54502;8003;6.81;782;1;1;0;4750.8;1120.69;EyelinerPen;Instagram;OK
+CMP0343;Facebook_Awareness_EyelinerPen_Feb25;Paid;Awareness;35-44;All Egypt;04-فبراير-25;04-مارس-25;27670;5100;5.43;294;1;1;0;2201.08;950.27;EyelinerPen;Facebook;OK
+CMP0788;Facebook_Awareness_EyelinerPen_Jul24;Paid;Awareness;25-34;All Egypt;22-يوليو-24;05-أغسطس-24;12975;5945;2.18;184;1;1;0;600;839.3;EyelinerPen;Facebook;OK
+CMP0641;Instagram_Awareness_NightCream_May24;Paid;Awareness;25-34;Upper Egypt;30-مايو-24;13-يونيو-24;83518;31009;2.69;1156;5;5;0;6922.15;5018.87;NightCream;Instagram;OK
+CMP0283;Instagram_Awareness_SunscreenSPF50_Aug24;Paid;Awareness;18-24;Greater Cairo;08-أغسطس-24;22-أغسطس-24;113310;48554;2.33;981;1;1;0;8158.29;884.71;SunscreenSPF50;Instagram;OK
+CMP0363;YouTube_Awareness_EyeshadowPalette_Jul24;Paid;Awareness;All;Greater Cairo;09-يوليو-24;19-يوليو-24;196922;84954;2.32;1165;1;1;0;9338.39;768.04;EyeshadowPalette;YouTube;OK
+CMP0507;TikTok_Awareness_MicellarWater_Aug24;Paid;Awareness;25-34;Alexandria;14-أغسطس-24;11-سبتمبر-24;101302;49777;2.04;1020;2;2;0;3281.53;1237.58;MicellarWater;TikTok;OK
+CMP0547;Instagram_Awareness_MicellarWater_May25;Paid;Awareness;45+;All Egypt;05-مايو-25;19-مايو-25;94688;67240;1.41;1249;4;4;0;8676.35;4124.41;MicellarWater;Instagram;OK
+CMP0897;TikTok_Awareness_CleansingGel_Mar24;Paid;Awareness;All;Alexandria;13-مارس-24;03-أبريل-24;75507;19565;3.86;526;2;2;0;3006.57;2216.14;CleansingGel;TikTok;OK
+CMP0482;YouTube_Awareness_Mascara_Sep24;Paid;Awareness;25-34;Alexandria;21-سبتمبر-24;12-أكتوبر-24;70509;29995;2.35;517;1;1;0;4548.85;754.66;Mascara;YouTube;OK
+CMP0638;Facebook_Awareness_SkincareSerum_Oct24;Paid;Awareness;35-44;Greater Cairo;14-أكتوبر-24;24-أكتوبر-24;199387;49729;4.01;3984;14;14;0;10182.91;9461.15;SkincareSerum;Facebook;OK
+CMP0866;Instagram_Awareness_SkincareSerum_May25;Paid;Awareness;35-44;Upper Egypt;07-مايو-25;14-مايو-25;17938;4991;3.59;219;1;1;0;1529.9;877.2;SkincareSerum;Instagram;OK
+CMP0256;Facebook_Awareness_SkincareSerum_Feb25;Paid;Awareness;25-34;Delta;05-فبراير-25;05-مارس-25;66305;34177;1.94;747;2;2;0;5535.88;1707.91;SkincareSerum;Facebook;OK
+CMP0591;TikTok_Awareness_LiquidFoundation_May24;Paid;Awareness;18-24;All Egypt;19-مايو-24;02-يونيو-24;115043;42871;2.68;1097;2;2;0;4431.6;1398.07;LiquidFoundation;TikTok;OK
+CMP0634;Facebook_Awareness_MatteLipstick_Jan25;Paid;Awareness;45+;Greater Cairo;21-يناير-25;20-فبراير-25;102059;32525;3.14;1152;6;6;0;6122.05;5502.72;MatteLipstick;Facebook;OK
+CMP0841;Facebook_Awareness_Mascara_Jun24;Paid;Awareness;All;Alexandria;24-يونيو-24;04-يوليو-24;66905;27508;2.43;1006;4;4;0;3173.92;2820.34;Mascara;Facebook;OK
+CMP0671;TikTok_Awareness_LiquidFoundation_Sep24;Paid;Awareness;45+;All Egypt;30-سبتمبر-24;10-أكتوبر-24;78744;34086;2.31;824;2;2;0;2777.36;1650.38;LiquidFoundation;TikTok;OK
+CMP0218;TikTok_Awareness_NightCream_Oct24;Paid;Awareness;18-24;Greater Cairo;27-أكتوبر-24;10-نوفمبر-24;233635;203161;1.15;2061;5;5;0;8509.08;3444.79;NightCream;TikTok;OK
+CMP0321;Facebook_Awareness_SettingSpray_Oct24;Paid;Awareness;25-34;Alexandria;25-أكتوبر-24;15-نوفمبر-24;70711;24217;2.92;914;3;3;0;5090.49;2692.1;SettingSpray;Facebook;OK
+CMP0773;Facebook_Awareness_MatteLipstick_Dec24;Paid;Awareness;25-34;Greater Cairo;25-ديسمبر-24;08-يناير-25;18067;3047;5.93;262;1;1;0;1373.56;914.37;MatteLipstick;Facebook;OK
+CMP0234;Google_Awareness_LipGloss_Jul24;Paid;Awareness;18-24;Delta;20-يوليو-24;17-أغسطس-24;10009;4058;2.47;702;5;5;0;3163.98;4273.12;LipGloss;Google Ads;OK
+CMP0269;TikTok_Awareness_MicellarWater_Feb24;Paid;Awareness;18-24;Greater Cairo;20-فبراير-24;27-فبراير-24;162502;24104;6.74;1467;2;2;0;6442.3;1040.93;MicellarWater;TikTok;OK
+CMP0108;TikTok_Awareness_FacePrimer_Feb24;Paid;Awareness;18-24;Greater Cairo;08-فبراير-24;15-فبراير-24;212877;68252;3.12;1410;3;3;0;7769.68;2576.9;FacePrimer;TikTok;OK
+CMP0025;Instagram_Awareness_NightCream_Jun24;Paid;Awareness;25-34;Delta;07-يونيو-24;21-يونيو-24;66676;57979;1.15;990;3;3;0;5168.44;2548.43;NightCream;Instagram;OK
+CMP0090;TikTok_Awareness_LipGloss_Dec24;Paid;Awareness;25-34;Greater Cairo;09-ديسمبر-24;19-ديسمبر-24;249365;76781;3.25;2438;7;7;0;9474.27;6389.64;LipGloss;TikTok;OK
+CMP0006;Facebook_Awareness_SkincareSerum_Feb24;Paid;Awareness;25-34;Alexandria;22-فبراير-24;07-مارس-24;101334;26285;3.86;1220;4;4;0;7577.46;3097.92;SkincareSerum;Facebook;OK
+CMP0437;TikTok_Awareness_CleansingGel_Feb25;Paid;Awareness;All;Greater Cairo;28-فبراير-25;07-مارس-25;49408;20649;2.39;580;2;2;0;2756.86;2340.25;CleansingGel;TikTok;OK
+CMP0521;Google_Awareness_SkincareSerum_Dec24;Paid;Awareness;25-34;Unknown;26-ديسمبر-24;09-يناير-25;6786;2067;3.28;397;2;2;0;2266.97;1739.14;SkincareSerum;Google Ads;OK
+CMP0344;Instagram_Awareness_LipGloss_May24;Paid;Awareness;25-34;Greater Cairo;24-مايو-24;03-يونيو-24;47549;33704;1.41;605;2;2;0;3377.85;2546.25;LipGloss;Instagram;OK
+CMP0315;Instagram_Awareness_MatteLipstick_Jun25;Paid;Awareness;25-34;Delta;03-يونيو-25;10-يونيو-25;31362;10018;3.13;366;1;1;0;2065.14;1028.54;MatteLipstick;Instagram;OK
+CMP0392;Facebook_Awareness_CleansingGel_Oct24;Paid;Awareness;All;Greater Cairo;03-أكتوبر-24;17-أكتوبر-24;20372;6916;2.95;363;2;2;0;1353.16;1896.93;CleansingGel;Facebook;OK
+CMP0187;YouTube_Awareness_SunscreenSPF50_Feb25;Paid;Awareness;All;Upper Egypt;11-فبراير-25;25-فبراير-25;279063;108446;2.57;1405;2;2;0;12698.41;1908.92;SunscreenSPF50;YouTube;OK
+CMP0511;TikTok_Awareness_BlushPalette_Dec24;Paid;Awareness;45+;All Egypt;26-ديسمبر-24;23-يناير-25;62939;21273;2.96;660;2;2;0;3665.53;1433.2;BlushPalette;TikTok;OK
+CMP0109;Google_Awareness_NightCream_Jun25;Paid;Awareness;All;Alexandria;29-يونيو-25;06-يوليو-25;44329;35027;1.27;2523;12;12;0;13258.05;13463.16;NightCream;Google Ads;OK
+CMP0814;TikTok_Awareness_FacePrimer_Jan24;Paid;Awareness;18-24;Delta;20-يناير-24;30-يناير-24;158245;54472;2.91;1734;6;6;0;6074.94;4427.2;FacePrimer;TikTok;OK
+CMP0352;TikTok_Awareness_MicellarWater_Mar24;Paid;Awareness;25-34;Greater Cairo;13-مارس-24;10-أبريل-24;86074;23069;3.73;599;2;2;0;4517.08;1865.12;MicellarWater;TikTok;OK
+CMP0204;TikTok_Awareness_MicellarWater_Dec24;Paid;Awareness;18-24;All Egypt;14-ديسمبر-24;28-ديسمبر-24;161355;57981;2.78;1789;5;5;0;7779.56;3260.48;MicellarWater;TikTok;OK
+CMP0768;YouTube_Awareness_Concealer_Mar24;Paid;Awareness;25-34;Greater Cairo;29-مارس-24;12-أبريل-24;528916;196371;2.69;3102;8;8;0;26488.35;6669.12;Concealer;YouTube;OK
+CMP0250;Instagram_Awareness_LiquidFoundation_Aug24;Paid;Awareness;18-24;Greater Cairo;11-أغسطس-24;25-أغسطس-24;77642;30275;2.56;758;0;0;0;5314.72;0;LiquidFoundation;Instagram;OK
+CMP0086;Instagram_Awareness_SkincareSerum_Jul24;Paid;Awareness;45+;Upper Egypt;02-يوليو-24;12-يوليو-24;58862;16941;3.47;844;2;2;0;3729.55;2237.59;SkincareSerum;Instagram;OK
+CMP0426;Instagram_Awareness_FacePrimer_Sep24;Paid;Awareness;25-34;Alexandria;26-سبتمبر-24;10-أكتوبر-24;115137;49202;2.34;1106;4;4;0;7613.99;3423.95;FacePrimer;Instagram;OK
+CMP0065;Google_Awareness_CleansingGel_Feb24;Paid;Awareness;25-34;All Egypt;11-فبراير-24;03-مارس-24;23104;5143;4.49;1120;6;6;0;8474.63;4962.12;CleansingGel;Google Ads;OK
+CMP0730;YouTube_Awareness_BlushPalette_Jan24;Paid;Awareness;25-34;Greater Cairo;22-يناير-24;29-يناير-24;102190;49237;2.08;524;1;1;0;3972.13;883.32;BlushPalette;YouTube;OK
+CMP0385;Instagram_Awareness_SettingSpray_May25;Paid;Awareness;35-44;Delta;03-مايو-25;17-مايو-25;33256;15413;2.16;453;2;2;0;2892.03;1888.97;SettingSpray;Instagram;OK
+CMP0179;Google_Awareness_FacePrimer_Aug24;Paid;Awareness;25-34;All Egypt;13-أغسطس-24;03-سبتمبر-24;7566;1613;4.69;549;4;4;0;2657.06;3369.87;FacePrimer;Google Ads;OK
+CMP0820;Instagram_Awareness_LiquidFoundation_Oct24;Paid;Awareness;45+;All Egypt;21-أكتوبر-24;11-نوفمبر-24;94354;47641;1.98;1207;5;5;0;8262.86;4322.18;LiquidFoundation;Instagram;OK
+CMP0289;YouTube_Awareness_EyeshadowPalette_Jan25;Paid;Awareness;25-34;Greater Cairo;03-يناير-25;31-يناير-25;469727;166539;2.82;3499;6;6;0;22528.06;6037.55;EyeshadowPalette;YouTube;OK
+CMP0650;Instagram_Awareness_MicellarWater_Aug24;Paid;Awareness;18-24;Alexandria;05-أغسطس-24;26-أغسطس-24;64692;19028;3.4;839;1;1;0;3112.33;786.24;MicellarWater;Instagram;OK
+CMP0556;TikTok_Awareness_EyeshadowPalette_Apr24;Paid;Awareness;45+;Upper Egypt;04-أبريل-24;18-أبريل-24;204407;69180;2.95;1571;6;6;0;8313.4;5888.35;EyeshadowPalette;TikTok;OK
+CMP0214;YouTube_Awareness_Mascara_Jun24;Paid;Awareness;35-44;Greater Cairo;26-يونيو-24;26-يوليو-24;361851;82187;4.4;2022;3;3;0;14684.97;2178.38;Mascara;YouTube;OK
+CMP0348;Facebook_Awareness_BlushPalette_Nov24;Paid;Awareness;18-24;All Egypt;18-نوفمبر-24;28-نوفمبر-24;89285;58416;1.53;1114;7;7;0;5259.98;7676.43;BlushPalette;Facebook;OK
+CMP0049;Instagram_Awareness_SkincareSerum_Jan24;Paid;Awareness;18-24;Alexandria;03-يناير-24;02-فبراير-24;44076;31312;1.41;581;2;2;0;2798.36;1590.11;SkincareSerum;Instagram;OK
+CMP0682;YouTube_Awareness_CleansingGel_May24;Paid;Awareness;25-34;Upper Egypt;08-مايو-24;18-مايو-24;316527;272882;1.16;1866;2;2;0;14684.37;1389.54;CleansingGel;YouTube;OK
+CMP0312;YouTube_Retargeting_MatteLipstick_Jun25;Paid;Retargeting;35-44;All Egypt;28-يونيو-25;12-يوليو-25;32991;11877;2.78;330;3;1;2;1606.92;2145.52;MatteLipstick;YouTube;OK
+CMP0103;Instagram_Traffic_FacePrimer_Sep24;Paid;Traffic;25-34;All Egypt;19-سبتمبر-24;03-أكتوبر-24;83652;34510;2.42;1970;14;12;2;7316.79;13485.86;FacePrimer;Instagram;OK
+CMP0540;Instagram_Awareness_CleansingGel_Mar25;Paid;Awareness;35-44;Greater Cairo;31-مارس-25;10-أبريل-25;184342;95754;1.93;2609;11;9;2;13936.64;7501.7;CleansingGel;Instagram;OK
+CMP0727;Instagram_Traffic_CleansingGel_Aug24;Paid;Traffic;35-44;All Egypt;30-أغسطس-24;20-سبتمبر-24;60372;35467;1.7;793;7;5;2;4674.38;6769.37;CleansingGel;Instagram;OK
+CMP0697;Facebook_ProductLaunch_MicellarWater_Jun25;Paid;Product Launch;All;Delta;10-يونيو-25;24-يونيو-25;37207;10823;3.44;528;8;6;2;2216.44;5666.11;MicellarWater;Facebook;OK
+CMP0852;Instagram_Promotion_NightCream_Oct24;Paid;Promotion;18-24;Alexandria;09-أكتوبر-24;23-أكتوبر-24;24128;8067;2.99;345;6;4;2;1533.16;5834.85;NightCream;Instagram;OK
+CMP0545;TikTok_ProductLaunch_LipGloss_Apr25;Paid;Product Launch;All;All Egypt;08-أبريل-25;18-أبريل-25;107668;18208;5.91;879;6;4;2;6252.02;6255.3;LipGloss;TikTok;OK
+CMP0039;Facebook_ProductLaunch_LipGloss_Aug24;Paid;Product Launch;25-34;Delta;04-أغسطس-24;18-سبتمبر-24;42783;12565;3.41;538;6;4;2;2481.61;4325.14;LipGloss;Facebook;OK
+CMP0047;Google_Awareness_MicellarWater_Sep24;Paid;Awareness;18-24;Delta;08-سبتمبر-24;06-أكتوبر-24;30059;13748;2.19;1746;15;13;2;11109.91;14921.19;MicellarWater;Google Ads;OK
+CMP0081;Instagram_Traffic_LiquidFoundation_Sep24;Paid;Traffic;25-34;Greater Cairo;06-سبتمبر-24;27-سبتمبر-24;41262;14393;2.87;827;8;6;2;2896.67;6010.71;LiquidFoundation;Instagram;OK
+CMP0131;Google_Promotion_MatteLipstick_Aug24;Paid;Promotion;45+;All Egypt;13-أغسطس-24;23-أغسطس-24;2905;934;3.11;137;5;3;2;1051.57;5288.26;MatteLipstick;Google Ads;OK
+CMP0222;Google_Awareness_BlushPalette_Jan24;Paid;Awareness;18-24;Greater Cairo;28-يناير-24;11-فبراير-24;16130;11129;1.45;969;7;5;2;5134.58;7176.82;BlushPalette;Google Ads;OK
+CMP0577;Instagram_Traffic_SunscreenSPF50_Jan25;Paid;Traffic;35-44;All Egypt;03-يناير-25;31-يناير-25;81225;32187;2.52;1007;7;5;2;6412.42;7413.43;SunscreenSPF50;Instagram;OK
+CMP0642;Facebook_ProductLaunch_EyelinerPen_Sep24;Paid;Product Launch;45+;Greater Cairo;15-سبتمبر-24;25-سبتمبر-24;49875;23853;2.09;557;8;6;2;4437.28;7704;EyelinerPen;Facebook;OK
+CMP0846;Facebook_Traffic_SunscreenSPF50_Jan25;Paid;Traffic;35-44;Upper Egypt;28-يناير-25;18-فبراير-25;239438;50818;4.71;4894;41;39;2;16070.42;40201.27;SunscreenSPF50;Facebook;OK
+CMP0610;Instagram_Traffic_MicellarWater_Mar24;Paid;Traffic;35-44;Alexandria;29-مارس-24;26-أبريل-24;48403;9196;5.26;703;7;5;2;4241.99;8275.54;MicellarWater;Instagram;OK
+CMP0422;YouTube_Promotion_LiquidFoundation_May25;Paid;Promotion;25-34;Delta;06-مايو-25;27-مايو-25;95700;26046;3.67;618;5;3;2;5385.72;4225.31;LiquidFoundation;YouTube;OK
+CMP0553;YouTube_Promotion_NightCream_May25;Paid;Promotion;18-24;Upper Egypt;07-مايو-25;06-يونيو-25;157440;55753;2.82;907;7;5;2;8316.63;5390.22;NightCream;YouTube;OK
+CMP0782;TikTok_Awareness_BlushPalette_Mar24;Paid;Awareness;All;Delta;24-مارس-24;07-أبريل-24;221376;104764;2.11;2626;12;10;2;8428.77;11189.11;BlushPalette;TikTok;OK
+CMP0216;Instagram_Awareness_Mascara_Sep24;Paid;Awareness;25-34;Alexandria;06-سبتمبر-24;04-أكتوبر-24;334005;69876;4.78;3972;13;11;2;26883.02;13274.65;Mascara;Instagram;OK
+CMP0466;Facebook_Awareness_EyeshadowPalette_Apr24;Paid;Awareness;18-24;Alexandria;06-أبريل-24;16-أبريل-24;178250;125570;1.42;2443;15;13;2;12324.75;14616.17;EyeshadowPalette;Facebook;OK
+CMP0832;TikTok_Traffic_Concealer_Apr25;Paid;Traffic;25-34;Delta;06-أبريل-25;16-أبريل-25;183085;56182;3.26;1553;8;6;2;6590.07;6886.71;Concealer;TikTok;OK
+CMP0254;Facebook_Awareness_EyeshadowPalette_Nov24;Paid;Awareness;45+;All Egypt;30-نوفمبر-24;07-ديسمبر-24;138651;50235;2.76;2915;29;27;2;11933.98;18738.42;EyeshadowPalette;Facebook;OK
+CMP0583;TikTok_Awareness_SunscreenSPF50_Jan24;Paid;Awareness;All;Greater Cairo;14-يناير-24;11-فبراير-24;529794;128581;4.12;4862;12;10;2;15995.47;7907.61;SunscreenSPF50;TikTok;OK
+CMP0366;TikTok_Awareness_EyelinerPen_Apr25;Paid;Awareness;45+;Alexandria;09-أبريل-25;19-أبريل-25;304048;230106;1.32;4333;9;7;2;12549.46;6746.45;EyelinerPen;TikTok;OK
+CMP0619;Facebook_Traffic_LiquidFoundation_Jul24;Paid;Traffic;25-34;Alexandria;27-يوليو-24;26-أغسطس-24;97124;67452;1.44;1579;10;8;2;4757.34;9681.6;LiquidFoundation;Facebook;OK
+CMP0337;Instagram_Awareness_LiquidFoundation_Jun24;Paid;Awareness;All;Greater Cairo;13-يونيو-24;11-يوليو-24;224907;62003;3.63;3676;9;7;2;14108.41;7262.89;LiquidFoundation;Instagram;OK
+CMP0813;Facebook_ProductLaunch_SkincareSerum_Apr25;Paid;Product Launch;35-44;Alexandria;03-أبريل-25;17-أبريل-25;29898;16447;1.82;305;5;3;2;1978.24;4416.62;SkincareSerum;Facebook;OK
+CMP0614;Instagram_Traffic_SettingSpray_Jan25;Paid;Traffic;25-34;Greater Cairo;17-يناير-25;27-يناير-25;141819;72877;1.95;2372;15;13;2;9153.31;14107.24;SettingSpray;Instagram;OK
+CMP0076;TikTok_Traffic_SkincareSerum_Mar24;Paid;Traffic;45+;Greater Cairo;10-مارس-24;17-مارس-24;239158;141024;1.7;2346;14;12;2;13173.99;13543.23;SkincareSerum;TikTok;OK
+CMP0034;Facebook_Awareness_LiquidFoundation_Dec24;Paid;Awareness;45+;Greater Cairo;24-ديسمبر-24;03-يناير-25;185983;41805;4.45;2871;11;9;2;14027.19;6708.84;LiquidFoundation;Facebook;OK
+CMP0542;TikTok_Traffic_SettingSpray_May24;Paid;Traffic;35-44;Greater Cairo;04-مايو-24;01-يونيو-24;103066;36723;2.81;1326;6;4;2;3655.95;5628.98;SettingSpray;TikTok;OK
+CMP0129;Facebook_Traffic_SunscreenSPF50_Feb24;Paid;Traffic;25-34;All Egypt;19-فبراير-24;18-مارس-24;77455;15324;5.05;1051;7;5;2;4407.07;5513.86;SunscreenSPF50;Facebook;OK
+CMP0082;YouTube_Awareness_BlushPalette_Mar24;Paid;Awareness;25-34;Greater Cairo;24-مارس-24;31-مارس-24;1997414;692083;2.89;10910;21;19;2;97192.18;22150.94;BlushPalette;YouTube;OK
+CMP0122;Google_Traffic_LipGloss_Jun25;Paid;Traffic;All;Delta;21-يونيو-25;28-يونيو-25;8592;3384;2.54;643;8;6;2;3131.63;6163.45;LipGloss;Google Ads;OK
+CMP0822;TikTok_Promotion_SettingSpray_Jan25;Paid;Promotion;18-24;Alexandria;20-يناير-25;17-فبراير-25;44736;22913;1.95;534;5;3;2;1640.7;5272.33;SettingSpray;TikTok;OK
+CMP0439;Google_Awareness_SkincareSerum_Apr24;Paid;Awareness;All;All Egypt;29-أبريل-24;06-مايو-24;26044;11712;2.22;1671;12;10;2;7316.99;13464.54;SkincareSerum;Google Ads;OK
+CMP0200;Instagram_Traffic_MicellarWater_Jun25;Paid;Traffic;18-24;Greater Cairo;26-يونيو-25;10-يوليو-25;85829;36768;2.33;1604;10;8;2;7707.08;8620.73;MicellarWater;Instagram;OK
+CMP0481;TikTok_Traffic_NightCream_Jul24;Paid;Traffic;18-24;All Egypt;31-يوليو-24;10-أغسطس-24;207626;79214;2.62;2068;9;7;2;7792.85;7568.4;NightCream;TikTok;OK
+CMP0550;Instagram_ProductLaunch_NightCream_Aug24;Paid;Product Launch;All;Greater Cairo;20-أغسطس-24;03-سبتمبر-24;128445;21917;5.86;1807;6;4;2;8799.36;4932.59;NightCream;Instagram;OK
+CMP0168;Instagram_Traffic_BlushPalette_Jun24;Paid;Traffic;18-24;Alexandria;06-يونيو-24;16-يونيو-24;112393;37896;2.97;1674;10;8;2;7996.57;8419.12;BlushPalette;Instagram;OK
+CMP0093;Facebook_Promotion_MatteLipstick_Feb25;Paid;Promotion;All;Unknown;14-فبراير-25;07-مارس-25;52484;45638;1.15;511;10;8;2;3252.07;7821.36;MatteLipstick;Facebook;OK
+CMP0011;TikTok_Traffic_MatteLipstick_Oct24;Paid;Traffic;18-24;Alexandria;22-أكتوبر-24;19-نوفمبر-24;170889;33192;5.15;2211;10;8;2;7831.97;8319.05;MatteLipstick;TikTok;OK
+CMP0278;YouTube_Promotion_SettingSpray_Oct24;Paid;Promotion;25-34;Alexandria;17-أكتوبر-24;31-أكتوبر-24;139967;69308;2.02;851;6;4;2;7901.73;5231.1;SettingSpray;YouTube;OK
+CMP0416;Google_Awareness_NightCream_Oct24;Paid;Awareness;18-24;Greater Cairo;05-أكتوبر-24;26-أكتوبر-24;26049;11227;2.32;1565;14;12;2;9400.28;16438.73;NightCream;Google Ads;OK
+CMP0651;YouTube_Promotion_NightCream_Apr24;Paid;Promotion;All;Alexandria;30-أبريل-24;21-مايو-24;133587;46100;2.9;584;5;3;2;5532.47;3088.56;NightCream;YouTube;OK
+CMP0620;Instagram_Awareness_LipGloss_Sep24;Paid;Awareness;All;All Egypt;04-سبتمبر-24;02-أكتوبر-24;217500;76424;2.85;2938;10;8;2;15968.2;9189.83;LipGloss;Instagram;OK
+CMP0705;YouTube_Traffic_MicellarWater_Jan24;Paid;Traffic;25-34;Delta;01-يناير-24;29-يناير-24;363566;86060;4.22;2324;8;6;2;15059.04;6936.61;MicellarWater;YouTube;OK
+CMP0742;YouTube_Retargeting_BlushPalette_Feb24;Paid;Retargeting;18-24;Greater Cairo;05-فبراير-24;19-فبراير-24;37494;7748;4.84;410;3;1;2;1564.73;2064.77;BlushPalette;YouTube;OK
+CMP0631;Facebook_ProductLaunch_LipGloss_Jul24;Paid;Product Launch;35-44;All Egypt;28-يوليو-24;27-أغسطس-24;40855;19853;2.06;527;8;6;2;2211.81;7057.56;LipGloss;Facebook;OK
+CMP0744;Instagram_ProductLaunch_CleansingGel_Feb25;Paid;Product Launch;35-44;All Egypt;16-فبراير-25;23-فبراير-25;24731;6415;3.86;269;5;3;2;1682.1;4293.67;CleansingGel;Instagram;OK
+CMP0017;Google_Awareness_EyelinerPen_Feb25;Paid;Awareness;25-34;Delta;17-فبراير-25;24-فبراير-25;25655;5235;4.9;1502;8;6;2;11713.29;8847.15;EyelinerPen;Google Ads;OK
+CMP0403;Google_Promotion_FacePrimer_Jun24;Paid;Promotion;25-34;All Egypt;25-يونيو-24;09-يوليو-24;2148;921;2.33;130;5;3;2;714.11;5843.5;FacePrimer;Google Ads;OK
+CMP0409;Google_Awareness_FacePrimer_Feb25;Paid;Awareness;25-34;All Egypt;20-فبراير-25;06-مارس-25;33752;12692;2.66;2502;15;13;2;11790.75;15637.27;FacePrimer;Google Ads;OK
+CMP0005;Instagram_Promotion_EyeshadowPalette_May25;Paid;Promotion;25-34;Alexandria;07-مايو-25;04-يونيو-25;27709;8624;3.21;401;6;4;2;2035.4;6130.26;EyeshadowPalette;Instagram;OK
+CMP0575;Instagram_Promotion_Mascara_Aug24;Paid;Promotion;35-44;Delta;31-أغسطس-24;14-سبتمبر-24;27441;5085;5.4;390;6;4;2;1678.6;7651.2;Mascara;Instagram;OK
+CMP0626;Instagram_Promotion_SettingSpray_May24;Paid;Promotion;All;Greater Cairo;02-مايو-24;23-مايو-24;21720;9341;2.33;272;5;3;2;1275.84;3696.82;SettingSpray;Instagram;OK
+CMP0796;Instagram_ProductLaunch_SettingSpray_May24;Paid;Product Launch;18-24;All Egypt;23-مايو-24;07-يوليو-24;30114;21960;1.37;481;6;4;2;2051.87;5060.29;SettingSpray;Instagram;OK
+CMP0169;Facebook_Traffic_Concealer_Jul24;Paid;Traffic;45+;Greater Cairo;17-يوليو-24;31-أغسطس-24;58945;27308;2.16;1316;12;10;2;3051.91;8311.58;Concealer;Facebook;OK
+CMP0453;YouTube_Promotion_Mascara_Feb24;Paid;Promotion;All;Greater Cairo;19-فبراير-24;04-مارس-24;93523;58132;1.61;508;4;2;2;3182.7;3480.17;Mascara;YouTube;OK
+CMP0839;YouTube_Promotion_SkincareSerum_Jun25;Paid;Promotion;25-34;Alexandria;06-يونيو-25;04-يوليو-25;138370;60577;2.28;786;6;4;2;5887.34;5260.33;SkincareSerum;YouTube;OK
+CMP0139;TikTok_Promotion_NightCream_May25;Paid;Promotion;18-24;Alexandria;02-مايو-25;16-يونيو-25;131462;19624;6.7;1369;10;8;2;5555.93;8508.45;NightCream;TikTok;OK
+CMP0347;Instagram_ProductLaunch_SunscreenSPF50_Jan25;Paid;Product Launch;18-24;Delta;30-يناير-25;06-فبراير-25;50217;23155;2.17;641;8;6;2;3556.58;5579.63;SunscreenSPF50;Instagram;OK
+CMP0427;YouTube_Traffic_LiquidFoundation_Feb25;Paid;Traffic;All;All Egypt;27-فبراير-25;29-مارس-25;419190;92867;4.51;2806;8;6;2;23748.29;6682.19;LiquidFoundation;YouTube;OK
+CMP0177;Instagram_Awareness_EyeshadowPalette_Dec24;Paid;Awareness;25-34;Delta;14-ديسمبر-24;21-ديسمبر-24;252198;56506;4.46;3527;11;9;2;21634.65;7094.09;EyeshadowPalette;Instagram;OK
+CMP0381;TikTok_Promotion_LipGloss_May24;Paid;Promotion;18-24;Upper Egypt;22-مايو-24;01-يونيو-24;59637;28300;2.11;447;5;3;2;2288.32;3821.19;LipGloss;TikTok;OK
+CMP0399;Google_Traffic_EyelinerPen_Mar25;Paid;Traffic;25-34;Alexandria;10-مارس-25;31-مارس-25;14195;2091;6.79;870;12;10;2;6792.57;12242.7;EyelinerPen;Google Ads;OK
+CMP0147;Google_Traffic_SettingSpray_Apr24;Paid;Traffic;18-24;Alexandria;26-أبريل-24;03-مايو-24;16115;5491;2.93;1070;15;13;2;4750.61;17203.7;SettingSpray;Google Ads;OK
+CMP0815;Facebook_Awareness_EyelinerPen_Jun25;Paid;Awareness;18-24;Greater Cairo;28-يونيو-25;12-يوليو-25;133297;81153;1.64;2109;8;6;2;9268.94;5358.56;EyelinerPen;Facebook;OK
+CMP0183;TikTok_Promotion_SunscreenSPF50_Jan24;Paid;Promotion;45+;All Egypt;21-يناير-24;04-فبراير-24;45754;9464;4.83;372;5;3;2;1895.31;3668;SunscreenSPF50;TikTok;OK
+CMP0178;TikTok_Promotion_FacePrimer_Aug24;Paid;Promotion;18-24;Greater Cairo;18-أغسطس-24;01-سبتمبر-24;69488;14529;4.78;806;7;5;2;2418.88;5458.87;FacePrimer;TikTok;OK
+CMP0357;TikTok_Promotion_NightCream_Jul24;Paid;Promotion;18-24;Upper Egypt;12-يوليو-24;26-يوليو-24;61958;27482;2.25;772;8;6;2;1755.43;4538.8;NightCream;TikTok;OK
+CMP0501;Google_ProductLaunch_Mascara_May25;Paid;Product Launch;25-34;Alexandria;17-مايو-25;07-يونيو-25;3989;1164;3.43;244;7;5;2;1773.35;5539.2;Mascara;Google Ads;OK
+CMP0871;TikTok_Retargeting_EyeshadowPalette_Aug24;Paid;Retargeting;All;Delta;12-أغسطس-24;26-أغسطس-24;12761;3714;3.44;193;3;1;2;600;2247.24;EyeshadowPalette;TikTok;OK
+CMP0048;TikTok_Awareness_SunscreenSPF50_Jun24;Paid;Awareness;45+;Greater Cairo;01-يونيو-24;15-يونيو-24;450983;102490;4.4;5633;11;9;2;21503.41;6465.2;SunscreenSPF50;TikTok;OK
+CMP0802;Instagram_ProductLaunch_EyelinerPen_Feb25;Paid;Product Launch;All;Delta;04-فبراير-25;06-مارس-25;32076;12543;2.56;390;5;3;2;2671.83;4006.08;EyelinerPen;Instagram;OK
+CMP0245;Facebook_Retargeting_SettingSpray_May24;Paid;Retargeting;18-24;Alexandria;28-مايو-24;07-يونيو-24;15059;5370;2.8;261;9;2;7;829.46;6564.66;SettingSpray;Facebook;OK
+CMP0463;Facebook_Retargeting_EyelinerPen_Nov24;Paid;Retargeting;35-44;All Egypt;28-نوفمبر-24;28-ديسمبر-24;40108;9641;4.16;921;55;21;34;3992.93;30114.33;EyelinerPen;Facebook;OK
+CMP0098;Facebook_Traffic_LiquidFoundation_May25;Paid;Traffic;45+;Alexandria;19-مايو-25;02-يونيو-25;142901;82842;1.72;3040;34;28;6;13095.67;25927.59;LiquidFoundation;Facebook;OK
+CMP0471;Facebook_Awareness_LiquidFoundation_Apr24;Paid;Awareness;18-24;Greater Cairo;05-أبريل-24;12-أبريل-24;668585;194312;3.44;9067;42;39;3;55509.38;36697.8;LiquidFoundation;Facebook;OK
+CMP0490;Google_Retargeting_SkincareSerum_Apr24;Paid;Retargeting;25-34;Greater Cairo;06-أبريل-24;13-أبريل-24;16533;3342;4.95;1594;121;45;76;6461.56;156465.65;SkincareSerum;Google Ads;OK
+CMP0014;TikTok_Retargeting_MicellarWater_May24;Paid;Retargeting;45+;Delta;23-مايو-24;22-يونيو-24;55263;18896;2.92;1072;16;5;11;1865.58;15853.15;MicellarWater;TikTok;OK
+CMP0202;TikTok_Promotion_FacePrimer_May24;Paid;Promotion;45+;Delta;30-مايو-24;06-يونيو-24;141170;75108;1.88;1499;13;9;4;3899.21;10126.92;FacePrimer;TikTok;OK
+CMP0690;TikTok_Retargeting_Concealer_Jan24;Paid;Retargeting;35-44;Unknown;19-يناير-24;09-فبراير-24;161243;77828;2.07;1931;34;13;21;7151.01;20150.43;Concealer;TikTok;OK
+CMP0424;YouTube_Retargeting_EyelinerPen_Apr25;Paid;Retargeting;18-24;All Egypt;24-أبريل-25;22-مايو-25;29911;17536;1.71;371;5;1;4;1654;4491.36;EyelinerPen;YouTube;OK
+CMP0378;Instagram_Promotion_NightCream_Jun24;Paid;Promotion;18-24;All Egypt;27-يونيو-24;07-يوليو-24;107359;25641;4.19;1180;21;15;6;6236.6;18680.03;NightCream;Instagram;OK
+CMP0158;Instagram_Promotion_Mascara_Feb24;Paid;Promotion;25-34;All Egypt;08-فبراير-24;22-فبراير-24;33489;9673;3.46;428;9;6;3;2107;8702.66;Mascara;Instagram;OK
+CMP0270;Instagram_Traffic_EyelinerPen_Sep24;Paid;Traffic;45+;All Egypt;28-سبتمبر-24;12-أكتوبر-24;86363;18842;4.58;1299;10;7;3;6669.43;9145.12;EyelinerPen;Instagram;OK
+CMP0288;TikTok_Retargeting_MicellarWater_Sep24;Paid;Retargeting;25-34;Greater Cairo;28-سبتمبر-24;05-أكتوبر-24;64432;14557;4.43;701;11;2;9;3144;7386.9;MicellarWater;TikTok;OK
+CMP0418;Instagram_Promotion_SunscreenSPF50_Mar25;Paid;Promotion;35-44;All Egypt;29-مارس-25;26-أبريل-25;29235;13077;2.24;259;8;5;3;2533.01;9440.45;SunscreenSPF50;Instagram;OK
+CMP0674;Instagram_Promotion_EyelinerPen_Nov24;Paid;Promotion;All;Alexandria;28-نوفمبر-24;05-ديسمبر-24;42074;14603;2.88;648;23;17;6;4356.38;21023.71;EyelinerPen;Instagram;OK
+CMP0055;Facebook_Promotion_LiquidFoundation_Jul24;Paid;Promotion;18-24;Greater Cairo;03-يوليو-24;17-يوليو-24;90709;43589;2.08;1951;44;31;13;6065.44;39958.99;LiquidFoundation;Facebook;OK
+CMP0217;Google_Traffic_Concealer_Dec24;Paid;Traffic;25-34;Alexandria;14-ديسمبر-24;04-يناير-25;70404;17920;3.93;4054;66;53;13;29276.46;64859.51;Concealer;Google Ads;OK
+CMP0724;TikTok_Retargeting_EyeshadowPalette_Mar24;Paid;Retargeting;25-34;All Egypt;25-مارس-24;04-أبريل-24;62846;20797;3.02;764;20;6;14;2980.14;15723.03;EyeshadowPalette;TikTok;OK
+CMP0681;Instagram_Promotion_LipGloss_Jun25;Paid;Promotion;18-24;All Egypt;20-يونيو-25;30-يونيو-25;171590;64930;2.64;3572;59;37;22;14441.56;46026.89;LipGloss;Instagram;OK
+CMP0380;Email_Awareness_LipGloss_Mar25;Owned;Awareness;25-34;Greater Cairo;17-مارس-25;24-مارس-25;176754;120542;1.47;5431;90;14;76;9393.36;95678.37;LipGloss;E-mail;OK
+CMP0563;YouTube_Retargeting_SkincareSerum_May25;Paid;Retargeting;All;All Egypt;20-مايو-25;04-يوليو-25;67191;31403;2.14;574;6;1;5;4106.02;4838.12;SkincareSerum;YouTube;OK
+CMP0561;Google_Promotion_SunscreenSPF50_Nov24;Paid;Promotion;45+;Upper Egypt;21-نوفمبر-24;19-ديسمبر-24;13651;4144;3.29;758;52;36;16;9328.48;47918.9;SunscreenSPF50;Google Ads;OK
+CMP0774;TikTok_Retargeting_Mascara_Oct24;Paid;Retargeting;35-44;Greater Cairo;31-أكتوبر-24;30-نوفمبر-24;28417;9136;3.11;410;9;2;7;1032.27;6660.95;Mascara;TikTok;OK
+CMP0793;Facebook_Promotion_SunscreenSPF50_Nov24;Paid;Promotion;35-44;Greater Cairo;28-نوفمبر-24;26-ديسمبر-24;29946;4021;7.45;460;11;7;4;3029.09;7007.11;SunscreenSPF50;Facebook;OK
+CMP0080;TikTok_Retargeting_EyelinerPen_Dec24;Paid;Retargeting;18-24;All Egypt;07-ديسمبر-24;17-ديسمبر-24;82515;21028;3.92;774;12;4;8;3990.24;12221.23;EyelinerPen;TikTok;OK
+CMP0585;Email_Promotion_MicellarWater_Sep24;Owned;Promotion;35-44;Delta;16-سبتمبر-24;23-سبتمبر-24;324081;148867;2.18;17213;1024;106;918;17808.23;1305594.63;MicellarWater;E-mail;OK
+CMP0615;Instagram_ProductLaunch_MatteLipstick_May24;Paid;Product Launch;All;Alexandria;04-مايو-24;01-يونيو-24;310104;148347;2.09;3457;37;26;11;24224.55;34773.69;MatteLipstick;Instagram;OK
+CMP0570;Email_Awareness_MicellarWater_Aug24;Owned;Awareness;25-34;Upper Egypt;02-أغسطس-24;30-أغسطس-24;317706;133217;2.38;8790;80;11;69;11355.45;78129.03;MicellarWater;E-mail;OK
+CMP0359;Google_Promotion_MatteLipstick_Jan24;Paid;Promotion;All;Alexandria;06-يناير-24;03-فبراير-24;7601;2516;3.02;429;15;9;6;2445.18;14512.71;MatteLipstick;Google Ads;OK
+CMP0709;Facebook_Traffic_NightCream_Dec24;Paid;Traffic;18-24;Greater Cairo;15-ديسمبر-24;29-ديسمبر-24;199498;128245;1.56;3548;32;28;4;13103.52;24597.38;NightCream;Facebook;OK
+CMP0345;TikTok_Promotion_Concealer_Mar25;Paid;Promotion;25-34;Upper Egypt;04-مارس-25;14-مارس-25;177577;113718;1.56;1560;26;17;9;11297.12;18555.66;Concealer;TikTok;OK
+CMP0491;Google_ProductLaunch_SettingSpray_Jun25;Paid;Product Launch;35-44;Alexandria;23-يونيو-25;07-يوليو-25;12307;5842;2.11;822;18;13;5;4246.84;14068.24;SettingSpray;Google Ads;OK
+CMP0248;Facebook_ProductLaunch_NightCream_Dec24;Paid;Product Launch;45+;Greater Cairo;24-ديسمبر-24;07-يناير-25;243697;159194;1.53;3173;39;26;13;15663.97;33208.82;NightCream;Facebook;OK
+CMP0406;Instagram_Retargeting_EyelinerPen_Jun24;Paid;Retargeting;All;All Egypt;25-يونيو-24;02-يوليو-24;65148;28365;2.3;1411;42;15;27;4228.14;35027.78;EyelinerPen;Instagram;OK
+CMP0383;Email_ProductLaunch_SunscreenSPF50_May24;Owned;Product Launch;18-24;Alexandria;08-مايو-24;22-مايو-24;45621;22228;2.05;1118;52;6;46;1676.23;55768.31;SunscreenSPF50;E-mail;OK
+CMP0886;Instagram_Promotion_Concealer_Jan24;Paid;Promotion;25-34;Delta;06-يناير-24;16-يناير-24;354113;171387;2.07;4862;90;56;34;17548.96;83589.49;Concealer;Instagram;OK
+CMP0616;TikTok_Retargeting_SunscreenSPF50_Mar24;Paid;Retargeting;18-24;Greater Cairo;29-مارس-24;28-أبريل-24;103466;36511;2.83;2442;68;21;47;3944.23;82420.5;SunscreenSPF50;TikTok;OK
+CMP0718;TikTok_Promotion_Mascara_Mar24;Paid;Promotion;35-44;Delta;14-مارس-24;11-أبريل-24;440706;178227;2.47;4979;79;47;32;15335.93;83398.17;Mascara;TikTok;OK
+CMP0012;Facebook_ProductLaunch_EyeshadowPalette_Feb24;Paid;Product Launch;35-44;Greater Cairo;08-فبراير-24;18-فبراير-24;255867;105577;2.42;2222;27;14;13;14634.82;18348.18;EyeshadowPalette;Facebook;OK
+CMP0143;Email_Awareness_Concealer_Mar24;Owned;Awareness;25-34;Greater Cairo;23-مارس-24;22-أبريل-24;164856;34731;4.75;6684;94;13;81;5895.99;93431.82;Concealer;E-mail;OK
+CMP0172;TikTok_ProductLaunch_MicellarWater_Jun24;Paid;Product Launch;18-24;Upper Egypt;11-يونيو-24;02-يوليو-24;601209;165651;3.63;7963;64;43;21;24237.77;45991.94;MicellarWater;TikTok;OK
+CMP0899;Email_Promotion_MicellarWater_Dec24;Owned;Promotion;18-24;Delta;28-ديسمبر-24;04-يناير-25;610989;216852;2.82;14508;612;66;546;28074.82;669169.16;MicellarWater;E-mail;OK
+CMP0162;TikTok_Traffic_EyelinerPen_Dec24;Paid;Traffic;18-24;Greater Cairo;12-ديسمبر-24;22-ديسمبر-24;225403;84753;2.66;4170;27;23;4;9995.94;18105.98;EyelinerPen;TikTok;OK
+CMP0089;Instagram_ProductLaunch_BlushPalette_Jun24;Paid;Product Launch;18-24;Upper Egypt;16-يونيو-24;26-يونيو-24;522667;272337;1.92;7015;94;61;33;39929.97;111044.95;BlushPalette;Instagram;OK
+CMP0477;Instagram_Traffic_SunscreenSPF50_May24;Paid;Traffic;18-24;All Egypt;06-مايو-24;13-مايو-24;156863;65069;2.41;1979;14;11;3;9899.33;13581.62;SunscreenSPF50;Instagram;OK
+CMP0835;Instagram_Retargeting_LiquidFoundation_Dec24;Paid;Retargeting;25-34;All Egypt;16-ديسمبر-24;30-ديسمبر-24;70880;35327;2.01;1121;34;12;22;5010.2;37886.91;LiquidFoundation;Instagram;OK
+CMP0723;Google_Retargeting_BlushPalette_Dec24;Paid;Retargeting;18-24;Greater Cairo;14-ديسمبر-24;28-ديسمبر-24;11633;5431;2.14;922;49;15;34;3992.01;54765.84;BlushPalette;Google Ads;OK
+CMP0790;Google_Traffic_FacePrimer_Oct24;Paid;Traffic;25-34;Upper Egypt;26-أكتوبر-24;25-نوفمبر-24;39665;19104;2.08;2388;30;26;4;14758;24633.83;FacePrimer;Google Ads;OK
+CMP0758;TikTok_Promotion_MatteLipstick_Sep24;Paid;Promotion;All;Upper Egypt;19-سبتمبر-24;10-أكتوبر-24;299720;176472;1.7;4129;43;24;19;15286.37;32519.75;MatteLipstick;TikTok;OK
+CMP0576;YouTube_Retargeting_EyeshadowPalette_Apr25;Paid;Retargeting;All;Greater Cairo;17-أبريل-25;24-أبريل-25;47018;13004;3.62;480;7;2;5;2294.73;5549.37;EyeshadowPalette;YouTube;OK
+CMP0900;Facebook_Retargeting_FacePrimer_Jan24;Paid;Retargeting;25-34;Greater Cairo;16-يناير-24;30-يناير-24;58204;15796;3.68;1215;41;9;32;3435.55;42607.62;FacePrimer;Facebook;OK
+CMP0008;Email_Promotion_EyelinerPen_May24;Owned;Promotion;25-34;All Egypt;31-مايو-24;14-يونيو-24;1307069;396965;3.29;49096;2733;298;2435;44322.17;2682090.64;EyelinerPen;E-mail;OK
+CMP0597;TikTok_Promotion_FacePrimer_Sep24;Paid;Promotion;35-44;Alexandria;30-سبتمبر-24;28-أكتوبر-24;90333;27145;3.33;895;13;9;4;4118.26;11218.02;FacePrimer;TikTok;OK
+CMP0636;Google_Retargeting_CleansingGel_Sep24;Paid;Retargeting;35-44;Greater Cairo;30-سبتمبر-24;07-أكتوبر-24;4564;2841;1.61;467;30;7;23;1572.53;30916.79;CleansingGel;Google Ads;OK
+CMP0525;Email_Retargeting_SkincareSerum_Nov24;Owned;Retargeting;35-44;Delta;24-نوفمبر-24;08-ديسمبر-24;198107;65210;3.04;9718;1226;62;1164;12092.14;1143876.44;SkincareSerum;E-mail;OK
+CMP0442;Google_ProductLaunch_LipGloss_Sep24;Paid;Product Launch;18-24;Upper Egypt;14-سبتمبر-24;14-أكتوبر-24;12267;5624;2.18;550;21;16;5;4018.37;21450.3;LipGloss;Google Ads;OK
+CMP0763;Facebook_Promotion_LipGloss_Nov24;Paid;Promotion;All;Delta;06-نوفمبر-24;27-نوفمبر-24;33724;18443;1.83;326;8;5;3;2208.07;7652.84;LipGloss;Facebook;OK
+CMP0210;Instagram_Promotion_NightCream_Jun24;Paid;Promotion;45+;Alexandria;30-يونيو-24;07-يوليو-24;39467;13157;3;558;10;7;3;2310.31;5985.36;NightCream;Instagram;OK
+CMP0869;Instagram_Retargeting_EyeshadowPalette_Oct24;Paid;Retargeting;All;All Egypt;27-أكتوبر-24;06-نوفمبر-24;25771;17256;1.49;424;9;3;6;2363.38;10193.82;EyeshadowPalette;Instagram;OK
+CMP0228;Facebook_Traffic_SunscreenSPF50_May25;Paid;Traffic;18-24;Delta;12-مايو-25;26-مايو-25;57966;25710;2.25;1161;11;8;3;4612.06;10316.74;SunscreenSPF50;Facebook;OK
+CMP0146;Facebook_Traffic_NightCream_Apr24;Paid;Traffic;35-44;Greater Cairo;04-أبريل-24;25-أبريل-24;45273;10239;4.42;990;13;10;3;3884.72;12097.48;NightCream;Facebook;OK
+CMP0268;Facebook_Traffic_Mascara_Aug24;Paid;Traffic;35-44;All Egypt;17-أغسطس-24;27-أغسطس-24;1409448;618962;2.28;21400;47;37;10;93900.43;46146.07;Mascara;Facebook;OK
+CMP0407;Facebook_Traffic_Mascara_Sep24;Paid;Traffic;35-44;Greater Cairo;09-سبتمبر-24;16-سبتمبر-24;108113;31510;3.43;1808;15;12;3;7830.06;12498.53;Mascara;Facebook;OK
+CMP0376;YouTube_Promotion_BlushPalette_Sep24;Paid;Promotion;35-44;Greater Cairo;25-سبتمبر-24;02-أكتوبر-24;313136;158947;1.97;2062;22;10;12;15237.64;19070.76;BlushPalette;YouTube;OK
+CMP0140;Instagram_Retargeting_FacePrimer_Jul24;Paid;Retargeting;35-44;Alexandria;27-يوليو-24;10-أغسطس-24;61409;53399;1.15;909;28;7;21;4291.96;23684.54;FacePrimer;Instagram;OK
+CMP0785;Facebook_Retargeting_LipGloss_Aug24;Paid;Retargeting;35-44;Delta;16-أغسطس-24;13-سبتمبر-24;112289;43145;2.6;2424;15;5;10;6919.7;11141.66;LipGloss;Facebook;OK
+CMP0566;Facebook_Retargeting_NightCream_Dec24;Paid;Retargeting;18-24;Greater Cairo;05-ديسمبر-24;26-ديسمبر-24;19192;14447;1.33;384;11;4;7;1322.73;8153.29;NightCream;Facebook;OK
+CMP0298;TikTok_ProductLaunch_SettingSpray_Mar25;Paid;Product Launch;35-44;Upper Egypt;13-مارس-25;03-أبريل-25;613274;196278;3.12;5846;85;46;39;37470.19;110881.93;SettingSpray;TikTok;OK
+CMP0123;Instagram_Promotion_SkincareSerum_Jun24;Paid;Promotion;18-24;Alexandria;19-يونيو-24;10-يوليو-24;47193;22797;2.07;540;9;6;3;3096.41;8282.73;SkincareSerum;Instagram;OK
+CMP0505;Google_Promotion_SettingSpray_Apr24;Paid;Promotion;All;Alexandria;25-أبريل-24;16-مايو-24;15851;13783;1.15;1166;34;22;12;5224.68;37154.33;SettingSpray;Google Ads;OK
+CMP0828;Google_Traffic_CleansingGel_Jun24;Paid;Traffic;18-24;Delta;28-يونيو-24;19-يوليو-24;14434;4223;3.42;872;12;8;4;3966.03;12494.4;CleansingGel;Google Ads;OK
+CMP0731;Instagram_Retargeting_NightCream_Feb25;Paid;Retargeting;18-24;Greater Cairo;01-فبراير-25;01-مارس-25;42828;17848;2.4;839;17;4;13;3110.54;13378.71;NightCream;Instagram;OK
+CMP0633;Facebook_Promotion_SunscreenSPF50_Dec24;Paid;Promotion;25-34;All Egypt;29-ديسمبر-24;12-يناير-25;44976;20216;2.22;601;15;9;6;2930.6;12610.38;SunscreenSPF50;Facebook;OK
+CMP0715;Instagram_Awareness_LiquidFoundation_Apr25;Paid;Awareness;All;Alexandria;02-أبريل-25;23-أبريل-25;483048;235260;2.05;10453;54;47;7;38252.07;44551.05;LiquidFoundation;Instagram;OK
+CMP0303;Google_Retargeting_SkincareSerum_Apr25;Paid;Retargeting;25-34;Greater Cairo;03-أبريل-25;17-أبريل-25;1433;628;2.28;100;5;2;3;600;5652.15;SkincareSerum;Google Ads;OK
+CMP0808;Google_Retargeting_LiquidFoundation_Apr24;Paid;Retargeting;35-44;Greater Cairo;14-أبريل-24;28-أبريل-24;18215;8991;2.03;2023;97;51;46;6585.79;90672.96;LiquidFoundation;Google Ads;OK
+CMP0706;YouTube_Retargeting_EyeshadowPalette_Oct24;Paid;Retargeting;35-44;All Egypt;05-أكتوبر-24;02-نوفمبر-24;102267;36997;2.76;841;8;3;5;4214.31;6024.15;EyeshadowPalette;YouTube;OK
+CMP0285;Instagram_Retargeting_Mascara_Apr25;Paid;Retargeting;18-24;Greater Cairo;23-أبريل-25;03-مايو-25;6915;6013;1.15;124;4;1;3;600;3717.39;Mascara;Instagram;OK
+CMP0762;Instagram_ProductLaunch_EyeshadowPalette_Feb25;Paid;Product Launch;25-34;Greater Cairo;07-فبراير-25;17-فبراير-25;94327;28721;3.28;1106;12;8;4;7048.09;9152.29;EyeshadowPalette;Instagram;OK
+CMP0894;Google_Awareness_EyelinerPen_Mar24;Paid;Awareness;25-34;All Egypt;13-مارس-24;27-مارس-24;77899;13214;5.9;5061;55;51;4;23665.53;46849.2;EyelinerPen;Google Ads;OK
+CMP0369;TikTok_ProductLaunch_LiquidFoundation_Jun24;Paid;Product Launch;35-44;Alexandria;06-يونيو-24;16-يونيو-24;181355;25408;7.14;1706;8;5;3;7992.37;5995.92;LiquidFoundation;TikTok;OK
+CMP0599;Instagram_Promotion_SettingSpray_Apr25;Paid;Promotion;35-44;Greater Cairo;20-أبريل-25;27-أبريل-25;137555;70101;1.96;2412;33;19;14;10078.42;28059.82;SettingSpray;Instagram;OK
+CMP0374;Google_Promotion_BlushPalette_Apr25;Paid;Promotion;25-34;Alexandria;14-أبريل-25;14-مايو-25;59188;39958;1.48;3398;190;116;74;29539.23;197630.49;BlushPalette;Google Ads;OK
+CMP0447;Google_Awareness_EyeshadowPalette_Dec24;Paid;Awareness;25-34;Greater Cairo;01-ديسمبر-24;15-يناير-25;55233;31814;1.74;3521;59;54;5;30055.21;38532.43;EyeshadowPalette;Google Ads;OK
+CMP0396;Email_Retargeting_BlushPalette_Feb24;Owned;Retargeting;25-34;Greater Cairo;17-فبراير-24;27-فبراير-24;220420;180597;1.22;11658;710;36;674;8896.25;661584.81;BlushPalette;E-mail;OK
+CMP0150;Google_Promotion_LiquidFoundation_Dec24;Paid;Promotion;25-34;Delta;24-ديسمبر-24;07-فبراير-25;57652;30178;1.91;3126;113;71;42;22581.8;112028.84;LiquidFoundation;Google Ads;OK
+CMP0809;Email_Traffic_CleansingGel_Aug24;Owned;Traffic;35-44;Greater Cairo;27-أغسطس-24;11-أكتوبر-24;78528;22722;3.46;3831;83;11;72;3267.24;94127.72;CleansingGel;E-mail;OK
+CMP0230;Email_Awareness_MatteLipstick_Jan25;Owned;Awareness;45+;Upper Egypt;02-يناير-25;23-يناير-25;308861;203218;1.52;10087;85;11;74;15194.48;88904.02;MatteLipstick;E-mail;OK
+CMP0277;Google_Promotion_Mascara_Jan24;Paid;Promotion;All;Delta;31-يناير-24;07-فبراير-24;122943;63301;1.94;6874;269;146;123;38649.65;230852.32;Mascara;Google Ads;OK
+CMP0662;TikTok_Promotion_Mascara_Feb24;Paid;Promotion;18-24;Greater Cairo;24-فبراير-24;09-مارس-24;686486;127742;5.37;10589;116;74;42;26167.86;107002.2;Mascara;TikTok;OK
+CMP0242;Facebook_Promotion_MatteLipstick_Apr25;Paid;Promotion;18-24;All Egypt;02-أبريل-25;16-أبريل-25;126640;110121;1.15;1894;48;38;10;8314.95;54069.68;MatteLipstick;Facebook;OK
+CMP0339;TikTok_ProductLaunch_SettingSpray_May24;Paid;Product Launch;25-34;Upper Egypt;11-مايو-24;25-مايو-24;311709;112098;2.78;4248;34;26;8;9726.6;20409.87;SettingSpray;TikTok;OK
+CMP0629;Google_Retargeting_MicellarWater_Mar25;Paid;Retargeting;18-24;Delta;22-مارس-25;21-أبريل-25;2041;306;6.67;165;10;4;6;960.22;12105.78;MicellarWater;Google Ads;OK
+CMP0223;TikTok_Retargeting_MicellarWater_Jun24;Paid;Retargeting;18-24;Greater Cairo;23-يونيو-24;14-يوليو-24;106740;35544;3;1353;18;4;14;3493.74;14972.7;MicellarWater;TikTok;OK
+CMP0607;Email_Retargeting_NightCream_Jul24;Owned;Retargeting;18-24;Greater Cairo;21-يوليو-24;20-أغسطس-24;64394;27420;2.35;2377;157;9;148;2404.67;110240.84;NightCream;E-mail;OK
+CMP0130;Facebook_Promotion_MicellarWater_Nov24;Paid;Promotion;25-34;Upper Egypt;20-نوفمبر-24;04-ديسمبر-24;49091;21330;2.3;511;18;13;5;5646.78;10594.22;MicellarWater;Facebook;OK
+CMP0755;Email_Promotion_FacePrimer_Apr24;Owned;Promotion;25-34;Unknown;24-أبريل-24;15-مايو-24;209437;49324;4.25;7353;369;37;332;8945.84;367135.15;FacePrimer;E-mail;OK
+CMP0193;TikTok_Retargeting_EyeshadowPalette_Jul24;Paid;Retargeting;45+;Delta;20-يوليو-24;19-أغسطس-24;15588;3846;4.05;344;5;2;3;665.98;3887.71;EyeshadowPalette;TikTok;OK
+CMP0722;Facebook_Retargeting_SkincareSerum_Jun24;Paid;Retargeting;All;Delta;30-يونيو-24;10-يوليو-24;100602;32925;3.06;2085;71;14;57;6005.35;61180.71;SkincareSerum;Facebook;OK
+CMP0249;Facebook_Retargeting_MicellarWater_Jun24;Paid;Retargeting;35-44;Delta;16-يونيو-24;23-يونيو-24;31288;7593;4.12;672;24;8;16;1862.58;17108.17;MicellarWater;Facebook;OK
+CMP0059;TikTok_Retargeting_MicellarWater_Aug24;Paid;Retargeting;35-44;All Egypt;30-أغسطس-24;13-سبتمبر-24;41039;17749;2.31;557;8;3;5;1716;5670.7;MicellarWater;TikTok;OK
+CMP0024;Google_Promotion_EyelinerPen_Jun24;Paid;Promotion;18-24;Alexandria;01-يونيو-24;29-يونيو-24;100357;35027;2.87;5587;229;179;50;22912.29;244297.37;EyelinerPen;Google Ads;OK
+CMP0537;TikTok_Promotion_LipGloss_Mar25;Paid;Promotion;All;Upper Egypt;12-مارس-25;26-مارس-25;633742;425885;1.49;4154;75;51;24;32927.65;72991.65;LipGloss;TikTok;OK
+CMP0780;TikTok_Promotion_LiquidFoundation_May24;Paid;Promotion;25-34;Greater Cairo;15-مايو-24;22-مايو-24;321160;77101;4.17;2830;28;18;10;12165.1;18909.05;LiquidFoundation;TikTok;OK
+CMP0300;Facebook_Traffic_NightCream_Mar25;Paid;Traffic;35-44;Alexandria;21-مارس-25;18-أبريل-25;64920;25869;2.51;1464;21;17;4;4835.86;22273.25;NightCream;Facebook;OK
+CMP0180;YouTube_Retargeting_MicellarWater_Dec24;Paid;Retargeting;45+;All Egypt;04-ديسمبر-24;11-ديسمبر-24;62520;22851;2.74;523;5;2;3;2782.33;5081.84;MicellarWater;YouTube;OK
+CMP0586;Facebook_Retargeting_FacePrimer_May25;Paid;Retargeting;25-34;All Egypt;17-مايو-25;07-يونيو-25;32079;10556;3.04;438;14;5;9;2881.19;13747.3;FacePrimer;Facebook;OK
+CMP0741;TikTok_Retargeting_Concealer_Feb24;Paid;Retargeting;25-34;All Egypt;01-فبراير-24;11-فبراير-24;33481;13155;2.55;547;8;2;6;1140.71;5940.77;Concealer;TikTok;OK
+CMP0420;Facebook_Promotion_EyeshadowPalette_Jun25;Paid;Promotion;25-34;Delta;24-يونيو-25;01-يوليو-25;47622;12067;3.95;976;22;13;9;4275.25;12609.2;EyeshadowPalette;Facebook;OK
+CMP0176;Facebook_Promotion_MicellarWater_Aug24;Paid;Promotion;All;Delta;04-أغسطس-24;11-أغسطس-24;103285;25328;4.08;1194;20;13;7;6688.79;15191.6;MicellarWater;Facebook;OK
+CMP0812;Facebook_Retargeting_SettingSpray_Aug24;Paid;Retargeting;25-34;All Egypt;04-أغسطس-24;01-سبتمبر-24;21917;10023;2.19;399;11;4;7;1232.89;8959.02;SettingSpray;Facebook;OK
+CMP0240;Instagram_Awareness_Concealer_May25;Paid;Awareness;35-44;Upper Egypt;19-مايو-25;18-يونيو-25;1380972;612979;2.25;16595;48;43;5;123684.47;44620.51;Concealer;Instagram;OK
+CMP0613;Instagram_Promotion_SettingSpray_Jul24;Paid;Promotion;All;All Egypt;31-يوليو-24;14-أغسطس-24;82952;72132;1.15;1203;17;10;7;5874.84;15843.55;SettingSpray;Instagram;OK
+CMP0056;YouTube_Retargeting_SkincareSerum_Oct24;Paid;Retargeting;45+;Upper Egypt;09-أكتوبر-24;23-أكتوبر-24;102658;52483;1.96;1027;11;5;6;5363.5;8225.94;SkincareSerum;YouTube;OK
+CMP0868;Instagram_Retargeting_EyeshadowPalette_Mar25;Paid;Retargeting;All;Delta;26-مارس-25;25-أبريل-25;36234;21163;1.71;762;29;12;17;4111.28;42890.89;EyeshadowPalette;Instagram;OK
+CMP0855;Instagram_Awareness_CleansingGel_Apr24;Paid;Awareness;18-24;Delta;25-أبريل-24;23-مايو-24;363172;126115;2.88;4663;20;17;3;30555.23;17598.79;CleansingGel;Instagram;OK
+CMP0292;Facebook_ProductLaunch_BlushPalette_Mar25;Paid;Product Launch;25-34;Greater Cairo;31-مارس-25;30-أبريل-25;56035;18261;3.07;794;14;10;4;3960.8;12720.68;BlushPalette;Facebook;OK
+CMP0354;Facebook_Traffic_SunscreenSPF50_Mar24;Paid;Traffic;35-44;Greater Cairo;18-مارس-24;01-أبريل-24;854471;242735;3.52;18260;287;220;67;61455.29;307197.81;SunscreenSPF50;Facebook;OK
+CMP0612;Instagram_Promotion_MicellarWater_Aug24;Paid;Promotion;18-24;Greater Cairo;16-أغسطس-24;23-أغسطس-24;272631;103260;2.64;4897;12;7;5;15088.34;10747.82;MicellarWater;Instagram;OK
+CMP0328;Google_Promotion_NightCream_Oct24;Paid;Promotion;All;Greater Cairo;12-أكتوبر-24;22-أكتوبر-24;20781;7111;2.92;1156;54;33;21;8142.3;51637.34;NightCream;Google Ads;OK
+CMP0144;Google_Retargeting_BlushPalette_Jan25;Paid;Retargeting;All;Alexandria;06-يناير-25;05-فبراير-25;9017;3401;2.65;850;47;14;33;3338.17;42422.06;BlushPalette;Google Ads;OK
+CMP0044;Google_Retargeting_MatteLipstick_Feb24;Paid;Retargeting;All;All Egypt;04-فبراير-24;18-فبراير-24;2490;816;3.05;224;13;4;9;743.91;14411.9;MatteLipstick;Google Ads;OK
+CMP0816;TikTok_Traffic_LipGloss_Apr24;Paid;Traffic;18-24;Greater Cairo;11-أبريل-24;21-أبريل-24;326471;134937;2.42;3641;22;17;5;11761.41;18990.32;LipGloss;TikTok;OK
+CMP0797;TikTok_Retargeting_CleansingGel_Jul24;Paid;Retargeting;25-34;Delta;12-يوليو-24;02-أغسطس-24;42938;19951;2.15;580;13;5;8;1539.88;8221.92;CleansingGel;TikTok;OK
+CMP0530;Facebook_Promotion_SunscreenSPF50_Apr25;Paid;Promotion;18-24;Upper Egypt;01-أبريل-25;22-أبريل-25;170114;65652;2.59;2793;76;45;31;11954.5;67596.72;SunscreenSPF50;Facebook;OK
+CMP0355;Email_Awareness_FacePrimer_Jun25;Owned;Awareness;25-34;Greater Cairo;20-يونيو-25;04-يوليو-25;87766;26638;3.29;3115;23;4;19;3970.09;25274.72;FacePrimer;E-mail;OK
+CMP0699;Instagram_Retargeting_LiquidFoundation_Mar24;Paid;Retargeting;All;Greater Cairo;24-مارس-24;21-أبريل-24;74304;30801;2.41;1355;75;18;57;6694.75;86721.58;LiquidFoundation;Instagram;OK
+CMP0473;TikTok_Promotion_Mascara_Nov24;Paid;Promotion;All;Greater Cairo;02-نوفمبر-24;17-ديسمبر-24;1032854;246722;4.19;13983;149;104;45;38643.06;112862.36;Mascara;TikTok;OK
+CMP0362;TikTok_ProductLaunch_LiquidFoundation_Apr25;Paid;Product Launch;35-44;All Egypt;13-أبريل-25;23-أبريل-25;158405;61082;2.59;1552;10;7;3;8852.68;7916.63;LiquidFoundation;TikTok;OK
+CMP0760;Facebook_Promotion_Concealer_Apr25;Paid;Promotion;45+;Upper Egypt;18-أبريل-25;28-أبريل-25;48721;12252;3.98;1034;22;14;8;4157.88;18573.49;Concealer;Facebook;OK
+CMP0686;Facebook_Promotion_Mascara_Oct24;Paid;Promotion;18-24;Greater Cairo;29-أكتوبر-24;19-نوفمبر-24;25966;6797;3.82;405;10;7;3;1828.46;11399.55;Mascara;Facebook;OK
+CMP0094;Facebook_Traffic_NightCream_May24;Paid;Traffic;45+;Alexandria;15-مايو-24;25-مايو-24;142807;94467;1.51;2597;24;21;3;8535.82;20582.95;NightCream;Facebook;OK
+CMP0325;TikTok_Promotion_NightCream_Jun25;Paid;Promotion;45+;Greater Cairo;14-يونيو-25;24-يونيو-25;217996;57312;3.8;1943;15;10;5;8152.34;11005.37;NightCream;TikTok;OK
+CMP0544;TikTok_Retargeting_SkincareSerum_Jul24;Paid;Retargeting;25-34;All Egypt;12-يوليو-24;09-أغسطس-24;52538;15320;3.43;835;10;3;7;1779.22;7717.67;SkincareSerum;TikTok;OK
+CMP0639;TikTok_Traffic_SunscreenSPF50_Mar24;Paid;Traffic;35-44;Alexandria;08-مارس-24;07-أبريل-24;379048;238540;1.59;6213;39;32;7;15300.18;35567.67;SunscreenSPF50;TikTok;OK
+CMP0452;TikTok_Promotion_LiquidFoundation_Mar24;Paid;Promotion;18-24;Delta;25-مارس-24;08-أبريل-24;539392;159393;3.38;5098;83;51;32;20606.97;73318.35;LiquidFoundation;TikTok;OK
+CMP0085;Facebook_Retargeting_EyeshadowPalette_Jun24;Paid;Retargeting;18-24;Greater Cairo;23-يونيو-24;21-يوليو-24;69107;16870;4.1;1089;36;9;27;3999.75;24446.05;EyeshadowPalette;Facebook;OK
+CMP0817;TikTok_Retargeting_EyeshadowPalette_Feb25;Paid;Retargeting;25-34;All Egypt;13-فبراير-25;06-مارس-25;43537;19118;2.28;894;15;4;11;2565.63;12782.68;EyeshadowPalette;TikTok;OK
+CMP0661;Facebook_Retargeting_BlushPalette_Apr25;Paid;Retargeting;25-34;All Egypt;25-أبريل-25;09-مايو-25;28259;13139;2.15;563;11;1;10;1960.23;8615.48;BlushPalette;Facebook;OK
+CMP0679;Google_ProductLaunch_Concealer_Jun25;Paid;Product Launch;18-24;Delta;09-يونيو-25;19-يونيو-25;20400;8953;2.28;1219;30;26;4;8865.91;22167.06;Concealer;Google Ads;OK
+CMP0643;Facebook_Retargeting_MatteLipstick_Feb24;Paid;Retargeting;35-44;Delta;13-فبراير-24;20-فبراير-24;32914;10762;3.06;720;23;9;14;2252.98;17880.39;MatteLipstick;Facebook;OK
+CMP0290;Facebook_Traffic_SettingSpray_Jan25;Paid;Traffic;25-34;Alexandria;16-يناير-25;30-يناير-25;227736;161477;1.41;5072;35;29;6;17215.08;34977.64;SettingSpray;Facebook;OK
+CMP0717;Facebook_Retargeting_SkincareSerum_Jun24;Paid;Retargeting;45+;Upper Egypt;29-يونيو-24;20-يوليو-24;29808;9296;3.21;577;16;5;11;1518.86;13327.32;SkincareSerum;Facebook;OK
+CMP0208;Facebook_Retargeting_SkincareSerum_Apr25;Paid;Retargeting;25-34;Alexandria;24-أبريل-25;22-مايو-25;10557;7046;1.5;168;7;2;5;631.02;5326.18;SkincareSerum;Facebook;OK
+CMP0365;Facebook_Promotion_NightCream_Oct24;Paid;Promotion;18-24;Greater Cairo;29-أكتوبر-24;12-نوفمبر-24;67130;22466;2.99;1030;21;12;9;4955.38;17850.44;NightCream;Facebook;OK
+CMP0281;Google_Awareness_Concealer_Apr24;Paid;Awareness;35-44;Greater Cairo;01-أبريل-24;15-أبريل-24;124603;58344;2.14;7309;83;71;12;43630.12;91335.33;Concealer;Google Ads;OK
+CMP0729;Google_Retargeting_NightCream_Jan25;Paid;Retargeting;35-44;Upper Egypt;12-يناير-25;02-فبراير-25;16726;10167;1.65;1572;98;17;81;5989.8;76270.1;NightCream;Google Ads;OK
+CMP0596;Facebook_Retargeting_SkincareSerum_Sep24;Paid;Retargeting;25-34;All Egypt;09-سبتمبر-24;16-سبتمبر-24;39308;9457;4.16;828;27;10;17;3154.8;22809.56;SkincareSerum;Facebook;OK
+CMP0174;Facebook_Retargeting_MicellarWater_Mar24;Paid;Retargeting;All;Greater Cairo;04-مارس-24;01-أبريل-24;69530;15473;4.49;1942;61;22;39;3934.55;48455.04;MicellarWater;Facebook;OK
+CMP0646;Instagram_Promotion_BlushPalette_Feb24;Paid;Promotion;18-24;Greater Cairo;28-فبراير-24;13-مارس-24;232961;90695;2.57;3311;86;64;22;16228.22;81053.53;BlushPalette;Instagram;OK
+CMP0518;TikTok_Promotion_Mascara_Jun25;Paid;Promotion;35-44;Delta;14-يونيو-25;12-يوليو-25;199455;34892;5.72;1842;15;10;5;8570.87;11751.53;Mascara;TikTok;OK
+CMP0010;Facebook_Traffic_MicellarWater_Apr24;Paid;Traffic;All;Greater Cairo;15-أبريل-24;13-مايو-24;86031;22460;3.83;1291;12;9;3;6319.58;9735.68;MicellarWater;Facebook;OK
+CMP0027;Email_Awareness_EyeshadowPalette_Jun25;Owned;Awareness;25-34;Alexandria;05-يونيو-25;19-يونيو-25;62093;48746;1.27;2582;20;3;17;2318.98;16092.56;EyeshadowPalette;E-mail;OK
+CMP0201;Instagram_Promotion_BlushPalette_Mar24;Paid;Promotion;35-44;Greater Cairo;14-مارس-24;21-مارس-24;142282;52153;2.73;1858;44;30;14;13551.34;37041.12;BlushPalette;Instagram;OK
+CMP0485;Email_Promotion_NightCream_Nov24;Owned;Promotion;18-24;Alexandria;05-نوفمبر-24;19-نوفمبر-24;565290;233564;2.42;15501;886;90;796;18671.07;1125111.08;NightCream;E-mail;OK
+CMP0653;Instagram_Retargeting_FacePrimer_Mar24;Paid;Retargeting;35-44;Delta;08-مارس-24;05-أبريل-24;36390;17185;2.12;783;31;12;19;2784.66;29887.63;FacePrimer;Instagram;OK
+CMP0710;Instagram_Retargeting_SunscreenSPF50_Jan25;Paid;Retargeting;25-34;All Egypt;15-يناير-25;29-يناير-25;51591;28848;1.79;889;34;8;26;3584.96;32011.18;SunscreenSPF50;Instagram;OK
+CMP0232;Google_Traffic_BlushPalette_Jul24;Paid;Traffic;18-24;Alexandria;04-يوليو-24;18-يوليو-24;23735;15390;1.54;1784;26;19;7;7351.37;24410.21;BlushPalette;Google Ads;OK
+CMP0783;Google_Retargeting_LiquidFoundation_Dec24;Paid;Retargeting;18-24;Delta;26-ديسمبر-24;05-يناير-25;14786;2977;4.97;1384;64;14;50;4848.48;75165.65;LiquidFoundation;Google Ads;OK
+CMP0390;Facebook_ProductLaunch_LiquidFoundation_May24;Paid;Product Launch;18-24;Alexandria;31-مايو-24;07-يونيو-24;831582;415600;2;17362;324;218;106;48242.88;258202.72;LiquidFoundation;Facebook;OK
+CMP0536;YouTube_Promotion_SettingSpray_Dec24;Paid;Promotion;25-34;Upper Egypt;16-ديسمبر-24;26-ديسمبر-24;200613;78529;2.55;1094;10;6;4;9214.27;6654.07;SettingSpray;YouTube;OK
+CMP0401;Google_Retargeting_FacePrimer_Feb25;Paid;Retargeting;18-24;All Egypt;02-فبراير-25;09-فبراير-25;1304;445;2.93;100;7;2;5;722.28;6308.59;FacePrimer;Google Ads;OK
+CMP0457;TikTok_Retargeting_MatteLipstick_Mar24;Paid;Retargeting;35-44;Greater Cairo;30-مارس-24;06-أبريل-24;219738;87208;2.52;3462;77;24;53;11053.57;63454.59;MatteLipstick;TikTok;OK
+CMP0622;Google_Retargeting_LiquidFoundation_Nov24;Paid;Retargeting;18-24;Greater Cairo;17-نوفمبر-24;27-نوفمبر-24;21204;4751;4.46;1688;97;34;63;7428.1;88214.13;LiquidFoundation;Google Ads;OK
+CMP0186;Google_Retargeting_MatteLipstick_Nov24;Paid;Retargeting;35-44;Delta;21-نوفمبر-24;28-نوفمبر-24;9417;3611;2.61;649;59;18;41;5187.34;38747.81;MatteLipstick;Google Ads;OK
+CMP0898;YouTube_ProductLaunch_Concealer_Mar24;Paid;Product Launch;45+;Alexandria;19-مارس-24;02-أبريل-24;1027785;579894;1.77;5965;45;27;18;53004.92;49767.3;Concealer;YouTube;OK
+CMP0061;Instagram_Retargeting_LiquidFoundation_Sep24;Paid;Retargeting;25-34;Greater Cairo;21-سبتمبر-24;21-أكتوبر-24;62989;33594;1.88;1266;45;13;32;5567.2;33880.94;LiquidFoundation;Instagram;OK
+CMP0458;Instagram_Traffic_MatteLipstick_Mar24;Paid;Traffic;35-44;Greater Cairo;31-مارس-24;30-أبريل-24;218607;74692;2.93;3275;43;32;11;20779.77;48127.55;MatteLipstick;Instagram;OK
+CMP0830;Google_Promotion_LipGloss_Jul24;Paid;Promotion;18-24;Greater Cairo;29-يوليو-24;19-أغسطس-24;14762;7763;1.9;662;18;10;8;4693.02;14846.89;LipGloss;Google Ads;OK
+CMP0648;TikTok_Retargeting_EyelinerPen_Sep24;Paid;Retargeting;18-24;Greater Cairo;20-سبتمبر-24;04-أكتوبر-24;36287;8546;4.25;576;10;3;7;1656.76;7194.42;EyelinerPen;TikTok;OK
+CMP0794;Instagram_Retargeting_EyelinerPen_Oct24;Paid;Retargeting;45+;Upper Egypt;22-أكتوبر-24;05-نوفمبر-24;17838;5818;3.07;287;11;3;8;1264.04;7923.04;EyelinerPen;Instagram;OK
+CMP0441;TikTok_ProductLaunch_SunscreenSPF50_Sep24;Paid;Product Launch;18-24;Alexandria;08-سبتمبر-24;15-سبتمبر-24;611449;371870;1.64;5726;58;41;17;23791.09;44993.22;SunscreenSPF50;TikTok;OK
+CMP0853;Facebook_Promotion_SunscreenSPF50_May25;Paid;Promotion;45+;Delta;24-مايو-25;21-يونيو-25;31733;11084;2.86;399;9;6;3;2696.41;7449.96;SunscreenSPF50;Facebook;OK
+CMP0020;Instagram_Promotion_SkincareSerum_Dec24;Paid;Promotion;25-34;Greater Cairo;12-ديسمبر-24;26-ديسمبر-24;308236;83843;3.68;4653;66;49;17;26599.7;73912.8;SkincareSerum;Instagram;OK
+CMP0508;YouTube_Retargeting_EyelinerPen_Nov24;Paid;Retargeting;18-24;Greater Cairo;11-نوفمبر-24;11-ديسمبر-24;35573;12788;2.78;358;5;1;4;1737.02;4029.51;EyelinerPen;YouTube;OK
+CMP0778;Instagram_Promotion_CleansingGel_Jul24;Paid;Promotion;All;Delta;31-يوليو-24;30-أغسطس-24;144942;82464;1.76;2448;41;23;18;8233.13;33587.51;CleansingGel;Instagram;OK
+CMP0750;Email_Awareness_BlushPalette_Feb25;Owned;Awareness;All;Delta;20-فبراير-25;02-مارس-25;218615;88696;2.46;6482;59;8;51;10568.31;41419.84;BlushPalette;E-mail;OK
+CMP0324;Instagram_Retargeting_Concealer_Jan24;Paid;Retargeting;All;Delta;18-يناير-24;08-فبراير-24;86465;27803;3.11;1647;49;10;39;4052.1;52928.71;Concealer;Instagram;OK
+CMP0765;Facebook_Promotion_EyeshadowPalette_Jun24;Paid;Promotion;25-34;Delta;01-يونيو-24;15-يونيو-24;87321;35910;2.43;1296;24;17;7;4262.43;17566.91;EyeshadowPalette;Facebook;OK
+CMP0173;Google_Promotion_BlushPalette_Mar25;Paid;Promotion;18-24;Delta;20-مارس-25;03-أبريل-25;34215;16233;2.11;1694;91;67;24;17399.13;107641.15;BlushPalette;Google Ads;OK
+CMP0654;Instagram_ProductLaunch_NightCream_Jan25;Paid;Product Launch;25-34;Delta;13-يناير-25;27-يناير-25;96092;52277;1.84;1217;17;12;5;7534.85;20191.24;NightCream;Instagram;OK
+CMP0823;Facebook_Promotion_EyeshadowPalette_Sep24;Paid;Promotion;25-34;All Egypt;30-سبتمبر-24;30-أكتوبر-24;245481;109257;2.25;4231;99;67;32;19717.9;86504.97;EyeshadowPalette;Facebook;OK
+CMP0225;Facebook_ProductLaunch_EyelinerPen_May24;Paid;Product Launch;18-24;Delta;29-مايو-24;28-يونيو-24;73063;24580;2.97;988;17;11;6;3339.59;12434.19;EyelinerPen;Facebook;OK
+CMP0664;Facebook_Retargeting_MatteLipstick_Jul24;Paid;Retargeting;18-24;Delta;03-يوليو-24;13-يوليو-24;119585;55900;2.14;1973;39;19;20;6082.77;28478.09;MatteLipstick;Facebook;OK
+CMP0488;Facebook_ProductLaunch_EyelinerPen_Feb24;Paid;Product Launch;25-34;Delta;05-فبراير-24;26-فبراير-24;134806;42035;3.21;1159;15;10;5;6619.96;13541.86;EyelinerPen;Facebook;OK
+CMP0212;Instagram_Retargeting_SettingSpray_Dec24;Paid;Retargeting;35-44;Greater Cairo;21-ديسمبر-24;31-ديسمبر-24;190518;69992;2.72;3358;97;25;72;15212.99;79674.4;SettingSpray;Instagram;OK
+CMP0393;Facebook_Retargeting_SunscreenSPF50_Aug24;Paid;Retargeting;25-34;Greater Cairo;18-أغسطس-24;28-أغسطس-24;49593;16159;3.07;598;6;2;4;2891.34;4632.18;SunscreenSPF50;Facebook;OK
+CMP0318;Instagram_Retargeting_LipGloss_Jun25;Paid;Retargeting;18-24;Upper Egypt;12-يونيو-25;10-يوليو-25;36730;9638;3.81;690;15;5;10;2455.23;11823.23;LipGloss;Instagram;OK
+CMP0792;Email_Awareness_CleansingGel_May24;Owned;Awareness;45+;Alexandria;24-مايو-24;07-يونيو-24;56973;22733;2.51;1727;16;2;14;2408.08;14653.87;CleansingGel;E-mail;OK
+CMP0753;TikTok_Promotion_LipGloss_Jun24;Paid;Promotion;45+;All Egypt;15-يونيو-24;29-يونيو-24;286246;98033;2.92;4097;44;27;17;12069.73;34097.79;LipGloss;TikTok;OK
+CMP0040;Facebook_Retargeting_FacePrimer_Jul24;Paid;Retargeting;25-34;Delta;14-يوليو-24;28-يوليو-24;32540;10815;3.01;721;29;13;16;1889.97;25091.2;FacePrimer;Facebook;OK
+CMP0428;YouTube_Retargeting_NightCream_Dec24;Paid;Retargeting;All;Alexandria;01-ديسمبر-24;22-ديسمبر-24;42045;20359;2.07;394;8;3;5;3063.1;4928.09;NightCream;YouTube;OK
+CMP0309;Instagram_Retargeting_LipGloss_Jun24;Paid;Retargeting;35-44;Upper Egypt;14-يونيو-24;21-يونيو-24;9970;2058;4.84;152;4;1;3;676.61;3800.16;LipGloss;Instagram;OK
+CMP0467;Facebook_Traffic_Concealer_Feb24;Paid;Traffic;All;All Egypt;09-فبراير-24;23-فبراير-24;79995;25503;3.14;1148;10;7;3;4315.39;9041.98;Concealer;Facebook;OK
+CMP0849;TikTok_Promotion_LiquidFoundation_Apr25;Paid;Promotion;All;Delta;16-أبريل-25;16-مايو-25;251524;78225;3.22;2827;33;20;13;14987.64;27594.93;LiquidFoundation;TikTok;OK
+CMP0219;TikTok_Retargeting_Mascara_Dec24;Paid;Retargeting;25-34;Delta;13-ديسمبر-24;23-ديسمبر-24;14059;6761;2.08;248;5;2;3;827.53;3679.96;Mascara;TikTok;OK
+CMP0342;TikTok_Retargeting_Mascara_Nov24;Paid;Retargeting;All;All Egypt;01-نوفمبر-24;22-نوفمبر-24;36842;4999;7.37;631;7;2;5;1395.18;3881.09;Mascara;TikTok;OK
+CMP0728;Instagram_ProductLaunch_MatteLipstick_Dec24;Paid;Product Launch;35-44;Greater Cairo;12-ديسمبر-24;26-ديسمبر-24;147545;67344;2.19;1503;18;14;4;13535.34;19364.08;MatteLipstick;Instagram;OK
+CMP0647;Google_Traffic_FacePrimer_Mar25;Paid;Traffic;25-34;Delta;15-مارس-25;22-مارس-25;142694;56207;2.54;10226;318;281;37;72838.72;354627.58;FacePrimer;Google Ads;OK
+CMP0512;Instagram_Awareness_SkincareSerum_Feb25;Paid;Awareness;25-34;Greater Cairo;18-فبراير-25;28-فبراير-25;258292;62429;4.14;3510;12;9;3;20717.01;10352.15;SkincareSerum;Instagram;OK
+CMP0579;Facebook_Promotion_MatteLipstick_Dec24;Paid;Promotion;18-24;Alexandria;11-ديسمبر-24;01-يناير-25;97243;84559;1.15;1260;23;13;10;7389.52;18649.31;MatteLipstick;Facebook;OK
+CMP0859;Google_Promotion_Mascara_Dec24;Paid;Promotion;35-44;Delta;13-ديسمبر-24;23-ديسمبر-24;14655;6145;2.38;867;26;18;8;4779.73;22865;Mascara;Google Ads;OK
+CMP0757;Facebook_Traffic_SunscreenSPF50_May25;Paid;Traffic;18-24;All Egypt;07-مايو-25;04-يونيو-25;75333;14810;5.09;1315;12;9;3;6155.12;9735.74;SunscreenSPF50;Facebook;OK
+CMP0630;TikTok_Traffic_EyeshadowPalette_Jan25;Paid;Traffic;35-44;Delta;24-يناير-25;21-فبراير-25;187583;47176;3.98;2666;11;7;4;8755.14;7990.3;EyeshadowPalette;TikTok;OK
+CMP0475;Google_ProductLaunch_EyelinerPen_Sep24;Paid;Product Launch;35-44;Upper Egypt;13-سبتمبر-24;27-سبتمبر-24;25912;6550;3.96;1222;42;26;16;10715.49;51423.53;EyelinerPen;Google Ads;OK
+CMP0310;Google_Awareness_Concealer_Sep24;Paid;Awareness;35-44;All Egypt;09-سبتمبر-24;30-سبتمبر-24;59706;38223;1.56;2627;23;19;4;25784.08;21865.68;Concealer;Google Ads;OK
+CMP0552;Google_Traffic_Concealer_May25;Paid;Traffic;25-34;Delta;26-مايو-25;16-يونيو-25;37278;10822;3.44;2889;75;58;17;17068.12;74978.41;Concealer;Google Ads;OK
+CMP0652;Facebook_Retargeting_CleansingGel_May25;Paid;Retargeting;18-24;All Egypt;22-مايو-25;12-يونيو-25;59320;22599;2.62;1595;56;17;39;3997.87;42185.11;CleansingGel;Facebook;OK
+CMP0207;TikTok_Retargeting_MatteLipstick_Jan25;Paid;Retargeting;45+;All Egypt;06-يناير-25;27-يناير-25;65141;11995;5.43;767;13;4;9;2361.52;9656.65;MatteLipstick;TikTok;OK
+CMP0206;Google_Promotion_MicellarWater_Feb24;Paid;Promotion;45+;Alexandria;14-فبراير-24;28-فبراير-24;45329;20780;2.18;2018;88;50;38;17383.4;84894.69;MicellarWater;Google Ads;OK
+CMP0877;Facebook_Retargeting_Concealer_Aug24;Paid;Retargeting;18-24;Greater Cairo;08-أغسطس-24;15-أغسطس-24;36056;20176;1.79;542;5;2;3;2008.43;3631.35;Concealer;Facebook;OK
+CMP0205;Facebook_Awareness_CleansingGel_Dec24;Paid;Awareness;18-24;Greater Cairo;18-ديسمبر-24;01-فبراير-25;451359;227558;1.98;5969;29;24;5;27522.8;25963.96;CleansingGel;Facebook;OK
+CMP0535;Facebook_Retargeting_SkincareSerum_Mar25;Paid;Retargeting;45+;Delta;14-مارس-25;28-مارس-25;32442;8420;3.85;585;30;12;18;2730.33;25465.99;SkincareSerum;Facebook;OK
+CMP0775;Email_Promotion_CleansingGel_Jul24;Owned;Promotion;All;All Egypt;14-يوليو-24;13-أغسطس-24;65455;20611;3.18;2828;120;12;108;2939.32;117364.69;CleansingGel;E-mail;OK
+CMP0305;Facebook_Promotion_LiquidFoundation_Jan25;Paid;Promotion;18-24;Delta;07-يناير-25;21-يناير-25;40198;10235;3.93;719;13;9;4;2727.71;12134.27;LiquidFoundation;Facebook;OK
+CMP0163;Email_Promotion_SkincareSerum_May24;Owned;Promotion;35-44;Greater Cairo;03-مايو-24;10-مايو-24;330439;144738;2.28;13962;718;84;634;13274.42;602668.24;SkincareSerum;E-mail;OK
+CMP0052;Instagram_Promotion_CleansingGel_Jun25;Paid;Promotion;35-44;Greater Cairo;18-يونيو-25;28-يونيو-25;71328;25961;2.75;1222;20;13;7;4848.62;13238.02;CleansingGel;Instagram;OK
+CMP0879;Google_Retargeting_SkincareSerum_May25;Paid;Retargeting;35-44;Greater Cairo;14-مايو-25;24-مايو-25;1889;1136;1.66;129;8;3;5;865.43;7138.37;SkincareSerum;Google Ads;OK
+CMP0261;Google_ProductLaunch_NightCream_Jan25;Paid;Product Launch;45+;Delta;03-يناير-25;17-يناير-25;28758;16001;1.8;1502;41;29;12;11008.92;32909.75;NightCream;Google Ads;OK
+CMP0165;TikTok_Traffic_SkincareSerum_Feb25;Paid;Traffic;45+;All Egypt;12-فبراير-25;19-فبراير-25;418272;120086;3.48;5732;32;24;8;18710.89;20653.44;SkincareSerum;TikTok;OK
+CMP0311;Email_Awareness_MicellarWater_Feb24;Owned;Awareness;18-24;Alexandria;04-فبراير-24;05-مارس-24;243511;44718;5.45;7508;58;8;50;10774.03;61613.96;MicellarWater;E-mail;OK
+CMP0483;TikTok_ProductLaunch_Concealer_Jun25;Paid;Product Launch;25-34;All Egypt;07-يونيو-25;07-يوليو-25;183269;81494;2.25;1048;8;5;3;6721.27;6040.93;Concealer;TikTok;OK
+CMP0247;Facebook_Retargeting_EyelinerPen_May24;Paid;Retargeting;35-44;Greater Cairo;20-مايو-24;30-مايو-24;55430;15958;3.47;1667;51;16;35;3690.08;33294.28;EyelinerPen;Facebook;OK
+CMP0769;Facebook_ProductLaunch_FacePrimer_Sep24;Paid;Product Launch;All;Upper Egypt;19-سبتمبر-24;17-أكتوبر-24;89150;40621;2.19;986;15;10;5;6258.11;15745.82;FacePrimer;Facebook;OK
+CMP0002;Facebook_Traffic_SunscreenSPF50_Mar25;Paid;Traffic;25-34;Greater Cairo;27-مارس-25;24-أبريل-25;605437;233001;2.6;8608;79;58;21;46542.53;87219.14;SunscreenSPF50;Facebook;OK
+CMP0410;Facebook_Promotion_LiquidFoundation_Aug24;Paid;Promotion;25-34;Greater Cairo;03-أغسطس-24;24-أغسطس-24;50659;14506;3.49;832;16;10;6;2597.83;13139.66;LiquidFoundation;Facebook;OK
+CMP0119;Email_Retargeting_SkincareSerum_Jul24;Owned;Retargeting;25-34;Greater Cairo;10-يوليو-24;24-يوليو-24;125308;49748;2.52;5849;377;18;359;3894;422224.72;SkincareSerum;E-mail;OK
+CMP0070;Instagram_ProductLaunch_SunscreenSPF50_Dec24;Paid;Product Launch;All;Greater Cairo;17-ديسمبر-24;07-يناير-25;81772;60808;1.34;1096;14;11;3;5673.51;12018.33;SunscreenSPF50;Instagram;OK
+CMP0137;Google_Promotion_CleansingGel_Apr25;Paid;Promotion;25-34;Alexandria;18-أبريل-25;18-مايو-25;5387;3731;1.44;298;12;8;4;1891.47;13586.15;CleansingGel;Google Ads;OK
+CMP0127;Facebook_Promotion_SettingSpray_Jan24;Paid;Promotion;All;Delta;05-يناير-24;02-فبراير-24;40353;35090;1.15;598;14;9;5;1952.29;11968.22;SettingSpray;Facebook;OK
+CMP0539;Google_Promotion_EyeshadowPalette_May24;Paid;Promotion;45+;Delta;31-مايو-24;07-يونيو-24;16882;4726;3.57;1153;36;23;13;5931.72;32131.08;EyeshadowPalette;Google Ads;OK
+CMP0118;Instagram_Retargeting_Concealer_Dec24;Paid;Retargeting;25-34;Upper Egypt;04-ديسمبر-24;14-ديسمبر-24;40913;20625;1.98;1077;25;8;17;3034.02;19645.99;Concealer;Instagram;OK
+CMP0617;Google_ProductLaunch_BlushPalette_Jan24;Paid;Product Launch;35-44;All Egypt;10-يناير-24;17-يناير-24;28189;14787;1.91;1117;29;23;6;8185.88;29715.2;BlushPalette;Google Ads;OK
+CMP0574;TikTok_Promotion_EyeshadowPalette_Jun24;Paid;Promotion;25-34;Upper Egypt;25-يونيو-24;23-يوليو-24;1242560;384783;3.23;13327;146;100;46;42423.33;93023.54;EyeshadowPalette;TikTok;OK
+CMP0067;Google_Promotion_NightCream_Jun25;Paid;Promotion;25-34;Upper Egypt;04-يونيو-25;14-يونيو-25;13584;5590;2.43;865;27;18;9;5136.93;20852.49;NightCream;Google Ads;OK
+CMP0770;TikTok_Promotion_BlushPalette_Jun24;Paid;Promotion;25-34;Delta;30-يونيو-24;28-يوليو-24;341838;297251;1.15;5494;39;28;11;13103.25;23726.38;BlushPalette;TikTok;OK
+CMP0608;Google_Promotion_LipGloss_May25;Paid;Promotion;25-34;All Egypt;31-مايو-25;14-يونيو-25;29194;10747;2.72;1454;61;44;17;14673.73;55671.62;LipGloss;Google Ads;OK
+CMP0805;Email_Traffic_BlushPalette_Feb24;Owned;Traffic;18-24;Delta;05-فبراير-24;04-مارس-24;363657;173998;2.09;12086;261;31;230;13570.81;229488.61;BlushPalette;E-mail;OK
+CMP0461;Google_ProductLaunch_LiquidFoundation_Sep24;Paid;Product Launch;All;Alexandria;14-سبتمبر-24;28-سبتمبر-24;12468;8603;1.45;611;21;13;8;5071.38;19415.75;LiquidFoundation;Google Ads;OK
+CMP0694;Instagram_Promotion_NightCream_Jan24;Paid;Promotion;18-24;Delta;27-يناير-24;10-فبراير-24;154572;64102;2.41;2716;47;38;9;8422.56;37802.96;NightCream;Instagram;OK
+CMP0400;YouTube_Promotion_BlushPalette_Apr24;Paid;Promotion;25-34;Delta;18-أبريل-24;02-مايو-24;283562;43640;6.5;2144;13;7;6;9237.1;9465.71;BlushPalette;YouTube;OK
+CMP0395;TikTok_Promotion_LiquidFoundation_Jan24;Paid;Promotion;35-44;Upper Egypt;06-يناير-24;20-يناير-24;939901;250996;3.74;10427;146;101;45;29544.65;130691.46;LiquidFoundation;TikTok;OK
+CMP0565;Facebook_Awareness_LiquidFoundation_May25;Paid;Awareness;18-24;Delta;21-مايو-25;28-مايو-25;133034;53177;2.5;2949;14;11;3;9825.94;11194.24;LiquidFoundation;Facebook;OK
+CMP0251;Email_Awareness_EyeshadowPalette_Jul24;Owned;Awareness;All;All Egypt;12-يوليو-24;09-أغسطس-24;38862;17094;2.27;1151;12;2;10;1504.79;12936.18;EyeshadowPalette;E-mail;OK
+CMP0104;Facebook_Promotion_FacePrimer_Sep24;Paid;Promotion;18-24;Alexandria;28-سبتمبر-24;05-أكتوبر-24;45618;19126;2.39;711;14;9;5;2430.54;14114.52;FacePrimer;Facebook;OK
+CMP0885;TikTok_Awareness_EyelinerPen_Mar24;Paid;Awareness;35-44;Upper Egypt;13-مارس-24;03-أبريل-24;804249;281118;2.86;8827;27;23;4;36338.12;22320.66;EyelinerPen;TikTok;OK
+CMP0064;Google_ProductLaunch_EyelinerPen_May24;Paid;Product Launch;35-44;All Egypt;01-مايو-24;15-مايو-24;31657;17512;1.81;1573;53;37;16;8167.78;43696.22;EyelinerPen;Google Ads;OK
+CMP0302;Instagram_ProductLaunch_BlushPalette_Jan25;Paid;Product Launch;25-34;Upper Egypt;11-يناير-25;01-فبراير-25;119719;44206;2.71;1336;17;12;5;9760.89;14495.82;BlushPalette;Instagram;OK
+CMP0862;Instagram_ProductLaunch_BlushPalette_May25;Paid;Product Launch;25-34;Alexandria;05-مايو-25;19-مايو-25;42469;10977;3.87;521;8;5;3;4479.1;5761.51;BlushPalette;Instagram;OK
+CMP0334;Instagram_Traffic_LiquidFoundation_Nov24;Paid;Traffic;18-24;Greater Cairo;16-نوفمبر-24;14-ديسمبر-24;110223;65389;1.69;2149;16;13;3;6876.22;14924.2;LiquidFoundation;Instagram;OK
+CMP0856;Instagram_Retargeting_LiquidFoundation_Jun25;Paid;Retargeting;25-34;Alexandria;28-يونيو-25;08-يوليو-25;27896;10096;2.76;448;9;2;7;2158.12;6008;LiquidFoundation;Instagram;OK
+CMP0112;Google_ProductLaunch_LipGloss_Feb24;Paid;Product Launch;35-44;Delta;02-فبراير-24;16-فبراير-24;35449;5193;6.83;2019;28;21;7;8853.71;32782.3;LipGloss;Google Ads;OK
+CMP0110;TikTok_Traffic_Concealer_Jul24;Paid;Traffic;25-34;Greater Cairo;18-يوليو-24;01-سبتمبر-24;285038;182555;1.56;2673;14;11;3;11566.7;10537.25;Concealer;TikTok;OK
+CMP0734;Email_Awareness_CleansingGel_Mar24;Owned;Awareness;45+;Delta;23-مارس-24;22-أبريل-24;503056;135586;3.71;16800;259;33;226;18748.92;281626.46;CleansingGel;E-mail;OK
+CMP0795;Email_Retargeting_MatteLipstick_Nov24;Owned;Retargeting;All;Greater Cairo;09-نوفمبر-24;16-نوفمبر-24;75869;31928;2.38;4037;218;12;206;4695.03;215824.51;MatteLipstick;E-mail;OK
+CMP0584;Instagram_Promotion_EyelinerPen_Aug24;Paid;Promotion;25-34;Upper Egypt;02-أغسطس-24;16-أغسطس-24;125860;58581;2.15;1338;20;11;9;7836.53;13140.36;EyelinerPen;Instagram;OK
+CMP0226;Facebook_Retargeting_MicellarWater_Feb24;Paid;Retargeting;18-24;All Egypt;02-فبراير-24;16-فبراير-24;53343;20166;2.65;1274;60;20;40;2449.59;55117.8;MicellarWater;Facebook;OK
+CMP0829;Instagram_Traffic_EyelinerPen_Jun24;Paid;Traffic;25-34;Alexandria;03-يونيو-24;01-يوليو-24;111065;31047;3.58;1596;13;9;4;7652.9;9002.95;EyelinerPen;Instagram;OK
+CMP0703;Email_Promotion_Mascara_Jul24;Owned;Promotion;18-24;Alexandria;09-يوليو-24;08-أغسطس-24;76051;29564;2.57;2943;134;14;120;2479.95;101365.58;Mascara;E-mail;OK
+CMP0336;TikTok_Promotion_LipGloss_Nov24;Paid;Promotion;18-24;All Egypt;15-نوفمبر-24;13-ديسمبر-24;133075;70067;1.9;1050;14;8;6;8022.34;11904.75;LipGloss;TikTok;OK
+CMP0499;TikTok_Retargeting_EyelinerPen_Jun25;Paid;Retargeting;18-24;Delta;20-يونيو-25;20-يوليو-25;47652;28842;1.65;684;11;4;7;2109.82;8696.45;EyelinerPen;TikTok;OK
+CMP0522;Instagram_Promotion_EyeshadowPalette_Oct24;Paid;Promotion;45+;Greater Cairo;24-أكتوبر-24;31-أكتوبر-24;38516;16723;2.3;416;9;6;3;2249.43;7904.52;EyeshadowPalette;Instagram;OK
+CMP0484;TikTok_ProductLaunch_LipGloss_Feb25;Paid;Product Launch;35-44;Greater Cairo;04-فبراير-25;04-مارس-25;135371;50871;2.66;1100;10;6;4;5625.65;8491.21;LipGloss;TikTok;OK
+CMP0618;Facebook_Retargeting_Mascara_Jan25;Paid;Retargeting;45+;All Egypt;02-يناير-25;09-يناير-25;18949;5862;3.23;506;19;2;17;999.74;17221.89;Mascara;Facebook;OK
+CMP0892;YouTube_Promotion_NightCream_Mar25;Paid;Promotion;25-34;Greater Cairo;12-مارس-25;26-أبريل-25;312408;87947;3.55;2125;25;15;10;18992.95;21814.68;NightCream;YouTube;OK
+CMP0673;Facebook_Awareness_EyeshadowPalette_Sep24;Paid;Awareness;45+;Greater Cairo;30-سبتمبر-24;28-أكتوبر-24;423570;143596;2.95;6654;27;23;4;26463.26;20245.97;EyeshadowPalette;Facebook;OK
+CMP0221;Instagram_Retargeting_MicellarWater_Aug24;Paid;Retargeting;All;Delta;29-أغسطس-24;28-سبتمبر-24;157511;55862;2.82;2654;69;18;51;12302.62;77033.07;MicellarWater;Instagram;OK
+CMP0316;Facebook_Traffic_Concealer_Feb24;Paid;Traffic;All;Delta;02-فبراير-24;03-مارس-24;251619;164991;1.53;3593;31;27;4;13330.56;28806.22;Concealer;Facebook;OK
+CMP0434;Instagram_Traffic_LiquidFoundation_Apr24;Paid;Traffic;45+;Upper Egypt;10-أبريل-24;20-أبريل-24;168581;62421;2.7;3398;41;34;7;16047.34;48715.84;LiquidFoundation;Instagram;OK
+CMP0087;TikTok_Promotion_BlushPalette_Dec24;Paid;Promotion;35-44;Greater Cairo;31-ديسمبر-24;10-يناير-25;252796;109639;2.31;1889;20;14;6;12120.66;13742.5;BlushPalette;TikTok;OK
+CMP0191;Google_Awareness_BlushPalette_Mar25;Paid;Awareness;18-24;Alexandria;22-مارس-25;06-مايو-25;53026;16308;3.25;3088;24;20;4;23448.6;35189.96;BlushPalette;Google Ads;OK
+CMP0842;Instagram_Promotion_Concealer_May24;Paid;Promotion;18-24;Alexandria;27-مايو-24;03-يونيو-24;349666;189324;1.85;3843;76;44;32;25959.71;66861.47;Concealer;Instagram;OK
+CMP0106;Facebook_Retargeting_BlushPalette_Nov24;Paid;Retargeting;25-34;All Egypt;10-نوفمبر-24;08-ديسمبر-24;77081;23852;3.23;1815;58;14;44;5247.01;54967.5;BlushPalette;Facebook;OK
+CMP0506;TikTok_Promotion_LiquidFoundation_Apr25;Paid;Promotion;25-34;Greater Cairo;21-أبريل-25;28-أبريل-25;131234;33829;3.88;1242;18;12;6;5542.04;14169.16;LiquidFoundation;TikTok;OK
+CMP0308;Google_Promotion_FacePrimer_Aug24;Paid;Promotion;35-44;Unknown;14-أغسطس-24;11-سبتمبر-24;106247;20139;5.28;6534;166;123;43;30930.44;118042.87;FacePrimer;Google Ads;OK
+CMP0071;Instagram_Retargeting_FacePrimer_Apr25;Paid;Retargeting;All;Alexandria;08-أبريل-25;18-أبريل-25;75179;27942;2.69;1586;47;11;36;7002.21;45570.38;FacePrimer;Instagram;OK
+CMP0412;Instagram_Traffic_EyeshadowPalette_Mar25;Paid;Traffic;18-24;All Egypt;11-مارس-25;25-مارس-25;279237;152490;1.83;3250;44;36;8;24869.38;48194.72;EyeshadowPalette;Instagram;OK
+CMP0711;YouTube_Traffic_BlushPalette_May24;Paid;Traffic;35-44;Alexandria;03-مايو-24;24-مايو-24;1735003;249001;6.97;11063;18;14;4;65967.65;10924.93;BlushPalette;YouTube;OK
+CMP0019;Facebook_Traffic_MatteLipstick_Feb24;Paid;Traffic;25-34;Delta;29-فبراير-24;30-مارس-24;901418;580453;1.55;14261;112;72;40;42827.76;95248.39;MatteLipstick;Facebook;OK
+CMP0184;TikTok_Retargeting_LiquidFoundation_Apr24;Paid;Retargeting;35-44;Greater Cairo;12-أبريل-24;26-أبريل-24;36932;19660;1.88;465;10;3;7;1109.51;6321.6;LiquidFoundation;TikTok;OK
+CMP0224;Email_Promotion_MicellarWater_May24;Owned;Promotion;25-34;Greater Cairo;31-مايو-24;14-يونيو-24;280812;140259;2;10130;497;58;439;11568.04;403990.4;MicellarWater;E-mail;OK
+CMP0590;Facebook_Promotion_EyeshadowPalette_Nov24;Paid;Promotion;35-44;Alexandria;13-نوفمبر-24;20-نوفمبر-24;95840;32248;2.97;1579;30;22;8;7795.23;29579.07;EyeshadowPalette;Facebook;OK
+CMP0091;YouTube_Retargeting_CleansingGel_Oct24;Paid;Retargeting;18-24;Greater Cairo;13-أكتوبر-24;27-أكتوبر-24;108596;30768;3.53;1071;10;3;7;6845.78;8232.87;CleansingGel;YouTube;OK
+CMP0388;Facebook_Traffic_SunscreenSPF50_Dec24;Paid;Traffic;25-34;All Egypt;29-ديسمبر-24;08-يناير-25;173593;81054;2.14;2990;23;16;7;14034.25;16824.39;SunscreenSPF50;Facebook;OK
+CMP0716;TikTok_Promotion_Mascara_Jan25;Paid;Promotion;45+;Greater Cairo;28-يناير-25;25-فبراير-25;531603;394676;1.35;6325;65;39;26;22878.36;54589.17;Mascara;TikTok;OK
+CMP0740;TikTok_Promotion_FacePrimer_Jan24;Paid;Promotion;18-24;Greater Cairo;11-يناير-24;01-فبراير-24;513595;319339;1.61;3817;49;34;15;17605.43;30913.32;FacePrimer;TikTok;OK
+CMP0825;Instagram_Promotion_SettingSpray_Feb25;Paid;Promotion;All;Greater Cairo;22-فبراير-25;08-مارس-25;261091;165513;1.58;4222;67;49;18;21738.23;50579.38;SettingSpray;Instagram;OK
+CMP0389;Email_Awareness_EyeshadowPalette_Apr24;Owned;Awareness;25-34;All Egypt;09-أبريل-24;23-أبريل-24;243745;98138;2.48;7582;144;20;124;11995.42;144949.61;EyeshadowPalette;E-mail;OK
+CMP0331;Google_Retargeting_BlushPalette_Mar24;Paid;Retargeting;35-44;Greater Cairo;10-مارس-24;07-أبريل-24;7081;4023;1.76;541;63;14;49;3341.84;59967.13;BlushPalette;Google Ads;OK
+CMP0637;Facebook_Promotion_Concealer_Oct24;Paid;Promotion;25-34;Upper Egypt;16-أكتوبر-24;26-أكتوبر-24;46843;14797;3.17;686;12;8;4;2853.46;9919.53;Concealer;Facebook;OK
+CMP0555;TikTok_ProductLaunch_SunscreenSPF50_Sep24;Paid;Product Launch;25-34;Alexandria;07-سبتمبر-24;14-سبتمبر-24;378793;277676;1.36;2812;29;18;11;16287.08;21063.73;SunscreenSPF50;TikTok;OK
+CMP0592;Instagram_Retargeting_FacePrimer_Dec24;Paid;Retargeting;18-24;All Egypt;29-ديسمبر-24;19-يناير-25;12631;3658;3.45;276;10;2;8;945.69;7500.52;FacePrimer;Instagram;OK
+CMP0799;Facebook_ProductLaunch_SettingSpray_Dec24;Paid;Product Launch;18-24;Delta;18-ديسمبر-24;15-يناير-25;225381;38099;5.92;2983;31;23;8;19184.76;25883.42;SettingSpray;Facebook;OK
+CMP0640;Facebook_Promotion_FacePrimer_Sep24;Paid;Promotion;All;All Egypt;28-سبتمبر-24;05-أكتوبر-24;82429;20480;4.02;1516;29;19;10;5638.12;18882.86;FacePrimer;Facebook;OK
+CMP0818;Instagram_Retargeting_Concealer_Nov24;Paid;Retargeting;35-44;Greater Cairo;27-نوفمبر-24;25-ديسمبر-24;23349;3580;6.52;371;11;3;8;2487.29;7043.56;Concealer;Instagram;OK
+CMP0170;TikTok_Retargeting_NightCream_Jun24;Paid;Retargeting;35-44;Delta;28-يونيو-24;28-يوليو-24;41059;11390;3.6;923;12;4;8;1146.9;8211.09;NightCream;TikTok;OK
+CMP0113;Instagram_Retargeting_SettingSpray_Feb25;Paid;Retargeting;45+;Alexandria;27-فبراير-25;13-مارس-25;73754;25545;2.89;1031;35;6;29;5927.81;40151.86;SettingSpray;Instagram;OK
+CMP0274;YouTube_Retargeting_LipGloss_Jul24;Paid;Retargeting;25-34;Alexandria;02-يوليو-24;23-يوليو-24;241869;210321;1.15;2502;24;9;15;9043.43;23298.35;LipGloss;YouTube;OK
+CMP0719;Google_Promotion_EyeshadowPalette_Apr25;Paid;Promotion;18-24;Greater Cairo;04-أبريل-25;18-أبريل-25;35720;12336;2.9;2889;94;66;28;15144.12;76485.54;EyeshadowPalette;Google Ads;OK
+CMP0874;Instagram_Retargeting_MicellarWater_Apr25;Paid;Retargeting;25-34;Greater Cairo;11-أبريل-25;25-أبريل-25;27733;6694;4.14;400;12;4;8;2261.2;13853.62;MicellarWater;Instagram;OK
+CMP0134;TikTok_Promotion_LiquidFoundation_Jan25;Paid;Promotion;25-34;All Egypt;09-يناير-25;23-يناير-25;88020;20728;4.25;1031;13;10;3;4098.58;10494.65;LiquidFoundation;TikTok;OK
+CMP0605;Google_Retargeting_EyelinerPen_Jun25;Paid;Retargeting;25-34;All Egypt;04-يونيو-25;11-يونيو-25;11415;5150;2.22;793;47;17;30;3885.01;46937.92;EyelinerPen;Google Ads;OK
+CMP0421;Email_ProductLaunch_SunscreenSPF50_May25;Owned;Product Launch;18-24;Alexandria;09-مايو-25;08-يونيو-25;26246;8277;3.17;955;38;4;34;1450.19;32467.86;SunscreenSPF50;E-mail;OK
+CMP0079;Email_Retargeting_LiquidFoundation_May24;Owned;Retargeting;All;Delta;04-مايو-24;14-مايو-24;18041;3536;5.1;975;72;4;68;721.24;75849.46;LiquidFoundation;E-mail;OK
+CMP0340;Instagram_Traffic_BlushPalette_Mar25;Paid;Traffic;All;Delta;23-مارس-25;06-أبريل-25;100167;28268;3.54;1767;16;13;3;10536.22;18576.5;BlushPalette;Instagram;OK
+CMP0581;Instagram_Retargeting_SkincareSerum_Dec24;Paid;Retargeting;25-34;All Egypt;09-ديسمبر-24;30-ديسمبر-24;33810;24291;1.39;786;25;6;19;2165.57;21397.8;SkincareSerum;Instagram;OK
+CMP0803;Instagram_Promotion_Concealer_Jun25;Paid;Promotion;All;All Egypt;29-يونيو-25;06-يوليو-25;95173;29123;3.27;1585;19;13;6;7035.04;14702;Concealer;Instagram;OK
+CMP0192;TikTok_Retargeting_Concealer_Jul24;Paid;Retargeting;18-24;Greater Cairo;07-يوليو-24;17-يوليو-24;45394;14125;3.21;575;9;2;7;1535.44;6410.43;Concealer;TikTok;OK
+CMP0322;Instagram_Traffic_LipGloss_Mar24;Paid;Traffic;18-24;Alexandria;05-مارس-24;19-أبريل-24;757933;262761;2.88;14063;148;122;26;57149.07;194158.07;LipGloss;Instagram;OK
+CMP0691;Facebook_Retargeting_MatteLipstick_Sep24;Paid;Retargeting;25-34;Alexandria;20-سبتمبر-24;04-أكتوبر-24;42773;26017;1.64;1254;39;12;27;2634.02;30412.61;MatteLipstick;Facebook;OK
+CMP0004;Google_ProductLaunch_CleansingGel_Aug24;Paid;Product Launch;All;Greater Cairo;14-أغسطس-24;24-أغسطس-24;11352;3941;2.88;678;15;11;4;3646.9;15156;CleansingGel;Google Ads;OK
+CMP0253;Google_Promotion_EyelinerPen_Sep24;Paid;Promotion;25-34;All Egypt;28-سبتمبر-24;19-أكتوبر-24;10518;4217;2.49;397;9;6;3;3924.98;8075.04;EyelinerPen;Google Ads;OK
+CMP0276;Google_Retargeting_CleansingGel_May25;Paid;Retargeting;35-44;All Egypt;17-مايو-25;16-يونيو-25;3180;1401;2.27;283;16;5;11;1195.3;13797.05;CleansingGel;Google Ads;OK
+CMP0051;Facebook_Promotion_Mascara_Nov24;Paid;Promotion;35-44;Greater Cairo;14-نوفمبر-24;05-ديسمبر-24;53304;18943;2.81;729;17;11;6;3514.55;14177.27;Mascara;Facebook;OK
+CMP0379;Instagram_Retargeting_LiquidFoundation_Jan25;Paid;Retargeting;35-44;Delta;30-يناير-25;01-مارس-25;27614;6878;4.01;602;20;5;15;1804.01;14094.29;LiquidFoundation;Instagram;OK
+CMP0360;Instagram_Promotion_SunscreenSPF50_Sep24;Paid;Promotion;35-44;All Egypt;16-سبتمبر-24;30-سبتمبر-24;83864;19936;4.21;862;18;10;8;6401.57;12937.93;SunscreenSPF50;Instagram;OK
+CMP0238;Facebook_Promotion_EyelinerPen_Dec24;Paid;Promotion;All;Alexandria;12-ديسمبر-24;26-ديسمبر-24;193064;51869;3.72;2664;40;33;7;13001.73;39230.34;EyelinerPen;Facebook;OK
+CMP0398;Email_ProductLaunch_LipGloss_May25;Owned;Product Launch;All;Greater Cairo;20-مايو-25;30-مايو-25;52026;22250;2.34;1522;61;7;54;2524.95;53108.58;LipGloss;E-mail;OK
+CMP0096;TikTok_Retargeting_NightCream_Apr25;Paid;Retargeting;25-34;All Egypt;11-أبريل-25;25-أبريل-25;26705;12524;2.13;330;6;2;4;1298.59;4809;NightCream;TikTok;OK
+CMP0759;Facebook_Promotion_EyeshadowPalette_Mar25;Paid;Promotion;45+;Greater Cairo;17-مارس-25;07-أبريل-25;37456;25779;1.45;621;16;8;8;3546.61;14018.15;EyeshadowPalette;Facebook;OK
+CMP0810;Facebook_ProductLaunch_CleansingGel_Oct24;Paid;Product Launch;25-34;All Egypt;20-أكتوبر-24;03-نوفمبر-24;109105;40456;2.7;1295;15;10;5;8784.6;14193.42;CleansingGel;Facebook;OK
+CMP0713;Google_Promotion_LipGloss_May25;Paid;Promotion;35-44;Alexandria;15-مايو-25;29-مايو-25;33643;10085;3.34;2041;73;44;29;12610.09;54535.55;LipGloss;Google Ads;OK
+CMP0263;TikTok_Retargeting_SettingSpray_Mar24;Paid;Retargeting;18-24;Alexandria;16-مارس-24;30-مارس-24;31025;11391;2.72;608;21;4;17;1303.16;22857.7;SettingSpray;TikTok;OK
+CMP0320;TikTok_Promotion_EyeshadowPalette_Jan25;Paid;Promotion;25-34;Greater Cairo;16-يناير-25;26-يناير-25;400079;255450;1.57;4560;56;37;19;15354.69;37334.74;EyeshadowPalette;TikTok;OK
+CMP0519;YouTube_Promotion_LiquidFoundation_Mar24;Paid;Promotion;35-44;All Egypt;05-مارس-24;12-مارس-24;273076;191057;1.43;1920;26;19;7;13060.18;25717.01;LiquidFoundation;YouTube;OK
+CMP0154;TikTok_Retargeting_SunscreenSPF50_Jan25;Paid;Retargeting;All;Greater Cairo;07-يناير-25;06-فبراير-25;91110;25246;3.61;1232;14;6;8;3901.67;8652.07;SunscreenSPF50;TikTok;OK
+CMP0054;Facebook_Retargeting_BlushPalette_Jul24;Paid;Retargeting;45+;Greater Cairo;28-يوليو-24;11-أغسطس-24;51105;22700;2.25;930;36;14;22;3544.01;29131.22;BlushPalette;Facebook;OK
+CMP0848;TikTok_Promotion_MatteLipstick_Aug24;Paid;Promotion;25-34;All Egypt;11-أغسطس-24;21-أغسطس-24;114057;27269;4.18;1238;14;8;6;3981.47;9742.35;MatteLipstick;TikTok;OK
+CMP0233;Facebook_Promotion_SettingSpray_Jan25;Paid;Promotion;18-24;Alexandria;08-يناير-25;05-فبراير-25;221700;56159;3.95;3661;78;56;22;16193.29;57962.74;SettingSpray;Facebook;OK
+CMP0834;Email_Traffic_EyelinerPen_Jun25;Owned;Traffic;18-24;Greater Cairo;05-يونيو-25;20-يوليو-25;191018;68066;2.81;6446;108;14;94;9539.14;103829.03;EyelinerPen;E-mail;OK
+CMP0593;Instagram_Awareness_SettingSpray_Feb24;Paid;Awareness;25-34;Delta;19-فبراير-24;04-مارس-24;449600;125942;3.57;5583;22;18;4;22793.46;19499.65;SettingSpray;Instagram;OK
+CMP0445;Email_Retargeting_FacePrimer_Nov24;Owned;Retargeting;25-34;Alexandria;05-نوفمبر-24;26-نوفمبر-24;19117;12932;1.48;1091;103;5;98;954.93;97692.52;FacePrimer;E-mail;OK
+CMP0078;Instagram_ProductLaunch_SettingSpray_Apr25;Paid;Product Launch;All;Delta;07-أبريل-25;14-أبريل-25;81143;33945;2.39;665;10;5;5;7962.92;7706.08;SettingSpray;Instagram;OK
+CMP0603;TikTok_Traffic_SkincareSerum_Sep24;Paid;Traffic;18-24;Greater Cairo;27-سبتمبر-24;04-أكتوبر-24;254408;97922;2.6;2664;15;12;3;12011.14;13645.6;SkincareSerum;TikTok;OK
+CMP0776;Facebook_ProductLaunch_BlushPalette_Jan24;Paid;Product Launch;All;Greater Cairo;11-يناير-24;18-يناير-24;150813;66919;2.25;2245;27;19;8;8105.57;18810.88;BlushPalette;Facebook;OK
+CMP0819;Email_ProductLaunch_EyeshadowPalette_May24;Owned;Product Launch;18-24;Greater Cairo;02-مايو-24;09-مايو-24;220649;130354;1.69;7188;291;36;255;8450.05;260143.93;EyeshadowPalette;E-mail;OK
+CMP0459;Facebook_ProductLaunch_MatteLipstick_Dec24;Paid;Product Launch;18-24;Greater Cairo;16-ديسمبر-24;30-ديسمبر-24;121739;70172;1.73;1806;30;19;11;8731.51;24784.2;MatteLipstick;Facebook;OK
+CMP0887;Instagram_Traffic_EyelinerPen_Mar25;Paid;Traffic;All;Delta;30-مارس-25;13-أبريل-25;170899;51173;3.34;2079;23;19;4;22774.19;25444.56;EyelinerPen;Instagram;OK
+CMP0227;TikTok_Traffic_Concealer_Jun24;Paid;Traffic;All;All Egypt;16-يونيو-24;26-يونيو-24;198827;75926;2.62;2431;11;8;3;6996.41;9003.29;Concealer;TikTok;OK
+CMP0062;Instagram_ProductLaunch_MicellarWater_Jul24;Paid;Product Launch;18-24;All Egypt;13-يوليو-24;23-يوليو-24;191271;79690;2.4;2285;20;15;5;17642.53;19522.73;MicellarWater;Instagram;OK
+CMP0468;Facebook_Promotion_SettingSpray_Apr24;Paid;Promotion;25-34;Greater Cairo;26-أبريل-24;10-مايو-24;126705;79817;1.59;2382;42;30;12;8133.84;36409.69;SettingSpray;Facebook;OK
+CMP0582;YouTube_Promotion_CleansingGel_Oct24;Paid;Promotion;25-34;Delta;21-أكتوبر-24;31-أكتوبر-24;320274;64765;4.95;3395;29;16;13;20500.28;21626.5;CleansingGel;YouTube;OK
+CMP0486;Instagram_Promotion_Mascara_Apr25;Paid;Promotion;18-24;All Egypt;07-أبريل-25;14-أبريل-25;216218;66477;3.25;2420;45;26;19;17105.75;39867.35;Mascara;Instagram;OK
+CMP0327;Instagram_Traffic_BlushPalette_Mar24;Paid;Traffic;35-44;Greater Cairo;04-مارس-24;14-مارس-24;261029;88991;2.93;3513;28;21;7;17223.08;25541.44;BlushPalette;Instagram;OK
+CMP0031;Facebook_Promotion_LipGloss_Jan24;Paid;Promotion;35-44;All Egypt;31-يناير-24;14-فبراير-24;332113;93179;3.56;4044;61;39;22;20472.27;48525.94;LipGloss;Facebook;OK
+CMP0476;Google_Traffic_EyelinerPen_Nov24;Paid;Traffic;25-34;All Egypt;08-نوفمبر-24;15-نوفمبر-24;6800;2837;2.4;575;12;9;3;3725.48;14352.18;EyelinerPen;Google Ads;OK
+CMP0513;TikTok_Promotion_FacePrimer_May25;Paid;Promotion;All;Greater Cairo;10-مايو-25;07-يونيو-25;2850530;1571575;1.81;28591;316;231;85;150000;295087.05;FacePrimer;TikTok;OK
+CMP0621;TikTok_Retargeting_LiquidFoundation_Apr25;Paid;Retargeting;18-24;All Egypt;22-أبريل-25;02-مايو-25;298301;259392;1.15;6662;121;37;84;16310.3;90436.93;LiquidFoundation;TikTok;OK
+CMP0241;Facebook_Retargeting_SkincareSerum_Jul24;Paid;Retargeting;35-44;Alexandria;01-يوليو-24;22-يوليو-24;68877;59893;1.15;1647;45;10;35;4327.94;35195.56;SkincareSerum;Facebook;OK
+CMP0235;Instagram_ProductLaunch_SunscreenSPF50_Jun24;Paid;Product Launch;25-34;Upper Egypt;29-يونيو-24;06-يوليو-24;418402;237004;1.77;6043;91;65;26;23866.89;74087.64;SunscreenSPF50;Instagram;OK
+CMP0557;Instagram_ProductLaunch_SunscreenSPF50_Aug24;Paid;Product Launch;18-24;Upper Egypt;10-أغسطس-24;07-سبتمبر-24;203283;118722;1.71;2676;12;8;4;15613.22;11047.63;SunscreenSPF50;Instagram;OK
+CMP0317;Facebook_ProductLaunch_Concealer_Nov24;Paid;Product Launch;18-24;Greater Cairo;18-نوفمبر-24;16-ديسمبر-24;122857;53042;2.32;2086;24;15;9;9406.48;24783.97;Concealer;Facebook;OK
+CMP0498;Email_ProductLaunch_LiquidFoundation_Aug24;Owned;Product Launch;35-44;Greater Cairo;11-أغسطس-24;25-أغسطس-24;102459;36257;2.83;2981;126;17;109;4532.15;115505.89;LiquidFoundation;E-mail;OK
+CMP0075;Email_Promotion_LiquidFoundation_Jan25;Owned;Promotion;35-44;Greater Cairo;15-يناير-25;12-فبراير-25;117037;47887;2.44;5623;274;31;243;4794.34;243603.08;LiquidFoundation;E-mail;OK
+CMP0462;YouTube_Promotion_Mascara_Nov24;Paid;Promotion;18-24;All Egypt;13-نوفمبر-24;27-نوفمبر-24;149791;61366;2.44;1093;7;4;3;8135.24;5113.36;Mascara;YouTube;OK
+CMP0666;Facebook_Retargeting_EyeshadowPalette_Jun25;Paid;Retargeting;All;Alexandria;19-يونيو-25;19-يوليو-25;43920;11176;3.93;722;18;3;15;3159.12;16033.18;EyeshadowPalette;Facebook;OK
+CMP0777;Google_ProductLaunch_LipGloss_Jan24;Paid;Product Launch;25-34;Alexandria;31-يناير-24;10-فبراير-24;31731;10710;2.96;2154;55;34;21;8059.15;46219.78;LipGloss;Google Ads;OK
+CMP0304;TikTok_Traffic_NightCream_Apr24;Paid;Traffic;35-44;Delta;06-أبريل-24;16-أبريل-24;142525;52517;2.71;1541;11;8;3;7315.59;7899.06;NightCream;TikTok;OK
+CMP0282;Facebook_Promotion_Mascara_Sep24;Paid;Promotion;18-24;Greater Cairo;10-سبتمبر-24;17-سبتمبر-24;69399;28206;2.46;1107;26;15;11;5285.91;19665.42;Mascara;Facebook;OK
+CMP0811;YouTube_Promotion_NightCream_May24;Paid;Promotion;25-34;All Egypt;29-مايو-24;19-يونيو-24;195892;36379;5.38;1606;13;10;3;9602.56;11006.81;NightCream;YouTube;OK
+CMP0687;Facebook_Promotion_CleansingGel_May25;Paid;Promotion;18-24;Greater Cairo;22-مايو-25;05-يونيو-25;287507;175285;1.64;5432;113;63;50;24719.23;107700.6;CleansingGel;Facebook;OK
+CMP0063;Email_Retargeting_MicellarWater_Apr24;Owned;Retargeting;35-44;Greater Cairo;21-أبريل-24;01-مايو-24;73598;30926;2.38;4151;301;14;287;3013.88;313957.93;MicellarWater;E-mail;OK
+CMP0088;Facebook_Promotion_EyeshadowPalette_Oct24;Paid;Promotion;45+;Greater Cairo;28-أكتوبر-24;18-نوفمبر-24;144523;32874;4.4;1741;27;19;8;10798.53;16592.73;EyeshadowPalette;Facebook;OK
+CMP0255;YouTube_Retargeting_SkincareSerum_May25;Paid;Retargeting;18-24;Alexandria;08-مايو-25;15-مايو-25;47772;24817;1.92;460;4;1;3;3062.59;2826.14;SkincareSerum;YouTube;OK
+CMP0601;Instagram_Promotion_SunscreenSPF50_Apr24;Paid;Promotion;45+;Alexandria;11-أبريل-24;25-أبريل-24;137740;65384;2.11;2209;38;22;16;11192.91;29638.2;SunscreenSPF50;Instagram;OK
+CMP0157;Facebook_ProductLaunch_Concealer_Feb25;Paid;Product Launch;35-44;Alexandria;03-فبراير-25;03-مارس-25;162640;67874;2.4;2413;48;33;15;11048.8;43829.58;Concealer;Facebook;OK
+CMP0669;Facebook_Awareness_MatteLipstick_Mar25;Paid;Awareness;18-24;Upper Egypt;19-مارس-25;29-مارس-25;93418;61780;1.51;1476;12;9;3;8155.92;11487.21;MatteLipstick;Facebook;OK
+CMP0683;Instagram_Promotion_Mascara_Mar24;Paid;Promotion;All;Greater Cairo;14-مارس-24;28-مارس-24;753295;369204;2.04;9589;184;153;31;54991.13;246084.53;Mascara;Instagram;OK
+CMP0677;Instagram_Promotion_MatteLipstick_Apr25;Paid;Promotion;All;Greater Cairo;01-أبريل-25;08-أبريل-25;58069;21534;2.7;907;16;8;8;5348.3;16505.58;MatteLipstick;Instagram;OK
+CMP0018;TikTok_Retargeting_FacePrimer_Mar25;Paid;Retargeting;All;Greater Cairo;12-مارس-25;19-مارس-25;20551;9972;2.06;287;10;4;6;1343.88;9100.01;FacePrimer;TikTok;OK
+CMP0675;Instagram_Promotion_SettingSpray_May24;Paid;Promotion;18-24;All Egypt;20-مايو-24;10-يونيو-24;40928;24644;1.66;449;7;4;3;3508.24;6273.74;SettingSpray;Instagram;OK
+CMP0514;Facebook_Promotion_LipGloss_May25;Paid;Promotion;35-44;Alexandria;08-مايو-25;22-مايو-25;194824;69083;2.82;3562;68;39;29;12879.11;49617.9;LipGloss;Facebook;OK
+CMP0382;Facebook_Traffic_EyelinerPen_Feb25;Paid;Traffic;35-44;Greater Cairo;21-فبراير-25;14-مارس-25;368603;96473;3.82;5189;48;38;10;27536.07;43689.09;EyelinerPen;Facebook;OK
+CMP0534;Facebook_Promotion_MatteLipstick_Mar24;Paid;Promotion;35-44;Upper Egypt;02-مارس-24;23-مارس-24;186659;68268;2.73;2278;40;24;16;11241.95;43502.71;MatteLipstick;Facebook;OK
+CMP0435;Facebook_Retargeting_LiquidFoundation_Jun24;Paid;Retargeting;All;All Egypt;30-يونيو-24;10-يوليو-24;28112;9513;2.96;564;13;3;10;1476.45;9437.94;LiquidFoundation;Facebook;OK
+CMP0101;Google_ProductLaunch_EyelinerPen_Jan24;Paid;Product Launch;35-44;Greater Cairo;13-يناير-24;23-يناير-24;7346;2722;2.7;522;13;9;4;2501.51;11545.62;EyelinerPen;Google Ads;OK
+CMP0847;Instagram_Retargeting_LipGloss_Nov24;Paid;Retargeting;25-34;Delta;30-نوفمبر-24;07-ديسمبر-24;11318;1853;6.11;229;8;2;6;1569.07;6932.27;LipGloss;Instagram;OK
+CMP0580;Instagram_Retargeting_NightCream_May24;Paid;Retargeting;18-24;All Egypt;14-مايو-24;28-مايو-24;30157;15072;2;704;14;4;10;2278.02;13680.78;NightCream;Instagram;OK
+CMP0446;Facebook_Promotion_NightCream_Jul24;Paid;Promotion;18-24;Delta;15-يوليو-24;12-أغسطس-24;50281;16795;2.99;924;19;8;11;2730.19;15593.47;NightCream;Facebook;OK
+CMP0440;Google_Promotion_BlushPalette_Nov24;Paid;Promotion;18-24;Greater Cairo;12-نوفمبر-24;12-ديسمبر-24;44686;25833;1.73;2172;76;49;27;16626.73;71303.87;BlushPalette;Google Ads;OK
+CMP0558;Facebook_Promotion_BlushPalette_Dec24;Paid;Promotion;All;Alexandria;31-ديسمبر-24;14-يناير-25;61406;10331;5.94;896;17;12;5;3905.39;12611.46;BlushPalette;Facebook;OK
+CMP0548;TikTok_Retargeting_CleansingGel_Nov24;Paid;Retargeting;35-44;Alexandria;26-نوفمبر-24;24-ديسمبر-24;81040;32242;2.51;885;29;9;20;4714.23;18537.86;CleansingGel;TikTok;OK
+CMP0684;Facebook_ProductLaunch_NightCream_May24;Paid;Product Launch;18-24;Upper Egypt;28-مايو-24;11-يونيو-24;1037783;277631;3.74;12388;174;122;52;61685.29;165743.01;NightCream;Facebook;OK
+CMP0559;Google_Promotion_Mascara_Mar24;Paid;Promotion;35-44;All Egypt;29-مارس-24;19-أبريل-24;45890;15179;3.02;3056;197;135;62;16129.6;251372.3;Mascara;Google Ads;OK
+CMP0045;Instagram_Promotion_LiquidFoundation_Jan24;Paid;Promotion;25-34;Alexandria;17-يناير-24;27-يناير-24;70972;18571;3.82;946;14;9;5;3866.56;13472.47;LiquidFoundation;Instagram;OK
+CMP0600;TikTok_Promotion_MatteLipstick_May25;Paid;Promotion;All;Delta;07-مايو-25;14-مايو-25;228513;77941;2.93;2425;19;12;7;9627.16;10949.05;MatteLipstick;TikTok;OK
+CMP0391;Google_Promotion_CleansingGel_Jul24;Paid;Promotion;35-44;All Egypt;20-يوليو-24;30-يوليو-24;65935;28795;2.29;3899;120;67;53;21498.03;87492.19;CleansingGel;Google Ads;OK
+CMP0840;TikTok_Retargeting_EyelinerPen_Feb24;Paid;Retargeting;25-34;Delta;09-فبراير-24;23-فبراير-24;172298;79512;2.17;2955;51;18;33;7195.72;28520.42;EyelinerPen;TikTok;OK
+CMP0286;Facebook_Promotion_Mascara_Jul24;Paid;Promotion;25-34;Upper Egypt;02-يوليو-24;12-يوليو-24;45250;10662;4.24;631;12;7;5;1703.69;9578.29;Mascara;Facebook;OK
+CMP0220;Google_Retargeting_LipGloss_Nov24;Paid;Retargeting;25-34;All Egypt;08-نوفمبر-24;15-نوفمبر-24;12587;5392;2.33;933;37;12;25;4127.35;38182.96;LipGloss;Google Ads;OK
+CMP0860;Email_Traffic_MicellarWater_Jan24;Owned;Traffic;All;Alexandria;11-يناير-24;10-فبراير-24;1407399;463212;3.04;53355;1073;145;928;51672.95;1167748.17;MicellarWater;E-mail;OK
+CMP0346;Email_ProductLaunch_CleansingGel_Feb24;Owned;Product Launch;18-24;All Egypt;13-فبراير-24;23-فبراير-24;838593;155827;5.38;25277;999;109;890;30866.31;874079.53;CleansingGel;E-mail;OK
+CMP0692;Instagram_Promotion_SettingSpray_Feb25;Paid;Promotion;45+;Greater Cairo;23-فبراير-25;02-مارس-25;158934;93405;1.7;1859;30;21;9;11957.7;23309.71;SettingSpray;Instagram;OK
+CMP0659;Instagram_ProductLaunch_CleansingGel_Feb25;Paid;Product Launch;35-44;All Egypt;06-فبراير-25;27-فبراير-25;150708;33085;4.56;2353;36;26;10;11516.26;38180.07;CleansingGel;Instagram;OK
+CMP0806;TikTok_Promotion_MatteLipstick_Mar24;Paid;Promotion;18-24;All Egypt;11-مارس-24;01-أبريل-24;599432;228903;2.62;8286;132;88;44;27683.84;105102.57;MatteLipstick;TikTok;OK
+CMP0258;Facebook_ProductLaunch_SunscreenSPF50_Nov24;Paid;Product Launch;25-34;Delta;03-نوفمبر-24;10-نوفمبر-24;187624;120677;1.55;3063;41;25;16;14014.53;33819.95;SunscreenSPF50;Facebook;OK
+CMP0707;Instagram_Traffic_SkincareSerum_Sep24;Paid;Traffic;35-44;Greater Cairo;05-سبتمبر-24;05-أكتوبر-24;167753;55135;3.04;2462;20;16;4;11535.46;22193.2;SkincareSerum;Instagram;OK
+CMP0423;Facebook_Promotion_LipGloss_Oct24;Paid;Promotion;All;Greater Cairo;18-أكتوبر-24;08-نوفمبر-24;225725;96381;2.34;4070;75;57;18;15478.41;55827.35;LipGloss;Facebook;OK
+CMP0896;Instagram_ProductLaunch_Concealer_Oct24;Paid;Product Launch;18-24;All Egypt;03-أكتوبر-24;10-أكتوبر-24;285671;63214;4.52;3067;44;24;20;19579.52;38165.32;Concealer;Instagram;OK
+CMP0273;Facebook_Promotion_BlushPalette_Feb25;Paid;Promotion;35-44;Delta;03-فبراير-25;10-فبراير-25;153773;83246;1.85;2086;44;33;11;8801.26;41234.65;BlushPalette;Facebook;OK
+CMP0229;Facebook_Retargeting_EyeshadowPalette_Apr25;Paid;Retargeting;35-44;Greater Cairo;08-أبريل-25;29-أبريل-25;11451;9958;1.15;274;7;2;5;976.07;6210.01;EyeshadowPalette;Facebook;OK
+CMP0196;Instagram_Retargeting_EyelinerPen_Jun24;Paid;Retargeting;45+;Greater Cairo;08-يونيو-24;06-يوليو-24;87083;21916;3.97;2370;76;15;61;4860.38;52713.6;EyelinerPen;Instagram;OK
+CMP0329;Facebook_ProductLaunch_CleansingGel_Jun24;Paid;Product Launch;25-34;All Egypt;01-يونيو-24;29-يونيو-24;540451;202729;2.67;4715;77;55;22;34316.55;58824.92;CleansingGel;Facebook;OK
+CMP0111;TikTok_ProductLaunch_FacePrimer_Jan24;Paid;Product Launch;18-24;Greater Cairo;01-يناير-24;31-يناير-24;232175;101831;2.28;2551;27;19;8;7956.75;14638.59;FacePrimer;TikTok;OK
+CMP0732;Instagram_Promotion_SkincareSerum_Nov24;Paid;Promotion;35-44;Greater Cairo;26-نوفمبر-24;17-ديسمبر-24;68590;17629;3.89;714;18;12;6;6758.47;13656.26;SkincareSerum;Instagram;OK
+CMP0022;Facebook_Promotion_SettingSpray_Aug24;Paid;Promotion;18-24;Greater Cairo;11-أغسطس-24;01-سبتمبر-24;107112;47754;2.24;1424;6;3;3;5379.46;4076.19;SettingSpray;Facebook;OK
+CMP0747;Facebook_Promotion_EyelinerPen_Jun25;Paid;Promotion;25-34;All Egypt;05-يونيو-25;19-يونيو-25;85712;49797;1.72;950;14;9;5;4765.14;12627.4;EyelinerPen;Facebook;OK
+CMP0009;Email_Retargeting_LipGloss_Aug24;Owned;Retargeting;45+;All Egypt;07-أغسطس-24;06-سبتمبر-24;15360;6163;2.49;918;89;3;86;600;73660.87;LipGloss;E-mail;OK
+CMP0594;Google_Retargeting_CleansingGel_Aug24;Paid;Retargeting;25-34;Greater Cairo;25-أغسطس-24;15-سبتمبر-24;33281;9376;3.55;2584;143;57;86;10856.39;142712.63;CleansingGel;Google Ads;OK
+CMP0069;Instagram_Promotion_CleansingGel_Mar25;Paid;Promotion;25-34;Alexandria;21-مارس-25;04-أبريل-25;376019;139222;2.7;4373;116;70;46;43467.43;114394.71;CleansingGel;Instagram;OK
+CMP0175;YouTube_Retargeting_SunscreenSPF50_Jan24;Paid;Retargeting;18-24;All Egypt;01-يناير-24;11-يناير-24;49506;12445;3.98;604;6;2;4;2113.16;6587.07;SunscreenSPF50;YouTube;OK
+CMP0171;Facebook_Promotion_BlushPalette_Mar24;Paid;Promotion;25-34;Upper Egypt;03-مارس-24;02-أبريل-24;163014;68540;2.38;1880;35;22;13;10136.46;32130.51;BlushPalette;Facebook;OK
+CMP0159;TikTok_Traffic_Mascara_Nov24;Paid;Traffic;25-34;Greater Cairo;15-نوفمبر-24;29-نوفمبر-24;264816;45357;5.84;2613;9;6;3;7333.05;5573.21;Mascara;TikTok;OK
+CMP0736;TikTok_Retargeting_LiquidFoundation_Oct24;Paid;Retargeting;25-34;All Egypt;22-أكتوبر-24;19-نوفمبر-24;21386;4699;4.55;365;7;3;4;877.04;6726.8;LiquidFoundation;TikTok;OK
+CMP0413;Facebook_Retargeting_LipGloss_Mar25;Paid;Retargeting;All;Greater Cairo;30-مارس-25;27-أبريل-25;48883;41835;1.17;1115;49;14;35;4144.32;48862.74;LipGloss;Facebook;OK
+CMP0384;Google_ProductLaunch_SettingSpray_Jun24;Paid;Product Launch;25-34;Delta;22-يونيو-24;02-يوليو-24;10258;3612;2.84;670;13;10;3;3366.69;11955.35;SettingSpray;Google Ads;OK
+CMP0560;Google_Promotion_LipGloss_Jan25;Paid;Promotion;45+;All Egypt;15-يناير-25;29-يناير-25;14311;6473;2.21;1009;34;19;15;4375.52;37854.79;LipGloss;Google Ads;OK
+CMP0264;Instagram_Promotion_LipGloss_Apr24;Paid;Promotion;All;All Egypt;20-أبريل-24;11-مايو-24;144627;29378;4.92;2339;31;19;12;12064.74;26710.1;LipGloss;Instagram;OK
+CMP0870;Email_ProductLaunch_LiquidFoundation_Jun24;Owned;Product Launch;18-24;All Egypt;23-يونيو-24;07-أغسطس-24;326899;275729;1.19;9303;253;22;231;16658.72;278905.03;LiquidFoundation;E-mail;OK
+CMP0749;TikTok_Retargeting_NightCream_Feb25;Paid;Retargeting;45+;Greater Cairo;21-فبراير-25;21-مارس-25;36170;27236;1.33;614;10;3;7;1673.05;9823.38;NightCream;TikTok;OK
+CMP0291;Instagram_Promotion_Concealer_Aug24;Paid;Promotion;45+;Delta;25-أغسطس-24;24-سبتمبر-24;121662;51889;2.34;1672;39;24;15;8608.79;26144.24;Concealer;Instagram;OK
+CMP0529;Email_Promotion_LipGloss_Apr25;Owned;Promotion;25-34;Alexandria;04-أبريل-25;14-أبريل-25;337183;75062;4.49;13398;899;92;807;15298.09;798051;LipGloss;E-mail;OK
+CMP0356;Google_Retargeting_SunscreenSPF50_May24;Paid;Retargeting;18-24;Greater Cairo;18-مايو-24;17-يونيو-24;11332;3050;3.72;842;53;17;36;4304.98;56742.81;SunscreenSPF50;Google Ads;OK
+CMP0151;Instagram_Traffic_LipGloss_Apr24;Paid;Traffic;45+;Alexandria;07-أبريل-24;07-مايو-24;453189;155938;2.91;7010;91;78;13;35322.33;113360.7;LipGloss;Instagram;OK
+CMP0021;Facebook_Promotion_FacePrimer_Sep24;Paid;Promotion;All;Greater Cairo;11-سبتمبر-24;18-سبتمبر-24;77013;11906;6.47;1245;17;13;4;5204.13;13251.57;FacePrimer;Facebook;OK
+CMP0133;Google_Promotion_BlushPalette_Aug24;Paid;Promotion;45+;Greater Cairo;25-أغسطس-24;15-سبتمبر-24;30052;20378;1.47;1960;69;42;27;9406.02;69893.38;BlushPalette;Google Ads;OK
+CMP0386;Instagram_ProductLaunch_Mascara_Apr24;Paid;Product Launch;35-44;Greater Cairo;26-أبريل-24;10-مايو-24;102652;35653;2.88;1055;11;7;4;8455.76;8553.15;Mascara;Instagram;OK
+CMP0489;Facebook_Traffic_SunscreenSPF50_Mar25;Paid;Traffic;35-44;Delta;30-مارس-25;06-أبريل-25;227508;83546;2.72;3329;41;35;6;17270.89;36368.85;SunscreenSPF50;Facebook;OK
+CMP0784;Facebook_Retargeting_Mascara_Feb24;Paid;Retargeting;25-34;Upper Egypt;18-فبراير-24;10-مارس-24;18146;13080;1.39;283;8;3;5;1088.24;5804.92;Mascara;Facebook;OK
+CMP0880;Instagram_Retargeting_Mascara_Sep24;Paid;Retargeting;45+;Greater Cairo;04-سبتمبر-24;25-سبتمبر-24;14931;8552;1.75;333;13;3;10;1092.86;8821.34;Mascara;Instagram;OK
+CMP0084;TikTok_Promotion_CleansingGel_Sep24;Paid;Promotion;18-24;Delta;13-سبتمبر-24;27-سبتمبر-24;502311;332096;1.51;6095;64;37;27;30789.25;59495.11;CleansingGel;TikTok;OK
+CMP0120;Google_Retargeting_BlushPalette_Jan25;Paid;Retargeting;18-24;Alexandria;04-يناير-25;25-يناير-25;65863;30224;2.18;4572;235;75;160;26548.78;231125.34;BlushPalette;Google Ads;OK
+CMP0804;Instagram_Awareness_MatteLipstick_Jan25;Paid;Awareness;45+;Alexandria;12-يناير-25;26-يناير-25;427801;139527;3.07;4954;19;15;4;29843.91;19908.28;MatteLipstick;Instagram;OK
+CMP0465;Instagram_Promotion_LipGloss_May24;Paid;Promotion;18-24;Delta;26-مايو-24;09-يونيو-24;100678;50234;2;1344;23;16;7;7884.74;19754.32;LipGloss;Instagram;OK
+CMP0510;TikTok_Retargeting_EyelinerPen_Jan24;Paid;Retargeting;35-44;Greater Cairo;13-يناير-24;12-فبراير-24;67371;58484;1.15;1593;28;9;19;2412.07;22621.77;EyelinerPen;TikTok;OK
+CMP0397;Email_Awareness_Mascara_Apr25;Owned;Awareness;18-24;Greater Cairo;15-أبريل-25;29-أبريل-25;101939;73359;1.39;2134;25;4;21;4844.48;24973;Mascara;E-mail;OK
+CMP0117;Facebook_ProductLaunch_FacePrimer_May25;Paid;Product Launch;45+;Greater Cairo;06-مايو-25;20-مايو-25;218338;89752;2.43;2839;45;30;15;14855.02;35291.52;FacePrimer;Facebook;OK
+CMP0156;Facebook_Retargeting_EyeshadowPalette_Dec24;Paid;Retargeting;45+;Greater Cairo;27-ديسمبر-24;17-يناير-25;22754;19409;1.17;343;14;3;11;1277.5;12030.02;EyeshadowPalette;Facebook;OK
+CMP0126;Instagram_Retargeting_SunscreenSPF50_Dec24;Paid;Retargeting;18-24;Delta;16-ديسمبر-24;23-ديسمبر-24;13527;11762;1.15;246;8;3;5;1122.27;7625.98;SunscreenSPF50;Instagram;OK
+CMP0649;TikTok_Retargeting_LiquidFoundation_Jun24;Paid;Retargeting;35-44;Greater Cairo;24-يونيو-24;24-يوليو-24;73077;45179;1.62;1402;24;9;15;3444.23;13069.54;LiquidFoundation;TikTok;OK
+CMP0786;Facebook_ProductLaunch_EyelinerPen_Jun24;Paid;Product Launch;45+;All Egypt;01-يونيو-24;29-يونيو-24;134771;55414;2.43;1864;29;22;7;8331.58;26228.97;EyelinerPen;Facebook;OK
+CMP0265;Instagram_Promotion_Concealer_Feb24;Paid;Promotion;All;Alexandria;14-فبراير-24;13-مارس-24;64030;18507;3.46;771;12;9;3;4471.96;9700.89;Concealer;Instagram;OK
+CMP0046;Google_Promotion_NightCream_Feb24;Paid;Promotion;25-34;Greater Cairo;27-فبراير-24;19-مارس-24;55198;40006;1.38;2189;82;48;34;21118.56;78222.71;NightCream;Google Ads;OK
+CMP0838;Instagram_Promotion_EyeshadowPalette_Nov24;Paid;Promotion;All;All Egypt;26-نوفمبر-24;10-ديسمبر-24;115242;32933;3.5;1663;64;38;26;16285.92;43822.26;EyeshadowPalette;Instagram;OK
+CMP0203;Instagram_ProductLaunch_NightCream_Apr24;Paid;Product Launch;35-44;Alexandria;16-أبريل-24;14-مايو-24;98231;31138;3.15;1365;20;16;4;4967.68;19919.49;NightCream;Instagram;OK
+CMP0470;Google_Promotion_BlushPalette_Aug24;Paid;Promotion;35-44;Alexandria;30-أغسطس-24;27-سبتمبر-24;12613;2767;4.56;625;15;9;6;4901.62;16385.11;BlushPalette;Google Ads;OK
+CMP0789;Instagram_Promotion_LipGloss_Dec24;Paid;Promotion;25-34;Greater Cairo;31-ديسمبر-24;10-يناير-25;695821;197304;3.53;8595;197;114;83;55213.47;145257.31;LipGloss;Instagram;OK
+CMP0743;TikTok_Retargeting_FacePrimer_Jul24;Paid;Retargeting;35-44;Delta;10-يوليو-24;24-أغسطس-24;26918;11965;2.25;419;7;3;4;876.08;4765.8;FacePrimer;TikTok;OK
+CMP0645;Email_ProductLaunch_SkincareSerum_May25;Owned;Product Launch;35-44;Greater Cairo;26-مايو-25;09-يونيو-25;213658;110543;1.93;6638;291;34;257;8117.95;264747.73;SkincareSerum;E-mail;OK
+CMP0714;Google_ProductLaunch_SkincareSerum_Feb25;Paid;Product Launch;35-44;Greater Cairo;26-فبراير-25;28-مارس-25;99770;75448;1.32;4555;186;111;75;41667.55;215930.85;SkincareSerum;Google Ads;OK
+CMP0800;Google_ProductLaunch_EyeshadowPalette_Dec24;Paid;Product Launch;35-44;Delta;06-ديسمبر-24;20-ديسمبر-24;29093;17560;1.66;1548;53;38;15;9662.56;55077.97;EyeshadowPalette;Google Ads;OK
+CMP0807;TikTok_Retargeting_EyelinerPen_Nov24;Paid;Retargeting;18-24;All Egypt;14-نوفمبر-24;28-نوفمبر-24;36169;14961;2.42;461;11;3;8;1616.23;8745.67;EyelinerPen;TikTok;OK
+CMP0030;Google_ProductLaunch_EyelinerPen_Dec24;Paid;Product Launch;35-44;Greater Cairo;22-ديسمبر-24;01-يناير-25;9251;1982;4.67;668;16;13;3;4167.31;17049.85;EyelinerPen;Google Ads;OK
+CMP0267;Email_ProductLaunch_SkincareSerum_Jun24;Owned;Product Launch;35-44;Upper Egypt;04-يونيو-24;25-يونيو-24;33555;28201;1.19;1205;45;5;40;1230.63;37683.99;SkincareSerum;E-mail;OK
+CMP0746;Google_Retargeting_EyelinerPen_Jun24;Paid;Retargeting;18-24;Delta;03-يونيو-24;17-يونيو-24;2828;1125;2.51;220;15;6;9;600;15797.8;EyelinerPen;Google Ads;OK
+CMP0678;Google_Retargeting_LiquidFoundation_Mar25;Paid;Retargeting;18-24;All Egypt;13-مارس-25;12-أبريل-25;1855;583;3.18;127;11;4;7;992.12;11192.39;LiquidFoundation;Google Ads;OK
+CMP0161;TikTok_Promotion_Mascara_Feb25;Paid;Promotion;35-44;All Egypt;27-فبراير-25;20-مارس-25;233185;202770;1.15;2249;42;27;15;12388.78;39314.4;Mascara;TikTok;OK
+CMP0042;Google_Retargeting_SettingSpray_Oct24;Paid;Retargeting;All;All Egypt;23-أكتوبر-24;20-نوفمبر-24;9065;2276;3.98;1006;51;11;40;3691.01;46141.86;SettingSpray;Google Ads;OK
+CMP0573;Instagram_Traffic_NightCream_Mar24;Paid;Traffic;18-24;Greater Cairo;24-مارس-24;21-أبريل-24;141430;69657;2.03;2534;25;19;6;13486.86;31205.68;NightCream;Instagram;OK
+CMP0032;Instagram_ProductLaunch_MicellarWater_Mar24;Paid;Product Launch;25-34;Greater Cairo;05-مارس-24;19-مارس-24;100150;72789;1.38;1504;36;27;9;9714.96;40856.5;MicellarWater;Instagram;OK
+CMP0072;Instagram_ProductLaunch_FacePrimer_Apr24;Paid;Product Launch;35-44;Upper Egypt;18-أبريل-24;09-مايو-24;158479;33469;4.74;1856;33;25;8;9086.88;27430.44;FacePrimer;Instagram;OK
+CMP0148;Email_Promotion_FacePrimer_Jun25;Owned;Promotion;25-34;Greater Cairo;07-يونيو-25;17-يونيو-25;358447;196412;1.82;8922;303;28;275;17061.35;271060.44;FacePrimer;E-mail;OK
+CMP0524;Facebook_Retargeting_SettingSpray_Feb25;Paid;Retargeting;25-34;All Egypt;25-فبراير-25;11-مارس-25;57741;46900;1.23;1014;54;12;42;5813.18;47362.23;SettingSpray;Facebook;OK
+CMP0368;TikTok_Retargeting_EyelinerPen_Sep24;Paid;Retargeting;25-34;Greater Cairo;23-سبتمبر-24;07-أكتوبر-24;20838;15423;1.35;349;9;3;6;984.3;6529.93;EyelinerPen;TikTok;OK
+CMP0888;Instagram_Promotion_EyelinerPen_Jun25;Paid;Promotion;18-24;Greater Cairo;17-يونيو-25;24-يونيو-25;141033;42465;3.32;2427;39;25;14;10861.07;33227.71;EyelinerPen;Instagram;OK
+CMP0737;TikTok_ProductLaunch_BlushPalette_Jan25;Paid;Product Launch;18-24;Delta;25-يناير-25;08-فبراير-25;107908;51403;2.1;1328;11;7;4;4631.56;9392.81;BlushPalette;TikTok;OK
+CMP0313;Facebook_Promotion_CleansingGel_Apr25;Paid;Promotion;18-24;Unknown;24-أبريل-25;08-مايو-25;99366;38949;2.55;1580;32;22;10;6458.27;29856.07;CleansingGel;Facebook;OK
+CMP0464;Facebook_Retargeting_LipGloss_May24;Paid;Retargeting;18-24;All Egypt;04-مايو-24;03-يونيو-24;20350;3012;6.76;336;7;2;5;1280.48;5243.06;LipGloss;Facebook;OK
+CMP0889;TikTok_Traffic_EyelinerPen_Mar25;Paid;Traffic;18-24;Delta;01-مارس-25;11-مارس-25;201082;118499;1.7;1944;12;9;3;15124.55;8892.39;EyelinerPen;TikTok;OK
+CMP0001;Facebook_ProductLaunch_CleansingGel_Sep24;Paid;Product Launch;All;Greater Cairo;24-سبتمبر-24;22-أكتوبر-24;146680;105350;1.39;2053;36;27;9;9821.6;32037.96;CleansingGel;Facebook;OK
+CMP0007;TikTok_ProductLaunch_FacePrimer_Jan25;Paid;Product Launch;All;Greater Cairo;08-يناير-25;22-يناير-25;177635;118438;1.5;1326;11;8;3;10305.44;8517.75;FacePrimer;TikTok;OK
+CMP0097;TikTok_Retargeting_SettingSpray_Jan25;Paid;Retargeting;25-34;All Egypt;29-يناير-25;12-فبراير-25;88672;33013;2.69;1163;29;4;25;3706.44;20702.54;SettingSpray;TikTok;OK
+CMP0624;Instagram_Traffic_MatteLipstick_Dec24;Paid;Traffic;35-44;Delta;08-ديسمبر-24;22-ديسمبر-24;241481;82025;2.94;5495;44;38;6;18141.39;41355.63;MatteLipstick;Instagram;OK
+CMP0181;Instagram_Retargeting_EyeshadowPalette_Jun24;Paid;Retargeting;All;Greater Cairo;13-يونيو-24;20-يونيو-24;76262;23595;3.23;1237;34;3;31;4007.51;32341.26;EyeshadowPalette;Instagram;OK
+CMP0546;Email_Promotion_EyelinerPen_Feb24;Owned;Promotion;25-34;Greater Cairo;15-فبراير-24;29-فبراير-24;491625;293769;1.67;18983;998;100;898;18352.49;1006387.48;EyelinerPen;E-mail;OK
+CMP0628;YouTube_Promotion_CleansingGel_Nov24;Paid;Promotion;35-44;Greater Cairo;15-نوفمبر-24;15-ديسمبر-24;343445;126746;2.71;2568;17;10;7;14477.59;15206.95;CleansingGel;YouTube;OK
+CMP0845;Facebook_Retargeting_FacePrimer_Jun24;Paid;Retargeting;25-34;Alexandria;13-يونيو-24;04-يوليو-24;105956;28499;3.72;2042;51;13;38;4653.95;40639.13;FacePrimer;Facebook;OK
+CMP0738;Facebook_Promotion_Concealer_Nov24;Paid;Promotion;25-34;Alexandria;21-نوفمبر-24;01-ديسمبر-24;143932;76846;1.87;2524;102;59;43;18548.45;50314.15;Concealer;Facebook;OK
+CMP0160;Facebook_Promotion_EyelinerPen_Apr24;Paid;Promotion;35-44;Greater Cairo;11-أبريل-24;21-أبريل-24;127152;54367;2.34;1937;34;25;9;6028.74;29264.43;EyelinerPen;Facebook;OK
+CMP0074;Facebook_Promotion_CleansingGel_May25;Paid;Promotion;45+;Greater Cairo;27-مايو-25;03-يونيو-25;122895;22819;5.39;2174;35;18;17;7521.88;26196.75;CleansingGel;Facebook;OK
+CMP0332;Instagram_Promotion_Mascara_Apr24;Paid;Promotion;18-24;Alexandria;18-أبريل-24;28-أبريل-24;206193;170624;1.21;2336;37;24;13;14798.16;32732.01;Mascara;Instagram;OK
+CMP0623;Facebook_Promotion_SkincareSerum_Jan24;Paid;Promotion;25-34;Upper Egypt;30-يناير-24;09-فبراير-24;88358;67824;1.3;1656;45;26;19;4626.25;38875.34;SkincareSerum;Facebook;OK
+CMP0016;Facebook_Traffic_SettingSpray_Jun24;Paid;Traffic;18-24;Upper Egypt;06-يونيو-24;06-يوليو-24;120905;87682;1.38;2253;15;11;4;7892.05;12065.74;SettingSpray;Facebook;OK
+CMP0095;TikTok_Retargeting_CleansingGel_Jul24;Paid;Retargeting;35-44;Greater Cairo;18-يوليو-24;25-يوليو-24;19021;4293;4.43;235;5;1;4;797.62;3313.56;CleansingGel;TikTok;OK
+CMP0058;TikTok_Promotion_NightCream_Jun25;Paid;Promotion;35-44;All Egypt;23-يونيو-25;30-يونيو-25;128654;27870;4.62;1182;13;7;6;5676.78;13312.07;NightCream;TikTok;OK
+CMP0478;Email_Promotion_MatteLipstick_Mar25;Owned;Promotion;35-44;Greater Cairo;30-مارس-25;20-أبريل-25;160356;57538;2.79;5041;483;52;431;11205.11;454304.37;MatteLipstick;E-mail;OK
+CMP0496;Instagram_Retargeting_NightCream_Oct24;Paid;Retargeting;18-24;Greater Cairo;28-أكتوبر-24;04-نوفمبر-24;29380;16607;1.77;621;17;5;12;2398.22;14687.59;NightCream;Instagram;OK
+CMP0688;Facebook_Promotion_Mascara_May24;Paid;Promotion;35-44;Greater Cairo;19-مايو-24;29-مايو-24;124283;41090;3.02;1716;37;24;13;7874.94;29520.53;Mascara;Facebook;OK
+CMP0658;Google_Promotion_FacePrimer_Jan24;Paid;Promotion;25-34;Alexandria;08-يناير-24;22-يناير-24;66137;20654;3.2;4063;142;87;55;18755.3;129573;FacePrimer;Google Ads;OK
+CMP0745;Google_ProductLaunch_SettingSpray_Feb25;Paid;Product Launch;All;Greater Cairo;04-فبراير-25;11-فبراير-25;26908;10423;2.58;1197;22;17;5;7826.03;18417.39;SettingSpray;Google Ads;OK
+CMP0668;Email_Traffic_LiquidFoundation_Oct24;Owned;Traffic;18-24;Delta;30-أكتوبر-24;20-نوفمبر-24;546674;255324;2.14;20283;379;49;330;33105.65;378693.1;LiquidFoundation;E-mail;OK
+CMP0657;Instagram_Traffic_SkincareSerum_Apr24;Paid;Traffic;35-44;Greater Cairo;24-أبريل-24;15-مايو-24;234807;66328;3.54;3250;27;19;8;19223.05;24206.24;SkincareSerum;Instagram;OK
+CMP0863;Email_ProductLaunch_Mascara_Jun24;Owned;Product Launch;35-44;Greater Cairo;14-يونيو-24;12-يوليو-24;79635;45168;1.76;2609;94;11;83;3003.54;118696.18;Mascara;E-mail;OK
+CMP0198;Google_Traffic_SunscreenSPF50_Nov24;Paid;Traffic;18-24;Greater Cairo;24-نوفمبر-24;08-ديسمبر-24;58075;10277;5.65;4551;77;59;18;27023.75;55592;SunscreenSPF50;Google Ads;OK
+CMP0526;TikTok_ProductLaunch_LiquidFoundation_Oct24;Paid;Product Launch;All;All Egypt;08-أكتوبر-24;18-أكتوبر-24;230705;86353;2.67;2348;19;15;4;9588.61;12379.75;LiquidFoundation;TikTok;OK
+CMP0068;Facebook_Retargeting_FacePrimer_Jan25;Paid;Retargeting;18-24;All Egypt;08-يناير-25;22-يناير-25;36425;16290;2.24;856;27;12;15;2559.96;23452.74;FacePrimer;Facebook;OK
+CMP0060;Instagram_Promotion_LiquidFoundation_May24;Paid;Promotion;18-24;Alexandria;18-مايو-24;01-يونيو-24;119670;53951;2.22;1712;29;17;12;7493.96;24955.11;LiquidFoundation;Instagram;OK
+CMP0564;Instagram_Retargeting_Concealer_Jan24;Paid;Retargeting;18-24;Alexandria;20-يناير-24;27-يناير-24;30533;9446;3.23;641;23;6;17;1808.21;20997.89;Concealer;Instagram;OK
+CMP0876;Email_Promotion_SettingSpray_Feb25;Owned;Promotion;25-34;Upper Egypt;24-فبراير-25;03-مارس-25;113983;28570;3.99;4984;274;22;252;5764.06;266973.06;SettingSpray;E-mail;OK
+CMP0107;Facebook_Retargeting_NightCream_Mar25;Paid;Retargeting;18-24;All Egypt;25-مارس-25;08-أبريل-25;72687;24517;2.96;1814;64;16;48;7292.39;64587.17;NightCream;Facebook;OK
+CMP0492;Google_ProductLaunch_BlushPalette_May25;Paid;Product Launch;18-24;Greater Cairo;14-مايو-25;04-يونيو-25;16169;8172;1.98;673;19;14;5;7918.91;18845.84;BlushPalette;Google Ads;OK
+CMP0567;TikTok_Promotion_MicellarWater_Jan25;Paid;Promotion;18-24;Delta;11-يناير-25;25-يناير-25;176713;106793;1.65;1728;17;8;9;6851.17;14719.87;MicellarWater;TikTok;OK
+CMP0606;Google_Traffic_MicellarWater_May25;Paid;Traffic;All;All Egypt;29-مايو-25;08-يونيو-25;45262;13382;3.38;2811;42;38;4;16215.7;42039.75;MicellarWater;Google Ads;OK
+CMP0433;Facebook_Promotion_NightCream_Jun25;Paid;Promotion;25-34;Upper Egypt;09-يونيو-25;24-يوليو-25;201172;115228;1.75;3336;68;40;28;14923.9;58424.07;NightCream;Facebook;OK
+CMP0372;TikTok_Promotion_LiquidFoundation_Aug24;Paid;Promotion;18-24;All Egypt;22-أغسطس-24;21-سبتمبر-24;1210165;329180;3.68;11854;120;83;37;37282.79;81533.52;LiquidFoundation;TikTok;OK
+CMP0672;Instagram_Retargeting_NightCream_Jul24;Paid;Retargeting;25-34;All Egypt;15-يوليو-24;29-يوليو-24;13357;4908;2.72;239;6;2;4;863.98;4792.82;NightCream;Instagram;OK
+CMP0504;TikTok_Retargeting_Concealer_Mar25;Paid;Retargeting;45+;All Egypt;24-مارس-25;23-أبريل-25;72614;34891;2.08;1151;35;14;21;4428.55;34163.37;Concealer;TikTok;OK
+CMP0680;TikTok_Promotion_SkincareSerum_May24;Paid;Promotion;25-34;All Egypt;28-مايو-24;11-يونيو-24;252548;41061;6.15;2305;20;11;9;9898.99;15186.89;SkincareSerum;TikTok;OK
+CMP0864;TikTok_ProductLaunch_NightCream_Sep24;Paid;Product Launch;35-44;Greater Cairo;06-سبتمبر-24;27-سبتمبر-24;331689;267735;1.24;3606;38;28;10;16474.43;26652.47;NightCream;TikTok;OK
+CMP0257;Google_Promotion_Mascara_Jun25;Paid;Promotion;25-34;Unknown;19-يونيو-25;10-يوليو-25;8934;3625;2.46;384;13;7;6;3271.77;10269.1;Mascara;Google Ads;OK
+CMP0702;Facebook_Promotion_EyeshadowPalette_Nov24;Paid;Promotion;35-44;All Egypt;26-نوفمبر-24;17-ديسمبر-24;294425;180193;1.63;3469;108;70;38;28764.17;72621.56;EyeshadowPalette;Facebook;OK
+CMP0243;Facebook_Promotion_MicellarWater_Jun24;Paid;Promotion;45+;Alexandria;10-يونيو-24;01-يوليو-24;24493;9065;2.7;438;9;5;4;1215.03;7334.23;MicellarWater;Facebook;OK
+CMP0872;Google_Retargeting_Concealer_Jun25;Paid;Retargeting;35-44;Greater Cairo;14-يونيو-25;12-يوليو-25;9104;3892;2.34;672;45;11;34;3844.18;40232.29;Concealer;Google Ads;OK
+CMP0188;Email_Retargeting_SettingSpray_Jan24;Owned;Retargeting;35-44;Greater Cairo;08-يناير-24;05-فبراير-24;45848;11975;3.83;2069;166;8;158;2007.8;191584.86;SettingSpray;E-mail;OK
+CMP0821;Facebook_Retargeting_MicellarWater_Mar24;Paid;Retargeting;45+;Upper Egypt;03-مارس-24;31-مارس-24;11574;5264;2.2;409;15;5;10;688.97;12753.8;MicellarWater;Facebook;OK
+CMP0665;TikTok_ProductLaunch_SkincareSerum_Nov24;Paid;Product Launch;All;Greater Cairo;12-نوفمبر-24;19-نوفمبر-24;129141;112296;1.15;1178;9;5;4;5754.31;7784.81;SkincareSerum;TikTok;OK
+CMP0533;Google_Retargeting_SunscreenSPF50_Mar25;Paid;Retargeting;25-34;Greater Cairo;13-مارس-25;23-مارس-25;10721;7121;1.51;982;113;45;68;6521.23;129241.63;SunscreenSPF50;Google Ads;OK
+CMP0516;Facebook_Traffic_Concealer_Feb24;Paid;Traffic;All;Delta;19-فبراير-24;20-مارس-24;290889;121061;2.4;3994;31;22;9;18742.25;26295.42;Concealer;Facebook;OK
+CMP0209;Facebook_Retargeting_EyelinerPen_Dec24;Paid;Retargeting;18-24;Delta;24-ديسمبر-24;14-يناير-25;22899;9028;2.54;474;14;3;11;1674.77;14801.92;EyelinerPen;Facebook;OK
+CMP0284;Google_Retargeting_Mascara_Aug24;Paid;Retargeting;18-24;All Egypt;17-أغسطس-24;27-أغسطس-24;6457;5615;1.15;504;21;7;14;1896.39;14942.84;Mascara;Google Ads;OK
+CMP0532;Facebook_Retargeting_SkincareSerum_Apr24;Paid;Retargeting;45+;Delta;27-أبريل-24;11-مايو-24;31703;6921;4.58;588;18;5;13;1600.56;13479.26;SkincareSerum;Facebook;OK
+CMP0878;Facebook_Promotion_MatteLipstick_Sep24;Paid;Promotion;35-44;Greater Cairo;20-سبتمبر-24;27-سبتمبر-24;64290;28239;2.28;1109;24;15;9;3960.07;22936;MatteLipstick;Facebook;OK
+CMP0689;Email_Promotion_SettingSpray_Apr25;Owned;Promotion;35-44;Greater Cairo;13-أبريل-25;28-مايو-25;481737;121506;3.96;15525;677;66;611;22863.06;680437.52;SettingSpray;E-mail;OK
+CMP0843;Facebook_Promotion_EyelinerPen_Mar24;Paid;Promotion;25-34;Greater Cairo;28-مارس-24;04-أبريل-24;106793;63580;1.68;2109;52;33;19;7903.28;57991.07;EyelinerPen;Facebook;OK
+CMP0798;TikTok_Promotion_Concealer_May24;Paid;Promotion;25-34;Delta;30-مايو-24;09-يونيو-24;365564;101612;3.6;3087;39;28;11;18302.84;26390.75;Concealer;TikTok;OK
+CMP0338;Google_Promotion_Mascara_Mar24;Paid;Promotion;35-44;Greater Cairo;07-مارس-24;21-أبريل-24;52510;18710;2.81;3067;170;113;57;19924.57;179493.17;Mascara;Google Ads;OK
+CMP0772;Email_ProductLaunch_SunscreenSPF50_May25;Owned;Product Launch;18-24;Delta;02-مايو-25;12-مايو-25;262534;127545;2.06;6752;264;26;238;9704.56;243386.81;SunscreenSPF50;E-mail;OK
+CMP0895;Instagram_ProductLaunch_MatteLipstick_Feb25;Paid;Product Launch;25-34;All Egypt;19-فبراير-25;01-مارس-25;129776;63546;2.04;1094;18;10;8;11177.9;12853.31;MatteLipstick;Instagram;OK
+CMP0627;TikTok_Promotion_EyeshadowPalette_Feb25;Paid;Promotion;All;Greater Cairo;09-فبراير-25;16-فبراير-25;138247;113018;1.22;1346;18;13;5;8004.77;15856.29;EyeshadowPalette;TikTok;OK
+CMP0873;YouTube_Retargeting_FacePrimer_Mar24;Paid;Retargeting;18-24;Alexandria;10-مارس-24;31-مارس-24;23511;7201;3.26;265;4;1;3;1569.75;3952.77;FacePrimer;YouTube;OK
+CMP0149;Facebook_Awareness_EyelinerPen_Mar24;Paid;Awareness;18-24;Upper Egypt;06-مارس-24;16-مارس-24;564826;198830;2.84;9570;68;63;5;35269.07;65145.72;EyelinerPen;Facebook;OK
+CMP0414;TikTok_ProductLaunch_SkincareSerum_May24;Paid;Product Launch;25-34;Greater Cairo;14-مايو-24;11-يونيو-24;127472;38833;3.28;1623;18;13;5;4435.66;10923.79;SkincareSerum;TikTok;OK
+CMP0449;Facebook_Promotion_Mascara_Jan25;Paid;Promotion;18-24;Alexandria;16-يناير-25;06-فبراير-25;83892;47533;1.76;1544;33;19;14;7483.31;25000.75;Mascara;Facebook;OK
+CMP0771;Instagram_Promotion_LipGloss_Apr24;Paid;Promotion;18-24;Alexandria;04-أبريل-24;02-مايو-24;30306;4439;6.83;300;6;3;3;2174.38;8596.11;LipGloss;Instagram;OK
+CMP0266;Google_Promotion_FacePrimer_Feb24;Paid;Promotion;25-34;Alexandria;26-فبراير-24;18-مارس-24;62451;18181;3.43;3556;105;83;22;17955.96;68776.77;FacePrimer;Google Ads;OK
+CMP0361;Instagram_Promotion_NightCream_Nov24;Paid;Promotion;All;Upper Egypt;21-نوفمبر-24;05-يناير-25;318595;148971;2.14;4622;140;98;42;38399.49;142958.6;NightCream;Instagram;OK
+CMP0858;Instagram_Retargeting_FacePrimer_Sep24;Paid;Retargeting;35-44;Greater Cairo;12-سبتمبر-24;03-أكتوبر-24;63238;31359;2.02;1152;42;12;30;4410.62;36803.5;FacePrimer;Instagram;OK
+CMP0116;Instagram_Promotion_SkincareSerum_Mar25;Paid;Promotion;18-24;Greater Cairo;03-مارس-25;24-مارس-25;141569;55786;2.54;2239;57;33;24;13889.45;62411.33;SkincareSerum;Instagram;OK
+CMP0569;Instagram_Retargeting_LipGloss_Feb24;Paid;Retargeting;25-34;Alexandria;01-فبراير-24;22-فبراير-24;54348;17533;3.1;1170;24;8;16;3674.95;18452.92;LipGloss;Instagram;OK
+CMP0541;TikTok_Traffic_FacePrimer_Jan24;Paid;Traffic;35-44;Greater Cairo;18-يناير-24;25-يناير-24;182235;103656;1.76;2613;14;11;3;6429.89;10331.83;FacePrimer;TikTok;OK
+CMP0037;Instagram_Retargeting_SunscreenSPF50_Feb24;Paid;Retargeting;All;Greater Cairo;22-فبراير-24;23-مارس-24;20439;6766;3.02;398;13;4;9;1294.12;9991.05;SunscreenSPF50;Instagram;OK
+CMP0495;Facebook_Retargeting_EyelinerPen_Mar24;Paid;Retargeting;35-44;Upper Egypt;12-مارس-24;26-مارس-24;41792;12520;3.34;924;49;11;38;3174.74;41829.94;EyelinerPen;Facebook;OK
+CMP0190;Google_ProductLaunch_Concealer_Nov24;Paid;Product Launch;18-24;Greater Cairo;05-نوفمبر-24;26-نوفمبر-24;11935;3542;3.37;679;15;12;3;3834.81;14930.78;Concealer;Google Ads;OK
+CMP0660;TikTok_Retargeting_SunscreenSPF50_Mar25;Paid;Retargeting;35-44;All Egypt;08-مارس-25;15-مارس-25;68371;14932;4.58;870;24;5;19;4229.6;21937.71;SunscreenSPF50;TikTok;OK
+CMP0043;Facebook_Retargeting_BlushPalette_Jan25;Paid;Retargeting;18-24;Greater Cairo;03-يناير-25;24-يناير-25;13795;3285;4.2;211;6;2;4;880.73;4759.32;BlushPalette;Facebook;OK
+CMP0155;Email_Retargeting_BlushPalette_Sep24;Owned;Retargeting;All;Alexandria;02-سبتمبر-24;30-سبتمبر-24;116526;31332;3.72;4604;473;21;452;5834.28;446132.57;BlushPalette;E-mail;OK
+CMP0408;Google_Traffic_Mascara_Jan24;Paid;Traffic;35-44;Greater Cairo;06-يناير-24;03-فبراير-24;94748;25931;3.65;5388;83;67;16;25503.56;82171.22;Mascara;Google Ads;OK
+CMP0307;Facebook_ProductLaunch_Mascara_Feb24;Paid;Product Launch;35-44;All Egypt;18-فبراير-24;17-مارس-24;140839;46029;3.06;2522;40;28;12;8190.25;31260.8;Mascara;Facebook;OK
+CMP0882;TikTok_Retargeting_BlushPalette_Aug24;Paid;Retargeting;25-34;Greater Cairo;24-أغسطس-24;07-سبتمبر-24;34332;12549;2.74;493;7;3;4;1417.92;6282.7;BlushPalette;TikTok;OK
+CMP0121;TikTok_Promotion_EyelinerPen_Mar24;Paid;Promotion;18-24;All Egypt;14-مارس-24;21-مارس-24;163432;71423;2.29;2143;34;23;11;8430;33635.07;EyelinerPen;TikTok;OK
+CMP0632;Instagram_Promotion_NightCream_May24;Paid;Promotion;45+;All Egypt;08-مايو-24;29-مايو-24;38036;22233;1.71;389;7;4;3;2826.86;7451.66;NightCream;Instagram;OK
+CMP0850;TikTok_Awareness_SettingSpray_May24;Paid;Awareness;35-44;Delta;23-مايو-24;06-يونيو-24;811384;253365;3.2;10456;27;26;1;;16334.2;SettingSpray;TikTok;Missing Values
+CMP0417;Instagram_Awareness_CleansingGel_Apr25;Paid;Awareness;25-34;Alexandria;23-أبريل-25;;68599;46828;1.46;921;5;4;1;5777.77;4704.35;CleansingGel;Instagram;Missing Values
+CMP0844;Email_Retargeting_FacePrimer_Feb25;Owned;Retargeting;18-24;All Egypt;20-فبراير-25;;11511;4722;2.44;392;30;1;29;600;33331.19;FacePrimer;E-mail;Missing Values
+CMP0693;Facebook_Promotion_CleansingGel_Dec24;Paid;Promotion;18-24;Delta;02-ديسمبر-24;;298482;129543;2.3;4063;144;95;49;30483.3;119092.08;CleansingGel;Facebook;Missing Values
+CMP0460;TikTok_Traffic_FacePrimer_Sep24;Paid;Traffic;25-34;Greater Cairo;24-سبتمبر-24;24-أكتوبر-24;397664;161246;2.47;5842;33;30;3;;27628.56;FacePrimer;TikTok;Missing Values
+CMP0826;Email_Retargeting_LiquidFoundation_Jul24;Owned;Retargeting;All;Delta;26-يوليو-24;;26512;8472;3.13;1180;88;5;83;941.7;82969.75;LiquidFoundation;E-mail;Missing Values
+CMP0595;Email_Retargeting_NightCream_Jun25;Owned;Retargeting;35-44;Greater Cairo;21-يونيو-25;05-يوليو-25;52208;14372;3.63;3964;273;8;265;;205349.66;NightCream;E-mail;Missing Values
+CMP0720;Email_Retargeting_SkincareSerum_Jul24;Owned;Retargeting;All;All Egypt;16-يوليو-24;30-يوليو-24;48998;14107;3.47;2224;173;5;168;1773.33;;SkincareSerum;E-mail;Missing Values
+CMP0836;Facebook_Promotion_SunscreenSPF50_May25;Paid;Promotion;35-44;Greater Cairo;16-مايو-25;13-يونيو-25;58080;48181;1.21;1120;1344;16;8;5083.4;14761.69;SunscreenSPF50;Facebook;Conversions > Clicks
+CMP0450;YouTube_Retargeting_EyelinerPen_Feb25;Paid;Retargeting;45+;Delta;13-فبراير-25;27-فبراير-25;41934;14511;2.89;394;4;1;3;;3438.26;EyelinerPen;YouTube;Missing Values
+CMP0503;Google_Traffic_EyelinerPen_May24;Paid;Traffic;25-34;Greater Cairo;16-مايو-24;26-مايو-24;34948;13018;2.68;48927;25;23;2;12222.91;21175.18;EyelinerPen;Google Ads;Clicks > Impressions
+CMP0211;Google_Promotion_SkincareSerum_May24;Paid;Promotion;25-34;Greater Cairo;04-مايو-24;;9183;2378;3.86;578;21;13;8;2620.85;16554.43;SkincareSerum;Google Ads;Missing Values
+CMP0568;TikTok_Retargeting_MatteLipstick_May25;Paid;Retargeting;25-34;All Egypt;08-مايو-25;;130908;52469;2.49;1919;38;4;34;5838.45;26075.39;MatteLipstick;TikTok;Missing Values
+CMP0890;Google_Promotion_LiquidFoundation_Jan24;Paid;Promotion;All;All Egypt;25-يناير-24;01-فبراير-24;23060;8433;2.73;1205;46;32;14;5892.91;;LiquidFoundation;Google Ads;Missing Values
+CMP0237;Google_Traffic_Mascara_Dec24;Paid;Traffic;All;Delta;02-ديسمبر-24;23-ديسمبر-24;29220;8075;3.62;40908;57;44;13;14625.7;51613.37;Mascara;Google Ads;Clicks > Impressions
+CMP0215;YouTube_Promotion_SunscreenSPF50_Apr24;Paid;Promotion;45+;Delta;05-أبريل-24;12-أبريل-24;367243;225597;1.63;2564;20;14;6;;21333.3;SunscreenSPF50;YouTube;Missing Values
+CMP0572;TikTok_Retargeting_MicellarWater_May24;Paid;Retargeting;18-24;All Egypt;19-مايو-24;;167336;63930;2.62;2922;51;13;38;5995.86;37063.02;MicellarWater;TikTok;Missing Values
+CMP0480;Google_Awareness_Mascara_Jan25;Paid;Awareness;All;Greater Cairo;27-يناير-25;06-فبراير-25;16711;5394;3.1;983;7;6;1;7938.2;;Mascara;Google Ads;Missing Values
+CMP0299;Instagram_Promotion_SunscreenSPF50_Feb24;Paid;Promotion;All;Alexandria;26-فبراير-24;;122358;73239;1.67;1595;37;22;15;9640.62;32235.86;SunscreenSPF50;Instagram;Missing Values
+CMP0663;YouTube_Retargeting_SettingSpray_Sep24;Paid;Retargeting;35-44;Greater Cairo;25-سبتمبر-24;16-أكتوبر-24;33782;16220;2.08;309;4;1;3;;3195.85;SettingSpray;YouTube;Missing Values
+CMP0195;Google_Retargeting_FacePrimer_Mar24;Paid;Retargeting;25-34;Upper Egypt;23-مارس-24;;15638;6974;2.24;1311;118;35;83;4779.22;133950.39;FacePrimer;Google Ads;Missing Values
+CMP0419;Facebook_Awareness_LipGloss_Feb24;Paid;Awareness;25-34;Upper Egypt;01-فبراير-24;08-فبراير-24;264224;106304;2.49;3661;19;16;3;;16950.32;LipGloss;Facebook;Missing Values
+CMP0764;TikTok_Traffic_FacePrimer_Jun24;Paid;Traffic;18-24;Greater Cairo;14-يونيو-24;24-يونيو-24;1082495;381216;2.84;16839;91;85;6;41066.21;;FacePrimer;TikTok;Missing Values
+CMP0438;Email_Traffic_SkincareSerum_Jul24;Owned;Traffic;45+;Alexandria;11-يوليو-24;;322450;112300;2.87;15255;238;31;207;13059.49;228706.3;SkincareSerum;E-mail;Missing Values
+CMP0275;YouTube_Retargeting_FacePrimer_Oct24;Paid;Retargeting;25-34;Alexandria;15-أكتوبر-24;;34730;13983;2.48;333;4;1;3;2223.4;3207.67;FacePrimer;YouTube;Missing Values
+CMP0436;YouTube_ProductLaunch_LiquidFoundation_May24;Paid;Product Launch;25-34;Greater Cairo;21-مايو-24;18-يونيو-24;268631;109294;2.46;1717;8;5;3;-10951.84;6554.75;LiquidFoundation;YouTube;Refund
+CMP0432;TikTok_ProductLaunch_SunscreenSPF50_Jul24;Paid;Product Launch;25-34;Alexandria;26-يوليو-24;09-أغسطس-24;148743;55706;2.67;1371;11;8;3;-4853.53;7945.77;SunscreenSPF50;TikTok;Refund
+CMP0515;YouTube_Promotion_FacePrimer_Jan24;Paid;Promotion;18-24;Delta;16-يناير-24;;77404;17401;4.45;418;3;2;1;2842.51;2105.02;FacePrimer;YouTube;Missing Values
+CMP0644;Instagram_Promotion_CleansingGel_Apr24;Paid;Promotion;18-24;Delta;28-أبريل-24;;253294;151183;1.68;3125;47;30;17;18088.21;47831.59;CleansingGel;Instagram;Missing Values
+CMP0827;Instagram_Awareness_SunscreenSPF50_Jun25;Paid;Awareness;All;Greater Cairo;29-يونيو-25;;316087;55939;5.65;4506;13;11;2;21971.53;12492.07;SunscreenSPF50;Instagram;Missing Values
+CMP0411;Facebook_Promotion_BlushPalette_Jan25;Paid;Promotion;18-24;Greater Cairo;01-يناير-25;31-يناير-25;30416;16871;1.8;439;7;4;3;1981.33;;BlushPalette;Facebook;Missing Values
+CMP0701;Instagram_Traffic_MicellarWater_Feb25;Paid;Traffic;35-44;Delta;11-فبراير-25;11-مارس-25;108959;46240;2.36;1768;13;11;2;7705.84;;MicellarWater;Instagram;Missing Values
+CMP0854;Google_Awareness_MatteLipstick_May24;Paid;Awareness;25-34;All Egypt;05-مايو-24;;14387;5944;2.42;621;4;4;0;4234.97;3230.45;MatteLipstick;Google Ads;Missing Values
+CMP0038;Google_Promotion_EyelinerPen_Aug24;Paid;Promotion;25-34;Greater Cairo;19-أغسطس-24;;37990;8845;4.3;1895;46;26;20;11904.26;47345.11;EyelinerPen;Google Ads;Missing Values
+CMP0351;Google_Retargeting_LiquidFoundation_Jan24;Paid;Retargeting;25-34;Greater Cairo;14-يناير-24;;14658;5844;2.51;1510;102;28;74;4337.09;118236.55;LiquidFoundation;Google Ads;Missing Values
+CMP0509;Instagram_Awareness_LipGloss_Jun25;Paid;Awareness;18-24;All Egypt;20-يونيو-25;;161883;46522;3.48;2625;10;8;2;13282.23;11580.92;LipGloss;Instagram;Missing Values
+CMP0330;TikTok_Traffic_SettingSpray_Feb25;Paid;Traffic;45+;Greater Cairo;09-فبراير-25;;271347;96797;2.8;3923;17;13;4;12923.28;9755.36;SettingSpray;TikTok;Missing Values
+CMP0405;Facebook_Traffic_MatteLipstick_May25;Paid;Traffic;35-44;All Egypt;29-مايو-25;19-يونيو-25;33253;7137;4.66;803;6;5;1;;4991.66;MatteLipstick;Facebook;Missing Values
+CMP0271;Email_Awareness_SunscreenSPF50_Aug24;Owned;Awareness;35-44;All Egypt;30-أغسطس-24;09-سبتمبر-24;116761;35004;3.34;3650;4380;6;34;4247.93;44956.14;SunscreenSPF50;E-mail;Conversions > Clicks
+CMP0013;Facebook_Retargeting_EyelinerPen_Feb25;Paid;Retargeting;25-34;Upper Egypt;24-فبراير-25;;31244;6055;5.16;516;15;5;10;2293.74;11760.19;EyelinerPen;Facebook;Missing Values
+CMP0891;YouTube_Retargeting_LipGloss_May25;Paid;Retargeting;25-34;Upper Egypt;08-مايو-25;07-يونيو-25;91622;65743;1.39;1092;14;4;10;;12423.76;LipGloss;YouTube;Missing Values
+CMP0077;Facebook_Awareness_Mascara_Aug24;Paid;Awareness;18-24;All Egypt;04-أغسطس-24;11-أغسطس-24;120372;70235;1.71;2138;8;7;1;7902.48;;Mascara;Facebook;Missing Values
+CMP0781;Facebook_Traffic_SunscreenSPF50_Feb24;Paid;Traffic;35-44;Greater Cairo;12-فبراير-24;;15699;12360;1.27;255;2;2;0;955.6;1677.78;SunscreenSPF50;Facebook;Missing Values
+CMP0373;Google_Promotion_Mascara_Sep24;Paid;Promotion;All;Delta;13-سبتمبر-24;;13744;5617;2.45;979;39;25;14;4840.35;30696.7;Mascara;Google Ads;Missing Values
+CMP0721;Facebook_Promotion_BlushPalette_Feb25;Paid;Promotion;All;Greater Cairo;25-فبراير-25;11-مارس-25;120589;62018;1.94;1561;43;23;20;-10905.53;40074.47;BlushPalette;Facebook;Refund
+CMP0124;Instagram_Promotion_FacePrimer_Jun25;Paid;Promotion;35-44;All Egypt;13-يونيو-25;;38497;10449;3.68;462;7;4;3;3086.69;6896.69;FacePrimer;Instagram;Missing Values
