@@ -10,6 +10,7 @@ The project includes:
 - Data modeling
 - Time intelligence analysis
 - Interactive dashboard design
+- Business Recommendations
 ---
  
 ## Data Preparation & Cleaning
@@ -176,7 +177,114 @@ Explores customer demographics, engagement, loyalty, and purchasing behavior.
 - Customers acquired through E-mail generate the highest revenue per customer.
  
 ---
- 
+## Business Recommendations
+
+### 1. Increase Investment in E-mail Marketing
+**why?**
+- E-mail generated $20.14M revenue from only `$0.60M` spend.
+- Highest ROAS `(33.74x)` among all marketing channels.
+- Lowest `CPA ($29.4)`.
+
+**Recommendation**
+<br>
+Increase budget allocation for E-mail campaigns while expanding customer segmentation strategies such as:
+
+- Personalized offers
+- Automated nurture campaigns
+- Re-engagement campaigns for inactive customers
+- Expected Impact
+- Higher revenue growth with minimal additional acquisition cost.
+---
+
+### 2. Optimize or Reduce Spend on YouTube Campaigns
+**Why?**
+- Highest CPA ($1,473).
+- Lowest acquisition efficiency among paid channels.
+
+**Recommendation**<br>
+Conduct a full audit of:
+
+- Target audience settings
+- Creative assets
+- Landing pages
+- Campaign objectives
+If performance remains weak, reallocate part of the budget to higher-performing channels such as E-mail and Google Ads.
+
+Expected Impact
+Improved marketing efficiency and reduced customer acquisition costs.
+---
+### 3. Strengthen Customer Retention Programs
+**Why?**
+- Only 36% of customers make repeat purchases.
+- Approximately 77% of customers are inactive.
+
+**Recommendation**<br>
+Implement retention initiatives:
+
+- Loyalty programs
+- Post-purchase automation
+- Exclusive offers for returning customers
+- Customer win-back campaigns
+- Expected Impact
+- Higher customer lifetime value (LTV) and improved repeat purchase rates.
+---
+### 4. Focus on High-Value Customer Segments
+**Why?**
+- Around 4,000 customers are classified as high-value customers.
+
+**Recommendation**<br>
+Create dedicated segments for:
+
+- VIP customers
+- Premium product recommendations
+- Early access campaigns
+- Exclusive discounts
+- Expected Impact
+- Increased average order value and stronger customer loyalty.
+---
+### 5. Leverage the 25–34 Age Segment
+**Why?**
+- Largest customer demographic group.
+
+**Recommendation**<br>
+Develop targeted campaigns tailored to this segment:
+
+- Personalized content
+- Social media engagement
+- Product bundles aligned with customer preferences
+- Expected Impact
+- Higher engagement and conversion rates within the largest customer base.
+---
+### 6. Scale Successful Campaign Types
+**Why?**
+- Product Launch and Retargeting campaigns generated the strongest returns.
+
+**Recommendation**<br>
+Replicate best-performing campaign structures:
+
+- Audience targeting
+- Messaging strategy
+- Promotional offers
+- Creative formats
+- Expected Impact
+- Higher campaign ROI and faster revenue growth.
+---
+### 7. Improve Conversion Performance of Social Channels
+**Why?**
+- Social channels provide strong reach but lower conversion efficiency.
+
+**Recommendation**
+  <br>
+A/B test:
+
+- Ad creatives
+- Landing pages
+- Call-to-action buttons
+- Audience segments
+- Expected Impact
+- Higher conversion rates without significantly increasing advertising spend.
+
+---
 ## Tools & Technologies
  
 - Power BI Desktop
