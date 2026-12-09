@@ -197,18 +197,18 @@ Explores customer demographics, engagement, loyalty, and purchasing behavior.
  
 📊 **Download Power BI Dashboard**
  
-./marketing%20analysis.pbix
+[marketing analysis.pbix](https://github.com/AyaEl-Shorbagy/Glow_Marketing_Analysis_Project/blob/main/marketing%20analysis.pbix)
  
 ### Dataset Files
- - attached in the repository
-- marketing_campaigns.csv
-- customers.csv
-- mapping_channel.csv
+   **attached in the repository**
+- marketing_campaigns.csv https://github.com/AyaEl-Shorbagy/Glow_Marketing_Analysis_Project/blob/main/marketing_campaigns.csv
+- customers.csv  https://github.com/AyaEl-Shorbagy/Glow_Marketing_Analysis_Project/blob/main/customers.csv
+- mapping_channel.csv  https://github.com/AyaEl-Shorbagy/Glow_Marketing_Analysis_Project/blob/main/mapping_channel.csv
  
 ---
  
 ## Author
- 
-**Aya El-Shorbagy**
+ **Aya El-Shorbagy** 
+<br>
 `Data Analytics & Business Intelligence Enthusiast`
 
