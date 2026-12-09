@@ -198,7 +198,7 @@ Increase budget allocation for E-mail campaigns while expanding customer segment
 
 ### 2. Optimize or Reduce Spend on YouTube Campaigns
 **Why?**
-- Highest CPA ($1,473).
+- Highest `CPA ($1,473)`.
 - Lowest acquisition efficiency among paid channels.
 
 **Recommendation**<br>
@@ -215,8 +215,8 @@ Improved marketing efficiency and reduced customer acquisition costs.
 ---
 ### 3. Strengthen Customer Retention Programs
 **Why?**
-- Only 36% of customers make repeat purchases.
-- Approximately 77% of customers are inactive.
+- Only `36%` of customers make repeat purchases.
+- Approximately `77%` of customers are inactive.
 
 **Recommendation**<br>
 Implement retention initiatives:
@@ -230,7 +230,7 @@ Implement retention initiatives:
 ---
 ### 4. Focus on High-Value Customer Segments
 **Why?**
-- Around 4,000 customers are classified as high-value customers.
+- Around `4,000` customers are classified as high-value customers.
 
 **Recommendation**<br>
 Create dedicated segments for:
@@ -247,7 +247,7 @@ Create dedicated segments for:
 - Largest customer demographic group.
 
 **Recommendation**<br>
-Develop targeted campaigns tailored to this segment:
+Develop `targeted campaigns` tailored to this segment:
 
 - Personalized content
 - Social media engagement
@@ -257,7 +257,7 @@ Develop targeted campaigns tailored to this segment:
 ---
 ### 6. Scale Successful Campaign Types
 **Why?**
-- Product Launch and Retargeting campaigns generated the strongest returns.
+- Product Launch and Retargeting campaigns generated the `strongest returns`.
 
 **Recommendation**<br>
 Replicate best-performing campaign structures:
