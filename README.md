@@ -283,6 +283,21 @@ A/B test:
 - Audience segments
 - Expected Impact
 - Higher conversion rates without significantly increasing advertising spend.
+---
+### 8. Build an Inactive Customer Reactivation Strategy
+**Why?**
+- Nearly `77%` of customers are inactive.
+  
+**Recommendation** <br>
+Launch:
+
+- Win-back e-mail campaigns
+- Personalized offers
+- Abandoned customer journeys
+- Limited-time incentives
+- Expected Impact
+
+Recover lost revenue opportunities and increase customer engagement.
 
 ---
 ## Tools & Technologies
